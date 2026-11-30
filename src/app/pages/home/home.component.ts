@@ -82,6 +82,18 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
 
     this.playHeroVideo(0);
 
+    // Precarga las fotos de Propiedades destacadas para que, al usar
+    // las flechas, cada foto aparezca al instante (sin pantalla en blanco).
+    this.heroPreloadTimers.push(
+      setTimeout(() => {
+        this.featuredProperties.forEach(item => {
+          const image = new Image();
+          image.decoding = 'async';
+          image.src = item.image;
+        });
+      }, 1200)
+    );
+
     // Los videos se descargan UNO POR UNO: el 2 cuando el 1 ya terminó
     // de descargarse, y el 3 cuando terminó el 2. Así el video que se
     // está viendo nunca se traba por compartir la conexión.

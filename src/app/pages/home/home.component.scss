@@ -2890,3 +2890,21 @@
 .hero::before {
   content: none;
 }
+
+/* =========================================================
+   DESTACADAS - CAPA Y TEXTO DENTRO DE LA FOTO CENTRAL
+   Sin esto, el degradado y el texto se extendían a todo
+   el ancho del carrusel y tapaban las fotos laterales.
+========================================================= */
+
+.featured-main,
+.featured-peek {
+  position: relative;
+}
+
+/* Celular: flechas arriba del texto para que no lo tapen */
+@media (max-width: 720px) {
+  .featured-arrow {
+    top: 30%;
+  }
+}
