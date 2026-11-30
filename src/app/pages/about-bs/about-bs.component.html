@@ -5,6 +5,20 @@
 
 <section class="about-bs-hero" aria-labelledby="aboutBsTitle">
 
+  <!-- Video de fondo (1080p, sin audio). Mientras carga se ve la imagen fija. -->
+  <video
+    class="about-bs-hero-video"
+    autoplay
+    loop
+    playsinline
+    preload="auto"
+    poster="/images/sobre-nosotros/sobre-nosotros-hero-poster.jpg"
+    [muted]="true"
+    aria-hidden="true"
+  >
+    <source src="/videos/sobre-nosotros-hero.mp4" type="video/mp4" />
+  </video>
+
   <div class="about-bs-container about-bs-hero-content">
 
     <a class="about-bs-back" routerLink="/">
@@ -38,15 +52,30 @@
 
   <div class="about-bs-container about-bs-story-grid">
 
-    <div class="about-bs-story-marker">
+    <div class="about-bs-story-aside">
 
-      <span class="about-bs-section-label">
-        NUESTRA HISTORIA
-      </span>
+      <div class="about-bs-story-marker">
 
-      <strong>2004</strong>
+        <span class="about-bs-section-label">
+          NUESTRA HISTORIA
+        </span>
 
-      <span>Ciudad de México</span>
+        <strong>2004</strong>
+
+        <span>Ciudad de México</span>
+
+      </div>
+
+      <figure class="about-bs-portrait">
+        <img
+          src="images/sobre-nosotros/retrato.jpg"
+          alt="Fundadora de BS Inmobiliaria en su oficina"
+          width="900"
+          height="1125"
+          loading="lazy"
+          decoding="async"
+        >
+      </figure>
 
     </div>
 
