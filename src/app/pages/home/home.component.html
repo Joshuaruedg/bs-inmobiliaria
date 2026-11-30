@@ -16,6 +16,7 @@
     [muted]="true"
     playsinline
     preload="auto"
+    poster="/images/hero/home-hero-poster.jpg"
     [style.opacity]="activeHeroScene === 0 ? '1' : '0'"
     style="transition: opacity 1.2s ease; object-position: center 15%;"
     (loadedmetadata)="videoPuebla.playbackRate = 1.20"
@@ -30,7 +31,7 @@
     class="hero-video hero-video--wide"
     [muted]="true"
     playsinline
-    preload="auto"
+    preload="metadata"
     [style.opacity]="activeHeroScene === 1 ? '1' : '0'"
     style="transition: opacity 1.2s ease;"
     aria-hidden="true"
@@ -47,7 +48,7 @@
   [muted]="true"
   playsinline
   loop
-  preload="auto"
+  preload="metadata"
   [style.opacity]="activeHeroScene === 2 ? '1' : '0'"
   style="
     transition: opacity 1.2s ease;
@@ -295,7 +296,7 @@
       ]"
     >
 
-      <img
+      <img loading="lazy" decoding="async"
         [src]="featuredPrevious.image"
         [alt]="featuredPrevious.property.title"
       >
@@ -313,7 +314,7 @@
       ]"
     >
 
-      <img
+      <img loading="lazy" decoding="async"
         [src]="featuredCurrent.image"
         [alt]="featuredCurrent.property.title"
       >
@@ -377,7 +378,7 @@
       ]"
     >
 
-      <img
+      <img loading="lazy" decoding="async"
         [src]="featuredNext.image"
         [alt]="featuredNext.property.title"
       >

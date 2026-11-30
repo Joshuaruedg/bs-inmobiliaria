@@ -4,12 +4,15 @@ import {
   AfterViewInit,
   OnDestroy,
   ViewChild,
-  ElementRef
+  ElementRef,
+  PLATFORM_ID,
+  inject
 } from '@angular/core';
 
 import {
   CurrencyPipe,
-  NgFor
+  NgFor,
+  isPlatformBrowser
 } from '@angular/common';
 
 import { FormsModule } from '@angular/forms';
@@ -76,9 +79,23 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
 
   private heroInterval?: ReturnType<typeof setInterval>;
   private heroPauseTimeout?: ReturnType<typeof setTimeout>;
+  private heroPreloadTimeout?: ReturnType<typeof setTimeout>;
+
+  private readonly isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
 
   ngAfterViewInit(): void {
+    // Los videos y temporizadores solo corren en el navegador
+    // (no durante el prerenderizado de las páginas).
+    if (!this.isBrowser) return;
+
     this.playHeroVideo(0);
+
+    // Los videos 2 y 3 se descargan después de que arranca el primero,
+    // para que la página aparezca rápido sin competir por la conexión.
+    this.heroPreloadTimeout = setTimeout(() => {
+      this.preloadHeroVideo(this.videoModerno?.nativeElement);
+      this.preloadHeroVideo(this.videoTercero?.nativeElement);
+    }, 2500);
 
     this.heroInterval = setInterval(() => {
       const previousScene = this.activeHeroScene;
@@ -100,12 +117,18 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
   }
 
   ngOnDestroy(): void {
+    if (!this.isBrowser) return;
+
     if (this.heroInterval !== undefined) {
       clearInterval(this.heroInterval);
     }
 
     if (this.heroPauseTimeout !== undefined) {
       clearTimeout(this.heroPauseTimeout);
+    }
+
+    if (this.heroPreloadTimeout !== undefined) {
+      clearTimeout(this.heroPreloadTimeout);
     }
 
     this.videoPuebla?.nativeElement.pause();
@@ -123,6 +146,13 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
     }
 
     return this.videoTercero?.nativeElement;
+  }
+
+  private preloadHeroVideo(video?: HTMLVideoElement): void {
+    if (!video || video.preload === 'auto') return;
+
+    video.preload = 'auto';
+    video.load();
   }
 
   private playHeroVideo(index: number): void {

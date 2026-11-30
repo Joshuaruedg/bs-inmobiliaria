@@ -1,4 +1,5 @@
-import { Component, HostListener, OnDestroy } from '@angular/core';
+import { Component, HostListener, OnDestroy, inject } from '@angular/core';
+import { DOCUMENT } from '@angular/common';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
@@ -9,12 +10,14 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
   styleUrl: './navbar.component.scss'
 })
 export class NavbarComponent implements OnDestroy {
+  private readonly document = inject(DOCUMENT);
+
   menuOpen = false;
   scrolled = false;
 
   @HostListener('window:scroll')
   onWindowScroll(): void {
-    this.scrolled = window.scrollY > 48;
+    this.scrolled = (this.document.defaultView?.scrollY ?? 0) > 48;
   }
 
   @HostListener('document:keydown.escape')
@@ -24,15 +27,15 @@ export class NavbarComponent implements OnDestroy {
 
   toggleMenu(): void {
     this.menuOpen = !this.menuOpen;
-    document.body.style.overflow = this.menuOpen ? 'hidden' : '';
+    this.document.body.style.overflow = this.menuOpen ? 'hidden' : '';
   }
 
   closeMenu(): void {
     this.menuOpen = false;
-    document.body.style.overflow = '';
+    this.document.body.style.overflow = '';
   }
 
   ngOnDestroy(): void {
-    document.body.style.overflow = '';
+    this.document.body.style.overflow = '';
   }
 }

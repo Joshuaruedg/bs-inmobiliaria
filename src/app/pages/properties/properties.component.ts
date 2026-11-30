@@ -4,6 +4,7 @@ import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 
 import { PROPERTIES } from '../../data/properties';
+import { Property } from '../../core/models/property.model';
 
 type OperationFilter = 'todas' | 'venta' | 'renta';
 
@@ -20,7 +21,7 @@ type OperationFilter = 'todas' | 'venta' | 'renta';
 })
 export class PropertiesComponent implements OnInit {
 
-  readonly properties: any[] = PROPERTIES;
+  readonly properties: Property[] = PROPERTIES;
 
   operationFilter: OperationFilter = 'todas';
   zoneFilter = 'todas';
@@ -106,7 +107,7 @@ goBack(): void {
      FILTRO GENERAL
   ===================================================== */
 
-  get filteredProperties(): any[] {
+  get filteredProperties(): Property[] {
 
     return this.properties.filter(property => {
 
@@ -180,7 +181,7 @@ goBack(): void {
   ===================================================== */
 
   getOperation(
-    property: any
+    property: Property
   ): 'venta' | 'renta' {
 
     const operation =
@@ -197,7 +198,7 @@ goBack(): void {
   }
 
   getZone(
-    property: any
+    property: Property
   ): string {
 
     return (
@@ -209,19 +210,18 @@ goBack(): void {
   }
 
   getType(
-    property: any
+    property: Property
   ): string {
 
     return (
       property.type ??
-      property.propertyType ??
       'Casa'
     );
 
   }
 
   getPrice(
-    property: any
+    property: Property
   ): number {
 
     return Number(
@@ -231,7 +231,7 @@ goBack(): void {
   }
 
   getImage(
-    property: any,
+    property: Property,
     index: number
   ): string {
 
@@ -244,7 +244,7 @@ goBack(): void {
   }
 
   getBedrooms(
-    property: any
+    property: Property
   ): number | string {
 
     return property.bedrooms ?? '-';
@@ -252,7 +252,7 @@ goBack(): void {
   }
 
   getBathrooms(
-    property: any
+    property: Property
   ): number | string {
 
     return property.bathrooms ?? '-';
@@ -260,7 +260,7 @@ goBack(): void {
   }
 
   getParking(
-    property: any
+    property: Property
   ): number | string {
 
     return property.parking ?? '-';
@@ -268,7 +268,7 @@ goBack(): void {
   }
 
   getLandSize(
-    property: any
+    property: Property
   ): number | string {
 
     return property.landSize ?? '-';
@@ -276,7 +276,7 @@ goBack(): void {
   }
 
   getConstruction(
-    property: any
+    property: Property
   ): number | string {
 
     return property.constructionSize ?? '-';

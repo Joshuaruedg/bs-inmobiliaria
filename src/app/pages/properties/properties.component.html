@@ -247,7 +247,7 @@
           ]"
         >
 
-          <img
+          <img loading="lazy" decoding="async"
             [src]="getImage(property, i)"
             [alt]="property.title"
             (error)="imageError($event, i)"
