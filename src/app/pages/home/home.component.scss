@@ -2880,3 +2880,13 @@
     font-size: 1.12rem;
   }
 }
+
+/* =========================================================
+   VELOCIDAD - FONDO DE LA FOTO DEL HERO
+   El inicio ya no usa la foto de la Estrella de Puebla;
+   esto evita descargar esa imagen (450 KB) sin mostrarla.
+========================================================= */
+
+.hero::before {
+  content: none;
+}
