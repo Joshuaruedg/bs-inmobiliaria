@@ -208,15 +208,12 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
           property =>
             property.featured
         )
-        .slice(0, 3)
         .map(
-          (property, index) => ({
+               property => ({
 
             property,
 
-            image:
-              `images/destacadas/destacada-${index + 1}.jpg`
-
+                        image: property.image
           })
         );
 

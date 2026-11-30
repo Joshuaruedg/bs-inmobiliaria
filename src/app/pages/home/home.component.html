@@ -355,6 +355,9 @@ PROPIEDADES DESTACADAS
           </span>
 
           <strong>
+                        @if (featuredCurrent.property.priceLabel) {
+              <small>Desde</small>
+            }
             {{
             featuredCurrent.property.price
             | currency:'MXN':'symbol-narrow':'1.0-0'

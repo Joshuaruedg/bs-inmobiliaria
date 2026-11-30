@@ -2830,3 +2830,32 @@
     transform: scale(1.015);
   }
 }
+
+/* =========================================================
+   DESTACADAS - ALTURA FIJA
+   Todas las fotos se ven del mismo tamaño, sean
+   horizontales o verticales.
+========================================================= */
+
+.featured-carousel {
+  height: min(56vw, 78vh);
+  min-height: 420px;
+}
+
+.featured-peek,
+.featured-main {
+  height: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 720px) {
+  .featured-carousel {
+    height: auto;
+    min-height: 0;
+  }
+
+  .featured-main {
+    display: block;
+    height: clamp(380px, 115vw, 520px);
+  }
+}
