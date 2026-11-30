@@ -1,13 +1,13 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
-  selector: 'app-vivir-puebla',
-  standalone: true,
-  imports: [
-    RouterLink
-  ],
-  templateUrl: './vivir-puebla.component.html',
-  styleUrl: './vivir-puebla.component.scss'
+    selector: 'app-vivir-puebla',
+    imports: [
+        RouterLink
+    ],
+    templateUrl: './vivir-puebla.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './vivir-puebla.component.scss'
 })
 export class VivirPueblaComponent {}

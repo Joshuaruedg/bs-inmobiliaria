@@ -1,12 +1,12 @@
 
 <!-- =====================================================
-     HERO PRINCIPAL - VIDEO
+HERO PRINCIPAL - VIDEO
 ====================================================== -->
 
 <section
   class="hero"
   aria-label="BS Inmobiliaria"
->
+  >
 
   <!-- VIDEO 1: PUEBLA DESDE EL AIRE (4K) - 5 SEGUNDOS -->
   <video
@@ -21,7 +21,7 @@
     style="transition: opacity 1.2s ease; object-position: center 15%;"
     (loadedmetadata)="videoPuebla.playbackRate = 1.20"
     aria-hidden="true"
-  >
+    >
     <source src="/videos/home-hero.mp4" type="video/mp4" />
   </video>
 
@@ -35,33 +35,33 @@
     [style.opacity]="activeHeroScene === 1 ? '1' : '0'"
     style="transition: opacity 1.2s ease;"
     aria-hidden="true"
-  >
+    >
     <source src="/videos/home-hero-puebla-2.mp4" type="video/mp4" />
   </video>
 
   <!-- VIDEO 3: PUEBLA - 5 SEGUNDOS -->
 
-<!-- VIDEO 3: PUEBLA - 10 SEGUNDOS -->
-<video
-  #videoTercero
-  class="hero-video"
-  [muted]="true"
-  playsinline
-  loop
-  preload="metadata"
-  [style.opacity]="activeHeroScene === 2 ? '1' : '0'"
+  <!-- VIDEO 3: PUEBLA - 10 SEGUNDOS -->
+  <video
+    #videoTercero
+    class="hero-video"
+    [muted]="true"
+    playsinline
+    loop
+    preload="metadata"
+    [style.opacity]="activeHeroScene === 2 ? '1' : '0'"
   style="
     transition: opacity 1.2s ease;
     object-fit: cover;
     object-position: center top;
   "
-  aria-hidden="true"
->
-  <source
-    src="/videos/home-hero-puebla-3.mp4"
-    type="video/mp4"
-  />
-</video>
+    aria-hidden="true"
+    >
+    <source
+      src="/videos/home-hero-puebla-3.mp4"
+      type="video/mp4"
+      />
+  </video>
 
 
   <div class="hero-overlay"></div>
@@ -70,13 +70,13 @@
 
 
 <!-- =====================================================
-     BUSCADOR
+BUSCADOR
 ====================================================== -->
 
 <section
   class="search-section"
   aria-label="Buscar propiedades"
->
+  >
 
   <div class="container search-box">
 
@@ -86,13 +86,13 @@
     <div
       class="search-tabs"
       aria-label="Operación"
-    >
+      >
 
       <button
         type="button"
         [class.active]="operation === 'Venta'"
         (click)="operation = 'Venta'"
-      >
+        >
         Comprar
       </button>
 
@@ -100,7 +100,7 @@
         type="button"
         [class.active]="operation === 'Renta'"
         (click)="operation = 'Renta'"
-      >
+        >
         Rentar
       </button>
 
@@ -214,7 +214,7 @@
       <a
         routerLink="/propiedades"
         class="search-submit"
-      >
+        >
         Buscar
       </a>
 
@@ -226,7 +226,7 @@
 
 
 <!-- =====================================================
-     PROPIEDADES DESTACADAS
+PROPIEDADES DESTACADAS
 ====================================================== -->
 
 <section class="featured-section">
@@ -262,7 +262,7 @@
   <div
     class="featured-carousel"
     aria-label="Propiedades destacadas"
-  >
+    >
 
 
     <!-- FLECHA ANTERIOR PREMIUM -->
@@ -272,12 +272,12 @@
       type="button"
       aria-label="Propiedad anterior"
       (click)="previousFeatured()"
-    >
+      >
 
       <svg
         viewBox="0 0 24 24"
         aria-hidden="true"
-      >
+        >
         <path
           d="M15 18l-6-6 6-6"
         ></path>
@@ -294,12 +294,12 @@
         '/propiedades',
         featuredPrevious.property.slug
       ]"
-    >
+      >
 
       <img loading="lazy" decoding="async"
         [src]="featuredPrevious.image"
         [alt]="featuredPrevious.property.title"
-      >
+        >
 
     </a>
 
@@ -312,12 +312,12 @@
         '/propiedades',
         featuredCurrent.property.slug
       ]"
-    >
+      >
 
       <img loading="lazy" decoding="async"
         [src]="featuredCurrent.image"
         [alt]="featuredCurrent.property.title"
-      >
+        >
 
 
       <div class="featured-overlay"></div>
@@ -349,15 +349,15 @@
 
           <span>
             {{
-              featuredCurrent.property.constructionSize
+            featuredCurrent.property.constructionSize
             }}
             m²
           </span>
 
           <strong>
             {{
-              featuredCurrent.property.price
-                | currency:'MXN':'symbol-narrow':'1.0-0'
+            featuredCurrent.property.price
+            | currency:'MXN':'symbol-narrow':'1.0-0'
             }}
           </strong>
 
@@ -376,12 +376,12 @@
         '/propiedades',
         featuredNext.property.slug
       ]"
-    >
+      >
 
       <img loading="lazy" decoding="async"
         [src]="featuredNext.image"
         [alt]="featuredNext.property.title"
-      >
+        >
 
     </a>
 
@@ -393,12 +393,12 @@
       type="button"
       aria-label="Siguiente propiedad"
       (click)="nextFeatured()"
-    >
+      >
 
       <svg
         viewBox="0 0 24 24"
         aria-hidden="true"
-      >
+        >
         <path
           d="M9 18l6-6-6-6"
         ></path>
@@ -429,13 +429,13 @@
 
 
 <!-- =====================================================
-     DESTINOS
+DESTINOS
 ====================================================== -->
 
 <section
   id="destinos"
   class="destinations-section"
->
+  >
 
   <div class="section-heading container">
 
@@ -463,39 +463,30 @@
 
   <div class="container destination-grid">
 
-    <a
-      routerLink="/propiedades"
-      class="destination-card"
-      *ngFor="let destination of destinations"
-    >
-
-      <img
-        [src]="destination.image"
-        [alt]="destination.name"
-        loading="lazy"
-      >
-
-
-      <div class="destination-shade"></div>
-
-
-      <div class="destination-copy">
-
-        <small>
-          {{ destination.description }}
-        </small>
-
-        <h3>
-          {{ destination.name }}
-        </h3>
-
-        <span>
-          Explorar →
-        </span>
-
-      </div>
-
-    </a>
+    @for (destination of destinations; track destination) {
+      <a
+        routerLink="/propiedades"
+        class="destination-card"
+        >
+        <img
+          [src]="destination.image"
+          [alt]="destination.name"
+          loading="lazy"
+          >
+        <div class="destination-shade"></div>
+        <div class="destination-copy">
+          <small>
+            {{ destination.description }}
+          </small>
+          <h3>
+            {{ destination.name }}
+          </h3>
+          <span>
+            Explorar →
+          </span>
+        </div>
+      </a>
+    }
 
   </div>
 
@@ -503,13 +494,13 @@
 
 
 <!-- =====================================================
-     SOBRE BS INMOBILIARIA
+SOBRE BS INMOBILIARIA
 ====================================================== -->
 
 <section
   id="nosotros"
   class="about-section"
->
+  >
 
   <div class="container about-grid">
 
@@ -555,13 +546,13 @@
 
 
 <!-- =====================================================
-     VENDE CON NOSOTROS
+VENDE CON NOSOTROS
 ====================================================== -->
 
 <section
   id="vende"
   class="sell-section"
->
+  >
 
   <div class="container sell-grid">
 
@@ -591,7 +582,7 @@
       <a
         routerLink="/contacto"
         class="sell-link"
-      >
+        >
 
         Quiero vender mi propiedad
 
@@ -609,13 +600,13 @@
 
 
 <!-- =====================================================
-     TESTIMONIOS
+TESTIMONIOS
 ====================================================== -->
 
 <section
   id="testimonios"
   class="testimonials-section"
->
+  >
 
   <div class="container testimonials-heading">
 
@@ -644,55 +635,40 @@
 
   <div class="container testimonials-grid">
 
-    <article
-      class="testimonial-card"
-      *ngFor="let testimonial of testimonials"
-    >
-
-      <div class="testimonial-frame">
-
-        <div class="testimonial-image">
-
-          <img
-            [src]="testimonial.image"
-            [alt]="testimonial.label"
-            loading="lazy"
-          >
-
-        </div>
-
-      </div>
-
-
-      <div class="testimonial-content">
-
-        <span
-          class="testimonial-quote-mark"
-          aria-hidden="true"
+    @for (testimonial of testimonials; track testimonial) {
+      <article
+        class="testimonial-card"
         >
-          “
-        </span>
-
-        <blockquote>
-          {{ testimonial.quote }}
-        </blockquote>
-
-
-        <div class="testimonial-client">
-
-          <strong>
-            {{ testimonial.label }}
-          </strong>
-
-          <span>
-            {{ testimonial.detail }}
-          </span>
-
+        <div class="testimonial-frame">
+          <div class="testimonial-image">
+            <img
+              [src]="testimonial.image"
+              [alt]="testimonial.label"
+              loading="lazy"
+              >
+          </div>
         </div>
-
-      </div>
-
-    </article>
+        <div class="testimonial-content">
+          <span
+            class="testimonial-quote-mark"
+            aria-hidden="true"
+            >
+            “
+          </span>
+          <blockquote>
+            {{ testimonial.quote }}
+          </blockquote>
+          <div class="testimonial-client">
+            <strong>
+              {{ testimonial.label }}
+            </strong>
+            <span>
+              {{ testimonial.detail }}
+            </span>
+          </div>
+        </div>
+      </article>
+    }
 
   </div>
 

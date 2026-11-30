@@ -1,11 +1,10 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
-  selector: 'app-not-found',
-  standalone: true,
-  imports: [RouterLink],
-  template: `
+    selector: 'app-not-found',
+    imports: [RouterLink],
+    template: `
     <section class="not-found">
       <div class="container not-found__inner">
         <span class="not-found__code">404</span>
@@ -25,7 +24,8 @@ import { RouterLink } from '@angular/router';
       </div>
     </section>
   `,
-  styles: `
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styles: `
     .not-found {
       min-height: 70vh;
       display: grid;

@@ -1,4 +1,4 @@
-import { Component, OnDestroy, inject } from '@angular/core';
+import { Component, OnDestroy, inject, ChangeDetectionStrategy } from '@angular/core';
 import { CurrencyPipe } from '@angular/common';
 import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
@@ -9,14 +9,14 @@ const DEFAULT_DESCRIPTION =
   'BS Inmobiliaria. Propiedades en venta y renta en Puebla, Cholula y Lomas de Angelópolis.';
 
 @Component({
-  selector: 'app-property-detail',
-  standalone: true,
-  imports: [
-    CurrencyPipe,
-    RouterLink
-  ],
-  templateUrl: './property-detail.component.html',
-  styleUrl: './property-detail.component.scss'
+    selector: 'app-property-detail',
+    imports: [
+        CurrencyPipe,
+        RouterLink
+    ],
+    templateUrl: './property-detail.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './property-detail.component.scss'
 })
 export class PropertyDetailComponent implements OnDestroy {
 

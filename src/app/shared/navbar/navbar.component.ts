@@ -1,13 +1,13 @@
-import { Component, HostListener, OnDestroy, inject } from '@angular/core';
-import { DOCUMENT } from '@angular/common';
+import { Component, HostListener, OnDestroy, inject, DOCUMENT, ChangeDetectionStrategy } from '@angular/core';
+
 import { RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
-  selector: 'app-navbar',
-  standalone: true,
-  imports: [RouterLink, RouterLinkActive],
-  templateUrl: './navbar.component.html',
-  styleUrl: './navbar.component.scss'
+    selector: 'app-navbar',
+    imports: [RouterLink, RouterLinkActive],
+    templateUrl: './navbar.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './navbar.component.scss'
 })
 export class NavbarComponent implements OnDestroy {
   private readonly document = inject(DOCUMENT);

@@ -6,14 +6,11 @@ import {
   ViewChild,
   ElementRef,
   PLATFORM_ID,
-  inject
+  inject,
+  ChangeDetectionStrategy
 } from '@angular/core';
 
-import {
-  CurrencyPipe,
-  NgFor,
-  isPlatformBrowser
-} from '@angular/common';
+import { CurrencyPipe, isPlatformBrowser } from '@angular/common';
 
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
@@ -44,20 +41,15 @@ interface Testimonial {
 ========================================================= */
 
 @Component({
-  selector: 'app-home',
-
-  standalone: true,
-
-  imports: [
+    selector: 'app-home',
+    imports: [
     FormsModule,
     RouterLink,
-    NgFor,
     CurrencyPipe
-  ],
-
-  templateUrl: './home.component.html',
-
-  styleUrl: './home.component.scss'
+],
+    templateUrl: './home.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './home.component.scss'
 })
 export class HomeComponent implements AfterViewInit, OnDestroy {
 

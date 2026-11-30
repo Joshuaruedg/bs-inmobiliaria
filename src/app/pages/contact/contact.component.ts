@@ -1,18 +1,17 @@
-import { Component } from '@angular/core';
-import { NgFor } from '@angular/common';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
+
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 
 @Component({
-  selector: 'app-contact',
-  standalone: true,
-  imports: [
+    selector: 'app-contact',
+    imports: [
     FormsModule,
-    RouterLink,
-    NgFor
-  ],
-  templateUrl: './contact.component.html',
-  styleUrl: './contact.component.scss'
+    RouterLink
+],
+    templateUrl: './contact.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './contact.component.scss'
 })
 export class ContactComponent {
 

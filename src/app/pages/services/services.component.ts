@@ -1,13 +1,13 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
-  selector: 'app-services',
-  standalone: true,
-  imports: [
-    RouterLink
-  ],
-  templateUrl: './services.component.html',
-  styleUrl: './services.component.scss'
+    selector: 'app-services',
+    imports: [
+        RouterLink
+    ],
+    templateUrl: './services.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './services.component.scss'
 })
 export class ServicesComponent {}

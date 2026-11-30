@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
@@ -9,15 +9,15 @@ import { Property } from '../../core/models/property.model';
 type OperationFilter = 'todas' | 'venta' | 'renta';
 
 @Component({
-  selector: 'app-properties',
-  standalone: true,
-  imports: [
-    CommonModule,
-    FormsModule,
-    RouterLink
-  ],
-  templateUrl: './properties.component.html',
-  styleUrl: './properties.component.scss'
+    selector: 'app-properties',
+    imports: [
+        CommonModule,
+        FormsModule,
+        RouterLink
+    ],
+    templateUrl: './properties.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './properties.component.scss'
 })
 export class PropertiesComponent implements OnInit {
 
