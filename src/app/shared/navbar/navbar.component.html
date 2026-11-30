@@ -250,19 +250,33 @@
   aria-label="Menú ampliado"
 >
 
+  <!-- ENCABEZADO -->
 
   <div class="panel-head">
 
-    <span>
-      BS Inmobiliaria
-    </span>
+    <a
+      routerLink="/"
+      class="panel-brand"
+      aria-label="Ir al inicio de BS Inmobiliaria"
+      (click)="closeMenu()"
+    >
+      <span class="brand-mark" aria-hidden="true">
+        <img src="images/logo-bs-transparente.png" alt="">
+      </span>
+
+      <span class="panel-brand-copy">
+        <strong>BS Inmobiliaria</strong>
+        <small>Tu hogar, nuestra prioridad</small>
+      </span>
+    </a>
 
     <button
       type="button"
+      class="panel-close"
       aria-label="Cerrar menú"
       (click)="closeMenu()"
     >
-      ×
+      <span aria-hidden="true"></span>
     </button>
 
   </div>
@@ -270,189 +284,140 @@
 
   <div class="panel-body">
 
-
     <!-- PRINCIPAL -->
 
-    <nav class="panel-nav">
+    <nav class="panel-nav" aria-label="Menú principal">
 
       <a
         routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
         (click)="closeMenu()"
       >
-        <span>Inicio</span>
         <small>01</small>
+        <span>Inicio</span>
       </a>
 
       <a
         routerLink="/propiedades"
+        routerLinkActive="active"
         (click)="closeMenu()"
       >
-        <span>Propiedades</span>
         <small>02</small>
+        <span>Propiedades</span>
       </a>
 
       <a
         routerLink="/servicios"
+        routerLinkActive="active"
         (click)="closeMenu()"
       >
-        <span>Servicios</span>
         <small>03</small>
+        <span>Servicios</span>
+      </a>
+
+      <a
+        routerLink="/sobre-nosotros/bs-inmobiliaria"
+        routerLinkActive="active"
+        (click)="closeMenu()"
+      >
+        <small>04</small>
+        <span>Nosotros</span>
       </a>
 
       <a
         routerLink="/contacto"
+        routerLinkActive="active"
         (click)="closeMenu()"
       >
+        <small>05</small>
         <span>Contacto</span>
-        <small>04</small>
       </a>
 
     </nav>
 
 
-    <!-- PROPIEDADES -->
+    <!-- ENLACES SECUNDARIOS -->
 
-    <section class="panel-section">
+    <div class="panel-columns">
 
-      <span class="panel-label">
-        Propiedades
-      </span>
+      <section class="panel-section">
 
-      <div class="panel-links">
+        <span class="panel-label">Propiedades</span>
 
+        <div class="panel-links">
+          <a routerLink="/propiedades" (click)="closeMenu()">
+            Todas
+          </a>
+          <a
+            routerLink="/propiedades"
+            [queryParams]="{ operacion: 'venta' }"
+            (click)="closeMenu()"
+          >
+            En venta
+          </a>
+          <a
+            routerLink="/propiedades"
+            [queryParams]="{ operacion: 'renta' }"
+            (click)="closeMenu()"
+          >
+            En renta
+          </a>
+        </div>
+
+      </section>
+
+      <section class="panel-section">
+
+        <span class="panel-label">Descubrir</span>
+
+        <div class="panel-links">
+          <a routerLink="/descubrir/vivir-en-puebla" (click)="closeMenu()">
+            Vivir en Puebla
+          </a>
+          <a routerLink="/descubrir/zonas-destacadas" (click)="closeMenu()">
+            Zonas destacadas
+          </a>
+          <a routerLink="/descubrir/guia-compradores" (click)="closeMenu()">
+            Guía para compradores
+          </a>
+          <a routerLink="/descubrir/inversion-inmobiliaria" (click)="closeMenu()">
+            Inversión inmobiliaria
+          </a>
+        </div>
+
+      </section>
+
+    </div>
+
+
+    <!-- INVITACIÓN -->
+
+    <section class="panel-cta">
+
+      <span class="panel-label">Asesoría personalizada</span>
+
+      <p>
+        ¿Buscas tu próximo hogar o una inversión segura en Puebla?
+      </p>
+
+      <div class="panel-cta-actions">
         <a
-          routerLink="/propiedades"
+          routerLink="/contacto"
+          class="panel-button primary"
           (click)="closeMenu()"
         >
-          Todas las propiedades
+          Agendar asesoría
         </a>
 
         <a
-          routerLink="/propiedades"
-          [queryParams]="{
-            operacion: 'venta'
-          }"
-          (click)="closeMenu()"
+          href="https://wa.me/522221673601"
+          target="_blank"
+          rel="noopener"
+          class="panel-button"
         >
-          En venta
+          WhatsApp
         </a>
-
-        <a
-          routerLink="/propiedades"
-          [queryParams]="{
-            operacion: 'renta'
-          }"
-          (click)="closeMenu()"
-        >
-          En renta
-        </a>
-
-      </div>
-
-    </section>
-
-
-    <!-- DESCUBRIR -->
-
-    <section class="panel-section">
-
-      <span class="panel-label">
-        Descubrir
-      </span>
-
-      <div class="panel-links">
-
-        <a
-          routerLink="/descubrir/vivir-en-puebla"
-          (click)="closeMenu()"
-        >
-          Vivir en Puebla
-        </a>
-
-        <a
-          routerLink="/descubrir/zonas-destacadas"
-          (click)="closeMenu()"
-        >
-          Zonas destacadas
-        </a>
-
-        <a
-          routerLink="/descubrir/guia-compradores"
-          (click)="closeMenu()"
-        >
-          Guía para compradores
-        </a>
-
-        <a
-          routerLink="/descubrir/inversion-inmobiliaria"
-          (click)="closeMenu()"
-        >
-          Inversión inmobiliaria
-        </a>
-
-      </div>
-
-    </section>
-
-
-    <!-- PREFERENCIAS -->
-
-    <section
-      class="panel-section preferences"
-    >
-
-      <span class="panel-label">
-        Preferencias
-      </span>
-
-      <div class="preference-row">
-
-        <span>
-          Idioma
-        </span>
-
-        <strong>
-          Español
-        </strong>
-
-        <i>
-          +
-        </i>
-
-      </div>
-
-
-      <div class="preference-row">
-
-        <span>
-          Moneda
-        </span>
-
-        <strong>
-          MXN
-        </strong>
-
-        <i>
-          +
-        </i>
-
-      </div>
-
-
-      <div class="preference-row">
-
-        <span>
-          Unidad de medida
-        </span>
-
-        <strong>
-          Métrico
-        </strong>
-
-        <i>
-          +
-        </i>
-
       </div>
 
     </section>
@@ -460,21 +425,23 @@
   </div>
 
 
-  <!-- FOOTER PANEL -->
+  <!-- PIE DEL PANEL -->
 
   <div class="panel-footer">
 
-    <span>
-      Puebla · Cholula · Lomas de Angelópolis
-    </span>
+    <span>Puebla · Cholula · Lomas de Angelópolis</span>
 
-    <a
-      href="https://wa.me/522221673601"
-      target="_blank"
-      rel="noopener"
-    >
-      WhatsApp · 222 167 3601
-    </a>
+    <div class="panel-social">
+      <a href="https://www.instagram.com/bs_inmobiliariapue" target="_blank" rel="noopener">
+        Instagram
+      </a>
+      <a href="https://www.facebook.com/share/14oz7diWzpm/?mibextid=wwXIfr" target="_blank" rel="noopener">
+        Facebook
+      </a>
+      <a href="https://www.tiktok.com/@bs_inmobiliaria_" target="_blank" rel="noopener">
+        TikTok
+      </a>
+    </div>
 
   </div>
 
