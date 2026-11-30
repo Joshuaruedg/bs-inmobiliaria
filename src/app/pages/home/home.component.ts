@@ -71,7 +71,7 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
 
   private heroInterval?: ReturnType<typeof setInterval>;
   private heroPauseTimeout?: ReturnType<typeof setTimeout>;
-  private heroPreloadTimeout?: ReturnType<typeof setTimeout>;
+  private readonly heroPreloadTimers: ReturnType<typeof setTimeout>[] = [];
 
   private readonly isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
 
@@ -82,12 +82,20 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
 
     this.playHeroVideo(0);
 
-    // Los videos 2 y 3 se descargan después de que arranca el primero,
-    // para que la página aparezca rápido sin competir por la conexión.
-    this.heroPreloadTimeout = setTimeout(() => {
-      this.preloadHeroVideo(this.videoModerno?.nativeElement);
-      this.preloadHeroVideo(this.videoTercero?.nativeElement);
-    }, 2500);
+    // Los videos se descargan UNO POR UNO: el 2 cuando el 1 ya terminó
+    // de descargarse, y el 3 cuando terminó el 2. Así el video que se
+    // está viendo nunca se traba por compartir la conexión.
+    this.queueHeroPreload(
+      this.videoPuebla?.nativeElement,
+      this.videoModerno?.nativeElement,
+      7000
+    );
+
+    this.queueHeroPreload(
+      this.videoModerno?.nativeElement,
+      this.videoTercero?.nativeElement,
+      16000
+    );
 
     this.heroInterval = setInterval(() => {
       const previousScene = this.activeHeroScene;
@@ -119,9 +127,7 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
       clearTimeout(this.heroPauseTimeout);
     }
 
-    if (this.heroPreloadTimeout !== undefined) {
-      clearTimeout(this.heroPreloadTimeout);
-    }
+    this.heroPreloadTimers.forEach(timer => clearTimeout(timer));
 
     this.videoPuebla?.nativeElement.pause();
     this.videoModerno?.nativeElement.pause();
@@ -138,6 +144,40 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
     }
 
     return this.videoTercero?.nativeElement;
+  }
+
+  /**
+   * Empieza a descargar `next` cuando `current` ya se descargó completo,
+   * o después de `maxWaitMs` como respaldo.
+   */
+  private queueHeroPreload(
+    current: HTMLVideoElement | undefined,
+    next: HTMLVideoElement | undefined,
+    maxWaitMs: number
+  ): void {
+    if (!current || !next) return;
+
+    const fullyLoaded = (): boolean =>
+      current.buffered.length > 0 &&
+      current.duration > 0 &&
+      current.buffered.end(current.buffered.length - 1) >= current.duration - 0.5;
+
+    const start = (): void => {
+      current.removeEventListener('progress', onProgress);
+      clearTimeout(fallback);
+      this.preloadHeroVideo(next);
+    };
+
+    const onProgress = (): void => {
+      if (fullyLoaded()) start();
+    };
+
+    const fallback = setTimeout(start, maxWaitMs);
+    this.heroPreloadTimers.push(fallback);
+    current.addEventListener('progress', onProgress);
+
+    // Si ya estaba descargado (por ejemplo, desde la caché), sigue de inmediato.
+    onProgress();
   }
 
   private preloadHeroVideo(video?: HTMLVideoElement): void {
