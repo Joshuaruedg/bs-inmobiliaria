@@ -69,11 +69,11 @@
          GALERÍA
     ====================================================== -->
 
-    <div class="gallery">
+    <div class="gallery" [class.expanded]="showAllPhotos">
 
       @for (image of property.gallery; track image; let i = $index) {
 
-        <div class="gallery-item">
+        <div class="gallery-item" [class.extra]="i >= 5">
 
           <img
             [src]="image"
@@ -88,6 +88,28 @@
       }
 
     </div>
+
+    @if (property.gallery.length > 5) {
+
+      <div class="gallery-actions">
+
+        <!-- Celular: la galería se desliza de lado -->
+        <span class="gallery-hint">
+          Desliza para ver las {{ property.gallery.length }} fotos →
+        </span>
+
+        <!-- Computadora y tableta: muestra 5 fotos y el resto con este botón -->
+        <button
+          type="button"
+          class="gallery-toggle"
+          (click)="showAllPhotos = !showAllPhotos"
+        >
+          {{ showAllPhotos ? 'Ver menos fotos' : 'Ver las ' + property.gallery.length + ' fotos' }}
+        </button>
+
+      </div>
+
+    }
 
 
     <!-- =====================================================

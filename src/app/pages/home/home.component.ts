@@ -157,7 +157,11 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
     video.playbackRate = index === 0 ? 1.20 : 1;
 
     void video.play().catch(error => {
-      console.error(`Error al reproducir video ${index + 1}:`, error);
+      // Al salir del inicio antes de que arranque el video, el navegador
+      // cancela la reproducción (AbortError). Eso es normal y no se reporta.
+      if (error?.name !== 'AbortError') {
+        console.error(`Error al reproducir video ${index + 1}:`, error);
+      }
     });
   }
 

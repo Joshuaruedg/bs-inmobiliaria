@@ -2859,3 +2859,24 @@
     height: clamp(380px, 115vw, 520px);
   }
 }
+
+/* =========================================================
+   TABLETA - DESTINOS Y TESTIMONIOS
+   Evita que la tercera tarjeta quede sola con un hueco al lado.
+========================================================= */
+
+@media (min-width: 721px) and (max-width: 1050px) {
+  .destination-card:nth-child(3) {
+    grid-column: span 2;
+    min-height: 420px;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .testimonial-content blockquote {
+    font-size: 1.12rem;
+  }
+}

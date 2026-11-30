@@ -2,8 +2,10 @@ import { Component, OnDestroy, inject, ChangeDetectionStrategy } from '@angular/
 import { CurrencyPipe } from '@angular/common';
 import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 import { PROPERTIES } from '../../data/properties';
+import { Property } from '../../core/models/property.model';
 
 const DEFAULT_DESCRIPTION =
   'BS Inmobiliaria. Propiedades en venta y renta en Puebla, Cholula y Lomas de Angelópolis.';
@@ -24,26 +26,37 @@ export class PropertyDetailComponent implements OnDestroy {
   private readonly router = inject(Router);
   private readonly meta = inject(Meta);
 
-  readonly property =
-    PROPERTIES.find(
-      property =>
-        property.slug ===
-        this.route.snapshot.paramMap.get('slug')
-    ) ?? PROPERTIES[0];
+  private readonly title = inject(Title);
 
-  readonly whatsapp =
-    `https://wa.me/522221673601?text=${encodeURIComponent(
-      `Hola, me interesa la propiedad: ${this.property.title}`
-    )}`;
+  property: Property = PROPERTIES[0];
+  whatsapp = '';
+  showAllPhotos = false;
 
   constructor() {
+    // Se actualiza cada vez que cambia la dirección (también al ir
+    // de una propiedad a otra con los botones atrás / adelante).
+    this.route.paramMap
+      .pipe(takeUntilDestroyed())
+      .subscribe(params => this.showProperty(params.get('slug')));
+  }
+
+  private showProperty(slug: string | null): void {
+    this.property =
+      PROPERTIES.find(property => property.slug === slug) ?? PROPERTIES[0];
+
+    this.showAllPhotos = false;
+
+    this.whatsapp =
+      `https://wa.me/522221673601?text=${encodeURIComponent(
+        `Hola, me interesa la propiedad: ${this.property.title}`
+      )}`;
+
     // Título y descripción propios de cada propiedad (pestaña y Google).
-    const title = `${this.property.title} | BS Inmobiliaria`;
-    const description = this.property.description.slice(0, 155);
-
-    inject(Title).setTitle(title);
-
-    this.meta.updateTag({ name: 'description', content: description });
+    this.title.setTitle(`${this.property.title} | BS Inmobiliaria`);
+    this.meta.updateTag({
+      name: 'description',
+      content: this.property.description.slice(0, 155)
+    });
   }
 
   ngOnDestroy(): void {
