@@ -462,3 +462,132 @@
     transition: none;
   }
 }
+
+
+/* =========================================================
+   CERTIFICACIÓN
+========================================================= */
+
+.about-bs-credential {
+  position: relative;
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 30px;
+  align-items: center;
+  margin: 36px 0 34px;
+  padding: 30px 34px;
+  color: #fff;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(183, 154, 97, .2), transparent 60%),
+    linear-gradient(135deg, var(--bs-navy) 0%, var(--bs-navy-deep) 100%);
+  box-shadow: 0 26px 60px rgba(3, 45, 88, .18);
+}
+
+.about-bs-credential::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(183, 154, 97, .45);
+  pointer-events: none;
+}
+
+.about-bs-credential-seal {
+  display: grid;
+  place-content: center;
+  gap: 4px;
+  width: 112px;
+  height: 112px;
+  border: 1px solid var(--bs-gold);
+  border-radius: 50%;
+  outline: 1px solid rgba(183, 154, 97, .4);
+  outline-offset: 6px;
+  text-align: center;
+}
+
+.about-bs-credential-seal span {
+  color: rgba(255, 255, 255, .7);
+  font-size: .55rem;
+  font-weight: 700;
+  letter-spacing: .2em;
+}
+
+.about-bs-credential-seal strong {
+  color: var(--bs-gold);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.about-bs-credential dl {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+}
+
+.about-bs-credential dt {
+  margin-bottom: 3px;
+  color: var(--bs-gold);
+  font-size: .58rem;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.about-bs-credential dd {
+  margin: 0;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+.about-bs-cert-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-bs-cert-benefits li {
+  padding-top: 18px;
+  border-top: 1px solid var(--bs-gold);
+  color: var(--bs-muted);
+  font-size: .84rem;
+  line-height: 1.65;
+}
+
+.about-bs-cert-benefits strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--bs-navy);
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+@media (max-width: 850px) {
+  .about-bs-cert-benefits {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 560px) {
+  .about-bs-credential {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    gap: 24px;
+    padding: 28px 24px;
+  }
+
+  .about-bs-credential-seal {
+    width: 96px;
+    height: 96px;
+  }
+}
+
+/* Números rectos para que "EC0110" no se lea "ECo11o" */
+.about-bs-cert .about-bs-story-marker strong,
+.about-bs-credential-seal strong {
+  font-variant-numeric: lining-nums;
+}

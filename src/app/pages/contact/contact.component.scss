@@ -572,3 +572,195 @@
   }
 
 }
+
+
+/* =========================================================
+   CONTACTO PREMIUM · ASESORA Y HORARIO
+========================================================= */
+
+.contact-intro {
+  margin-bottom: 36px;
+}
+
+.advisor-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 34px;
+  padding: 26px 28px;
+  color: #fff;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(183, 154, 97, .22), transparent 60%),
+    linear-gradient(135deg, var(--bs-navy) 0%, var(--bs-navy-deep) 100%);
+  box-shadow: 0 24px 55px rgba(3, 45, 88, .18);
+}
+
+.advisor-card::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(183, 154, 97, .4);
+  pointer-events: none;
+}
+
+.advisor-card img {
+  width: 88px;
+  height: 88px;
+  border: 2px solid var(--bs-gold);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.advisor-copy {
+  display: grid;
+  gap: 4px;
+}
+
+.advisor-copy small {
+  color: var(--bs-gold);
+  font-size: .58rem;
+  font-weight: 700;
+  letter-spacing: .2em;
+}
+
+.advisor-copy strong {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.advisor-copy > span {
+  color: rgba(255, 255, 255, .7);
+  font-size: .76rem;
+}
+
+.advisor-phone {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--bs-gold);
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  transition: gap .25s ease, color .25s ease;
+}
+
+.advisor-phone:hover,
+.advisor-phone:focus-visible {
+  gap: 16px;
+  color: var(--bs-gold);
+}
+
+.hours-card {
+  margin-top: 34px;
+  padding: 26px 28px;
+  border: 1px solid rgba(11, 47, 79, .14);
+  background: #fff;
+}
+
+.hours-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.hours-label {
+  color: var(--bs-navy);
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.hours-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #f3f1ec;
+  color: #8a6f3e;
+  font-size: .68rem;
+  font-weight: 600;
+}
+
+.hours-status i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #b9a37a;
+}
+
+.hours-status.open {
+  background: #e8f5f0;
+  color: #1d7a5a;
+}
+
+.hours-status.open i {
+  background: #26a26f;
+  box-shadow: 0 0 0 4px rgba(38, 162, 111, .18);
+}
+
+.hours-list {
+  margin: 0;
+}
+
+.hours-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid rgba(11, 47, 79, .1);
+  font-size: .88rem;
+}
+
+.hours-list dt {
+  color: var(--bs-muted);
+}
+
+.hours-list dd {
+  margin: 0;
+  color: var(--bs-navy);
+  font-weight: 600;
+}
+
+.hours-list .today dt,
+.hours-list .today dd {
+  color: var(--bs-navy);
+  font-weight: 700;
+}
+
+.hours-list .today dt::after {
+  content: ' · hoy';
+  color: var(--bs-gold);
+  font-weight: 600;
+}
+
+@media (max-width: 560px) {
+  .advisor-card {
+    grid-template-columns: 68px 1fr;
+    gap: 18px;
+    padding: 22px;
+  }
+
+  .advisor-card img {
+    width: 68px;
+    height: 68px;
+  }
+
+  .hours-card {
+    padding: 22px;
+  }
+}

@@ -1,0 +1,234 @@
+<!-- =====================================================
+     VENDE CON NOSOTROS · PORTADA
+====================================================== -->
+
+<section class="sell-hero" aria-labelledby="sellTitle">
+
+  <div class="sell-container sell-hero-inner">
+
+    <a routerLink="/" class="sell-back">
+      <span aria-hidden="true">←</span>
+      Volver al inicio
+    </a>
+
+    <span class="sell-eyebrow light">VENDE CON NOSOTROS</span>
+
+    <h1 id="sellTitle">
+      Tu propiedad, presentada
+      <em>como merece.</em>
+    </h1>
+
+    <p>
+      Te acompañamos desde el precio hasta la firma, con una estrategia
+      clara, una presentación cuidada y atención personal en cada paso.
+    </p>
+
+    <div class="sell-hero-actions">
+      <a
+        [href]="whatsapp"
+        target="_blank"
+        rel="noopener"
+        class="sell-button primary"
+      >
+        Quiero vender mi propiedad
+      </a>
+
+      <a routerLink="/vende-con-nosotros" fragment="proceso" class="sell-button">
+        Ver cómo trabajamos
+      </a>
+    </div>
+
+    <div class="sell-badge">
+      <span class="sell-badge-seal" aria-hidden="true">EC0110</span>
+      <span>
+        <strong>Asesoría certificada</strong>
+        Estándar de Competencia CONOCER en comercialización de bienes inmuebles
+      </span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     POR QUÉ VENDER CON BS
+====================================================== -->
+
+<section class="sell-section" aria-labelledby="whyTitle">
+
+  <div class="sell-container">
+
+    <div class="sell-heading">
+
+      <div>
+        <span class="sell-eyebrow">POR QUÉ BS INMOBILIARIA</span>
+        <h2 id="whyTitle">
+          Vender bien empieza
+          <em>con una buena estrategia.</em>
+        </h2>
+      </div>
+
+      <p>
+        Cada propiedad tiene su propio comprador. Nuestro trabajo es
+        encontrarlo con el precio correcto, la presentación adecuada
+        y un proceso claro para ti.
+      </p>
+
+    </div>
+
+    <div class="pillars-grid">
+
+      @for (pillar of pillars; track pillar.number) {
+        <article class="pillar">
+          <span class="pillar-number">{{ pillar.number }}</span>
+          <h3>{{ pillar.title }}</h3>
+          <p>{{ pillar.text }}</p>
+        </article>
+      }
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     PROCESO DE VENTA
+====================================================== -->
+
+<section id="proceso" class="process" aria-labelledby="processTitle">
+
+  <div class="sell-container process-grid">
+
+    <div class="process-intro">
+
+      <span class="sell-eyebrow light">EL PROCESO</span>
+
+      <h2 id="processTitle">
+        Seis pasos,
+        <em>de la primera reunión a la firma.</em>
+      </h2>
+
+      <p>
+        Sabrás en todo momento en qué etapa está tu venta y qué sigue.
+      </p>
+
+    </div>
+
+    <ol class="process-steps">
+
+      @for (step of steps; track step.title; let i = $index) {
+        <li>
+          <span class="step-number">{{ (i + 1).toString().padStart(2, '0') }}</span>
+          <div>
+            <h3>{{ step.title }}</h3>
+            <p>{{ step.text }}</p>
+          </div>
+        </li>
+      }
+
+    </ol>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     DOCUMENTOS Y PREGUNTAS FRECUENTES
+====================================================== -->
+
+<section class="sell-section sell-section--soft" aria-labelledby="docsTitle">
+
+  <div class="sell-container docs-grid">
+
+    <div class="docs-card">
+
+      <span class="sell-eyebrow">PARA EMPEZAR</span>
+
+      <h2 id="docsTitle">Documentos que revisamos contigo</h2>
+
+      <ul class="docs-list">
+        @for (document of documents; track document) {
+          <li>{{ document }}</li>
+        }
+      </ul>
+
+      <p class="docs-note">
+        Si te falta alguno, no te preocupes: te orientamos para conseguirlo.
+        Tu notario confirmará los requisitos finales de la operación.
+      </p>
+
+    </div>
+
+
+    <div class="faq">
+
+      <span class="sell-eyebrow">PREGUNTAS FRECUENTES</span>
+
+      @for (faq of faqs; track faq.question) {
+        <details>
+          <summary>
+            {{ faq.question }}
+            <span aria-hidden="true">+</span>
+          </summary>
+          <p>{{ faq.answer }}</p>
+        </details>
+      }
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     CIERRE
+====================================================== -->
+
+<section class="sell-close" aria-labelledby="closeTitle">
+
+  <div class="sell-container sell-close-inner">
+
+    <div>
+      <span class="sell-eyebrow light">BS INMOBILIARIA</span>
+      <h2 id="closeTitle">
+        Hablemos de
+        <em>tu propiedad.</em>
+      </h2>
+    </div>
+
+    <div class="sell-close-action">
+
+      <p>
+        Agenda una primera reunión: conocemos tu propiedad y te
+        presentamos una opinión de valor.
+      </p>
+
+      <p class="sell-hours">
+        Lunes a viernes de 9:00 a 18:00 h · Sábado de 9:00 a 16:00 h
+      </p>
+
+      <div class="sell-hero-actions">
+        <a
+          [href]="whatsapp"
+          target="_blank"
+          rel="noopener"
+          class="sell-button primary"
+        >
+          Escribir por WhatsApp
+        </a>
+
+        <a routerLink="/contacto" class="sell-button">
+          Dejar mis datos
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

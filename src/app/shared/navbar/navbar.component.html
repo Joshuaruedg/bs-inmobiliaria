@@ -159,8 +159,7 @@
 
 
           <a
-            routerLink="/"
-            fragment="vende"
+            routerLink="/vende-con-nosotros"
           >
             Vende con nosotros
           </a>
@@ -363,6 +362,9 @@
           >
             En renta
           </a>
+          <a routerLink="/vende-con-nosotros" (click)="closeMenu()">
+            Vender mi propiedad
+          </a>
         </div>
 
       </section>
@@ -429,7 +431,10 @@
 
   <div class="panel-footer">
 
-    <span>Puebla · Cholula · Lomas de Angelópolis</span>
+    <span>
+      Puebla · Cholula · Lomas de Angelópolis<br>
+      Lun a vie 9:00–18:00 · Sáb 9:00–16:00
+    </span>
 
     <div class="panel-social">
       <a href="https://www.instagram.com/bs_inmobiliariapue" target="_blank" rel="noopener">

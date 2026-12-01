@@ -96,6 +96,13 @@ export const routes: Routes = [
   },
 
   {
+    path: 'vende-con-nosotros',
+    title: 'Vende tu propiedad con nosotros | BS Inmobiliaria',
+    loadComponent: () =>
+      import('./pages/sell/sell.component')
+        .then(m => m.SellComponent)
+  },
+  {
     path: '**',
     title: 'Página no encontrada | BS Inmobiliaria',
     loadComponent: () =>

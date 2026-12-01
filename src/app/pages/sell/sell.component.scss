@@ -1,0 +1,467 @@
+/* =========================================================
+   VENDE CON NOSOTROS
+========================================================= */
+
+:host {
+  display: block;
+  color: var(--bs-ink);
+}
+
+.sell-container {
+  width: min(1180px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+.sell-eyebrow {
+  display: block;
+  margin-bottom: 16px;
+  color: var(--bs-cyan);
+  font-size: .66rem;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.sell-eyebrow.light { color: var(--bs-gold); }
+
+h1, h2, h3 { font-weight: 500; }
+
+h1 em, h2 em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* ---------- Portada ---------- */
+
+.sell-hero {
+  position: relative;
+  min-height: clamp(620px, 88vh, 860px);
+  display: flex;
+  align-items: flex-end;
+  padding: 150px 0 72px;
+  color: #fff;
+  isolation: isolate;
+  background:
+    linear-gradient(90deg, rgba(2, 29, 56, .92) 0%, rgba(2, 29, 56, .72) 42%, rgba(2, 29, 56, .18) 100%),
+    linear-gradient(0deg, rgba(2, 29, 56, .55), transparent 45%),
+    url('/images/propiedades/residencia-blvd-reyes-doble-roof-garden/principal.jpg') center / cover no-repeat;
+}
+
+.sell-hero-inner { position: relative; }
+
+.sell-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 38px;
+  color: rgba(255, 255, 255, .85);
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.sell-back:hover { color: var(--bs-gold); }
+
+.sell-hero h1 {
+  max-width: 760px;
+  margin: 0 0 24px;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6.4vw, 6.2rem);
+  line-height: .98;
+  letter-spacing: -.02em;
+}
+
+.sell-hero h1 em { color: #e6d3a8; }
+
+.sell-hero p {
+  max-width: 540px;
+  margin: 0 0 34px;
+  color: rgba(255, 255, 255, .86);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.sell-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sell-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 28px;
+  border: 1px solid rgba(255, 255, 255, .6);
+  color: #fff;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  transition: background .3s ease, color .3s ease, border-color .3s ease;
+}
+
+.sell-button.primary {
+  border-color: var(--bs-gold);
+  background: var(--bs-gold);
+  color: var(--bs-navy-deep);
+}
+
+.sell-button:hover,
+.sell-button:focus-visible {
+  border-color: #fff;
+  background: #fff;
+  color: var(--bs-navy);
+}
+
+.sell-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 46px;
+  padding: 14px 22px 14px 14px;
+  border: 1px solid rgba(183, 154, 97, .45);
+  background: rgba(2, 29, 56, .45);
+  backdrop-filter: blur(6px);
+  font-size: .74rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, .8);
+}
+
+.sell-badge strong {
+  display: block;
+  color: #fff;
+  font-size: .78rem;
+  letter-spacing: .04em;
+}
+
+.sell-badge-seal {
+  display: grid;
+  place-items: center;
+  flex: 0 0 58px;
+  height: 58px;
+  border: 1px solid var(--bs-gold);
+  border-radius: 50%;
+  outline: 1px solid rgba(183, 154, 97, .35);
+  outline-offset: 4px;
+  color: var(--bs-gold);
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+
+/* ---------- Secciones ---------- */
+
+.sell-section { padding: 110px 0; background: #fff; }
+.sell-section--soft { background: var(--bs-soft); }
+
+.sell-heading {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 80px;
+  align-items: end;
+  margin-bottom: 56px;
+}
+
+.sell-heading h2,
+.process-intro h2,
+.docs-card h2,
+.sell-close h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  line-height: 1;
+  letter-spacing: -.02em;
+  color: var(--bs-navy);
+}
+
+.sell-heading > p {
+  margin: 0;
+  color: var(--bs-muted);
+  font-size: .95rem;
+  line-height: 1.8;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--bs-line);
+}
+
+.pillar {
+  padding: 36px 30px 10px 0;
+  border-right: 1px solid var(--bs-line);
+}
+
+.pillar + .pillar { padding-left: 30px; }
+.pillar:last-child { border-right: 0; }
+
+.pillar-number {
+  display: block;
+  margin-bottom: 26px;
+  color: var(--bs-gold);
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.pillar h3 {
+  margin: 0 0 14px;
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  line-height: 1.1;
+  color: var(--bs-navy);
+}
+
+.pillar p {
+  margin: 0;
+  color: var(--bs-muted);
+  font-size: .88rem;
+  line-height: 1.75;
+}
+
+/* ---------- Proceso ---------- */
+
+.process {
+  padding: 110px 0;
+  color: #fff;
+  background:
+    radial-gradient(90% 70% at 100% 0%, rgba(183, 154, 97, .14), transparent 60%),
+    linear-gradient(180deg, var(--bs-navy) 0%, var(--bs-navy-deep) 100%);
+  scroll-margin-top: 80px;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 90px;
+  align-items: start;
+}
+
+.process-intro { position: sticky; top: 130px; }
+.process-intro h2 { color: #fff; }
+.process-intro h2 em { color: #e6d3a8; }
+
+.process-intro p {
+  margin: 24px 0 0;
+  max-width: 380px;
+  color: rgba(255, 255, 255, .72);
+  line-height: 1.75;
+}
+
+.process-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.process-steps li {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 20px;
+  padding: 30px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, .12);
+}
+
+.process-steps li:first-child { padding-top: 0; }
+
+.step-number {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  line-height: 1;
+  color: var(--bs-gold);
+}
+
+.process-steps h3 {
+  margin: 4px 0 8px;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+}
+
+.process-steps p {
+  margin: 0;
+  color: rgba(255, 255, 255, .72);
+  font-size: .9rem;
+  line-height: 1.7;
+}
+
+/* ---------- Documentos y preguntas ---------- */
+
+.docs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.docs-card {
+  padding: 44px;
+  border: 1px solid var(--bs-line);
+  background: #fff;
+  box-shadow: 0 24px 60px rgba(3, 45, 88, .08);
+}
+
+.docs-card h2 { font-size: clamp(2rem, 3vw, 2.8rem); }
+
+.docs-list {
+  margin: 30px 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.docs-list li {
+  position: relative;
+  padding: 13px 0 13px 30px;
+  border-bottom: 1px solid var(--bs-line);
+  font-size: .9rem;
+}
+
+.docs-list li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 19px;
+  width: 12px;
+  height: 6px;
+  border-left: 1.5px solid var(--bs-gold);
+  border-bottom: 1.5px solid var(--bs-gold);
+  transform: rotate(-45deg);
+}
+
+.docs-note {
+  margin: 0;
+  color: var(--bs-muted);
+  font-size: .8rem;
+  line-height: 1.7;
+}
+
+.faq details {
+  border-bottom: 1px solid var(--bs-line);
+}
+
+.faq summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  line-height: 1.2;
+  color: var(--bs-navy);
+}
+
+.faq summary::-webkit-details-marker { display: none; }
+
+.faq summary span {
+  flex: 0 0 auto;
+  color: var(--bs-gold);
+  font-family: var(--font-body);
+  font-size: 1.2rem;
+  transition: transform .3s ease;
+}
+
+.faq details[open] summary span { transform: rotate(45deg); }
+
+.faq details p {
+  margin: -6px 0 24px;
+  color: var(--bs-muted);
+  font-size: .9rem;
+  line-height: 1.75;
+}
+
+/* ---------- Cierre ---------- */
+
+.sell-close {
+  padding: 100px 0;
+  background: var(--bs-navy);
+  color: #fff;
+}
+
+.sell-close-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: end;
+}
+
+.sell-close h2 { color: #fff; }
+.sell-close h2 em { color: #e6d3a8; }
+
+.sell-close-action p {
+  margin: 0 0 26px;
+  color: rgba(255, 255, 255, .75);
+  line-height: 1.75;
+}
+
+/* ---------- Tableta ---------- */
+
+@media (max-width: 980px) {
+  .sell-heading,
+  .process-grid,
+  .docs-grid,
+  .sell-close-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .pillars-grid { grid-template-columns: 1fr 1fr; }
+
+  .pillar:nth-child(2) { border-right: 0; }
+  .pillar:nth-child(3) { padding-left: 0; }
+  .pillar:nth-child(n + 3) { border-top: 1px solid var(--bs-line); }
+
+  .process-intro { position: static; }
+}
+
+/* ---------- Celular ---------- */
+
+@media (max-width: 640px) {
+  .sell-container { width: calc(100% - 32px); }
+
+  .sell-hero {
+    min-height: 0;
+    padding: 130px 0 56px;
+    background-position: 65% center;
+  }
+
+  .sell-hero-actions { flex-direction: column; }
+  .sell-button { width: 100%; }
+
+  .sell-badge { margin-top: 34px; }
+
+  .sell-section,
+  .process { padding: 72px 0; }
+
+  .pillars-grid { grid-template-columns: 1fr; }
+
+  .pillar,
+  .pillar + .pillar {
+    padding: 28px 0;
+    border-right: 0;
+    border-top: 1px solid var(--bs-line);
+  }
+
+  .pillar-number { margin-bottom: 14px; }
+
+  .docs-card { padding: 30px 22px; }
+
+  .process-steps li { grid-template-columns: 48px 1fr; }
+
+  .sell-close { padding: 72px 0; }
+}
+
+.sell-close-action .sell-hours {
+  margin: -12px 0 26px;
+  color: var(--bs-gold);
+  font-size: .78rem;
+  letter-spacing: .04em;
+}
+
+.step-number,
+.sell-badge-seal {
+  font-variant-numeric: lining-nums;
+}

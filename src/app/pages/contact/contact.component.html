@@ -80,105 +80,105 @@ CONTACTO · HERO
         </p>
 
 
+        <!-- ASESORA DIRECTA -->
+
+        <article class="advisor-card">
+
+          <img
+            src="images/sobre-nosotros/retrato.jpg"
+            alt="Xochitl Ramírez Arias"
+            width="88"
+            height="88"
+            loading="lazy"
+            decoding="async"
+          >
+
+          <div class="advisor-copy">
+
+            <small>ATENCIÓN DIRECTA</small>
+
+            <strong>Xochitl Ramírez Arias</strong>
+
+            <span>Fundadora · Asesora certificada EC0110</span>
+
+            <a href="tel:+522221059393" class="advisor-phone">
+              222 105 9393
+              <span aria-hidden="true">→</span>
+            </a>
+
+          </div>
+
+        </article>
+
+
         <!-- MEDIOS DE CONTACTO -->
 
         <div class="contact-details">
 
-
-          <!-- WHATSAPP -->
-
           <article>
-
-            <span class="detail-number">
-              01
-            </span>
-
+            <span class="detail-number">01</span>
             <div>
-
-              <small>
-                WHATSAPP
-              </small>
-
+              <small>WHATSAPP BS INMOBILIARIA</small>
               <a
                 href="https://wa.me/522221673601"
                 target="_blank"
                 rel="noopener"
-                >
+              >
                 222 167 3601
               </a>
-
             </div>
-
           </article>
 
-
-          <!-- CORREO -->
-
           <article>
-
-            <span class="detail-number">
-              02
-            </span>
-
+            <span class="detail-number">02</span>
             <div>
-
-              <small>
-                CORREO
-              </small>
-
+              <small>CORREO</small>
               <a href="mailto:contacto@bsinmobiliaria.com">
                 contacto&#64;bsinmobiliaria.com
               </a>
-
             </div>
-
           </article>
-
-
-          <!-- UBICACIÓN -->
 
           <article>
-
-            <span class="detail-number">
-              03
-            </span>
-
+            <span class="detail-number">03</span>
             <div>
-
-              <small>
-                UBICACIÓN
-              </small>
-
-              <strong>
-                Puebla, México
-              </strong>
-
+              <small>UBICACIÓN</small>
+              <strong>Puebla, México</strong>
             </div>
-
           </article>
 
+        </div>
 
-          <!-- HORARIO -->
 
-          <article>
+        <!-- HORARIO -->
 
-            <span class="detail-number">
-              04
+        <div class="hours-card">
+
+          <div class="hours-head">
+
+            <span class="hours-label">HORARIO DE ATENCIÓN</span>
+
+            <span class="hours-status" [class.open]="isOpen">
+              <i aria-hidden="true"></i>
+              {{ statusText }}
             </span>
 
-            <div>
+          </div>
 
-              <small>
-                HORARIO
-              </small>
-
-              <strong>
-                Lunes a sábado · 9:00 a 19:00
-              </strong>
-
+          <dl class="hours-list">
+            <div [class.today]="todayGroup === 'weekday'">
+              <dt>Lunes a viernes</dt>
+              <dd>9:00 a 18:00 h</dd>
             </div>
-
-          </article>
+            <div [class.today]="todayGroup === 'saturday'">
+              <dt>Sábado</dt>
+              <dd>9:00 a 16:00 h</dd>
+            </div>
+            <div [class.today]="todayGroup === 'sunday'">
+              <dt>Domingo</dt>
+              <dd>Cerrado</dd>
+            </div>
+          </dl>
 
         </div>
 

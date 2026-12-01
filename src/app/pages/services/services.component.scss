@@ -1017,3 +1017,36 @@
   }
 
 }
+
+
+/* =========================================================
+   SERVICIOS NUEVOS (05 – 07)
+========================================================= */
+
+/* Con un número impar de servicios, el último ocupa todo el ancho. */
+@media (min-width: 981px) {
+  .service-item:last-child:nth-child(odd) {
+    grid-column: span 2;
+    min-height: 220px;
+  }
+}
+
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--bs-navy);
+  color: var(--bs-navy);
+  font-size: .66rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  transition: gap .25s ease;
+}
+
+.service-link:hover,
+.service-link:focus-visible {
+  gap: 16px;
+}
