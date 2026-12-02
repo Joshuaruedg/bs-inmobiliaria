@@ -10,6 +10,6 @@ import { RouterLink } from '@angular/router';
 })
 export class FooterComponent {
 
-  readonly email = 'contacto@bsinmobiliaria.com';
+  readonly email = 'contacto@bsinmobiliaria.com.mx';
 
 }
