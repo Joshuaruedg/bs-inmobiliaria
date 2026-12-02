@@ -1,0 +1,10 @@
+{
+  // Configuración para publicar en Cloudflare Workers (sitio estático Angular)
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "bs-inmobiliaria",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist/bs-inmobiliaria/browser",
+    "not_found_handling": "single-page-application"
+  }
+}
