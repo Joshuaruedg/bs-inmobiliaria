@@ -1,5 +1,6 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { whatsappLink } from '../../core/whatsapp';
 
 @Component({
     selector: 'app-footer',
@@ -11,5 +12,6 @@ import { RouterLink } from '@angular/router';
 export class FooterComponent {
 
   readonly email = 'contacto@bsinmobiliaria.com.mx';
+  readonly whatsapp = whatsappLink();
 
 }

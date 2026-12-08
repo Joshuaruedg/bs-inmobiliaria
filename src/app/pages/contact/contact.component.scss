@@ -764,3 +764,20 @@
     padding: 22px;
   }
 }
+
+/* Varios correos o teléfonos en un mismo dato */
+.contact-details article div > a {
+  display: block;
+}
+
+.contact-details article div > a + a {
+  margin-top: 4px;
+}
+
+.contact-details .detail-name {
+  display: block;
+  margin-bottom: 2px;
+  font-family: var(--font-display, var(--font-body));
+  font-size: 1.12rem;
+  font-weight: 500;
+}

@@ -131,17 +131,9 @@ BUSCADOR
             Todas las zonas
           </option>
 
-          <option>
-            Lomas de Angelópolis
-          </option>
-
-          <option>
-            Cholula
-          </option>
-
-          <option>
-            Cuautlancingo
-          </option>
+          @for (z of searchZones; track z) {
+            <option [value]="z">{{ z }}</option>
+          }
 
         </select>
 
@@ -162,17 +154,9 @@ BUSCADOR
             Todas
           </option>
 
-          <option>
-            Casa
-          </option>
-
-          <option>
-            Departamento
-          </option>
-
-          <option>
-            Terreno
-          </option>
+          @for (t of searchTypes; track t) {
+            <option [value]="t">{{ t }}</option>
+          }
 
         </select>
 
@@ -193,21 +177,10 @@ BUSCADOR
             Cualquier precio
           </option>
 
-          <option>
-            Hasta $3 M
-          </option>
-
-          <option>
-            $3 M – $6 M
-          </option>
-
-          <option>
-            $6 M – $10 M
-          </option>
-
-          <option>
-            Más de $10 M
-          </option>
+          <option value="hasta-3">Hasta $3 M</option>
+          <option value="3-6">$3 M – $6 M</option>
+          <option value="6-10">$6 M – $10 M</option>
+          <option value="mas-10">Más de $10 M</option>
 
         </select>
 
@@ -218,6 +191,7 @@ BUSCADOR
 
       <a
         routerLink="/propiedades"
+        [queryParams]="searchParams"
         class="search-submit"
         >
         Buscar

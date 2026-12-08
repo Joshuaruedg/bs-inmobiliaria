@@ -2,6 +2,7 @@ import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
+import { whatsappLink } from '../../core/whatsapp';
 
 @Component({
     selector: 'app-contact',
@@ -75,22 +76,17 @@ export class ContactComponent {
     'Otra consulta'
   ];
 
+  readonly whatsappDirect = whatsappLink();
+
   sendWhatsApp(): void {
 
-    const text = [
-      'Hola, BS Inmobiliaria.',
-      '',
-      'Me gustaría recibir asesoría.',
-      '',
-      `Nombre: ${this.name || 'No indicado'}`,
-      `Teléfono: ${this.phone || 'No indicado'}`,
-      `Correo: ${this.email || 'No indicado'}`,
-      `Interés: ${this.interest}`,
-      `Mensaje: ${this.message || 'Sin mensaje adicional'}`
-    ].join('\n');
-
-    const url =
-      `https://wa.me/522221673601?text=${encodeURIComponent(text)}`;
+    const url = whatsappLink({
+      nombre: this.name,
+      telefono: this.phone,
+      correo: this.email,
+      interes: this.interest,
+      mensaje: this.message
+    });
 
     window.open(
       url,

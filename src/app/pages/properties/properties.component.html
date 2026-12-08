@@ -113,6 +113,16 @@
       </div>
 
 
+      @if (searchText) {
+        <div class="search-chip">
+          <span>Resultados para <strong>“{{ searchText }}”</strong></span>
+          <button type="button" (click)="clearSearch()" aria-label="Quitar búsqueda">
+            Quitar búsqueda ×
+          </button>
+        </div>
+      }
+
+
       <!-- FILTROS -->
 
       <div class="catalog-filters">
@@ -171,15 +181,15 @@
         <label class="filter-field">
 
           <span>
-            Precio máximo
+            Presupuesto
           </span>
 
           <select
-            [(ngModel)]="maxPrice"
+            [(ngModel)]="priceRange"
             >
-            @for (option of priceOptions; track option) {
+            @for (option of priceOptions; track option.value) {
               <option
-                [ngValue]="option.value"
+                [value]="option.value"
                 >
                 {{ option.label }}
               </option>

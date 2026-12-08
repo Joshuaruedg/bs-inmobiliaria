@@ -6,6 +6,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 import { PROPERTIES } from '../../data/properties';
 import { Property } from '../../core/models/property.model';
+import { whatsappLink } from '../../core/whatsapp';
 
 const DEFAULT_DESCRIPTION =
   'BS Inmobiliaria. Propiedades en venta y renta en Puebla, Cholula y Lomas de Angelópolis.';
@@ -46,10 +47,20 @@ export class PropertyDetailComponent implements OnDestroy {
 
     this.showAllPhotos = false;
 
+    const price = new Intl.NumberFormat('es-MX', {
+      style: 'currency',
+      currency: 'MXN',
+      maximumFractionDigits: 0
+    }).format(this.property.price);
+
     this.whatsapp =
-      `https://wa.me/522221673601?text=${encodeURIComponent(
-        `Hola, me interesa la propiedad: ${this.property.title}`
-      )}`;
+      whatsappLink({
+        propiedad: {
+          titulo: this.property.title,
+          precio: this.property.operation === 'Renta' ? `${price} MXN al mes` : `${price} MXN`,
+          url: `https://bsinmobiliaria.com.mx/propiedades/${this.property.slug}`
+        }
+      });
 
     // Título y descripción propios de cada propiedad (pestaña y Google).
     this.title.setTitle(`${this.property.title} | BS Inmobiliaria`);

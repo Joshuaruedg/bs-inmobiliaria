@@ -1,5 +1,6 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { whatsappLink } from '../../core/whatsapp';
 
 interface ServiceCard {
   number: string;
@@ -10,7 +11,6 @@ interface ServiceCard {
   link?: { label: string; url: string };
 }
 
-const WHATSAPP = 'https://wa.me/522221673601?text=';
 
 @Component({
     selector: 'app-services',
@@ -69,8 +69,6 @@ export class ServicesComponent {
   ];
 
   whatsappFor(service: ServiceCard): string {
-    return WHATSAPP + encodeURIComponent(
-      `Hola, me interesa el servicio de ${service.title.toLowerCase()} de BS Inmobiliaria.`
-    );
+    return whatsappLink({ interes: service.title });
   }
 }

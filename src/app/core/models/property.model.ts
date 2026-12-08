@@ -39,6 +39,10 @@ export interface Property {
   description: string;
   features: string[];
   featured: boolean;
+  /** Foto para el carrusel de Propiedades destacadas (si no, usa image). */
+  featuredImage?: string;
+  /** Posición en el carrusel de destacadas (1 = primera). */
+  featuredOrder?: number;
   /** Descripción larga opcional. */
   story?: PropertyStory;
   /** Distribución por niveles opcional. */

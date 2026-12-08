@@ -5,6 +5,7 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 
 import { PROPERTIES } from '../../data/properties';
 import { Property } from '../../core/models/property.model';
+import { propertyMatches } from '../../core/search';
 
 type OperationFilter = 'todas' | 'venta' | 'renta';
 
@@ -29,15 +30,15 @@ export class PropertiesComponent implements OnInit {
   readonly pageSize = 12;
   visibleCount = 12;
   typeFilter = 'todos';
-  maxPrice = 0;
+  priceRange = 'todos';
+  searchText = '';
 
   readonly priceOptions = [
-    { label: 'Cualquier precio', value: 0 },
-    { label: 'Hasta $3,000,000', value: 3000000 },
-    { label: 'Hasta $5,000,000', value: 5000000 },
-    { label: 'Hasta $7,500,000', value: 7500000 },
-    { label: 'Hasta $10,000,000', value: 10000000 },
-    { label: 'Hasta $15,000,000', value: 15000000 }
+    { label: 'Cualquier precio', value: 'todos', min: 0, max: 0 },
+    { label: 'Hasta $3 M', value: 'hasta-3', min: 0, max: 3000000 },
+    { label: '$3 M – $6 M', value: '3-6', min: 3000000, max: 6000000 },
+    { label: '$6 M – $10 M', value: '6-10', min: 6000000, max: 10000000 },
+    { label: 'Más de $10 M', value: 'mas-10', min: 10000000, max: 0 }
   ];
 
   constructor(
@@ -47,20 +48,37 @@ export class PropertiesComponent implements OnInit {
 
   ngOnInit(): void {
 
+    // Filtros que llegan desde el buscador de la portada
+    const initial = this.route.snapshot.queryParamMap;
+
+    const zona = initial.get('zona');
+    if (zona && this.zones.includes(zona)) {
+      this.zoneFilter = zona;
+    }
+
+    const tipo = initial.get('tipo');
+    if (tipo && this.propertyTypes.includes(tipo)) {
+      this.typeFilter = tipo;
+    }
+
+    const presupuesto = initial.get('presupuesto');
+    if (presupuesto && this.priceOptions.some(o => o.value === presupuesto)) {
+      this.priceRange = presupuesto;
+    }
+
     this.route.queryParamMap.subscribe(params => {
 
       const operation =
         params.get('operacion')?.toLowerCase();
 
-      if (
-        operation === 'venta' ||
-        operation === 'renta'
-      ) {
-        this.operationFilter = operation;
-        return;
-      }
+      this.operationFilter =
+        operation === 'venta' || operation === 'renta'
+          ? operation
+          : 'todas';
 
-      this.operationFilter = 'todas';
+      this.searchText = params.get('q')?.trim() ?? '';
+
+      this.visibleCount = this.pageSize;
 
     });
 
@@ -126,11 +144,22 @@ goBack(): void {
         this.typeFilter === 'todos' ||
         this.getType(property) === this.typeFilter;
 
+      const range =
+        this.priceOptions.find(o => o.value === this.priceRange);
+      const price = this.getPrice(property);
       const priceMatches =
-        this.maxPrice === 0 ||
-        this.getPrice(property) <= this.maxPrice;
+        !range ||
+        range.value === 'todos' ||
+        (
+          price >= range.min &&
+          (range.max === 0 || price <= range.max)
+        );
+
+      const textMatches =
+        propertyMatches(property, this.searchText);
 
       return (
+        textMatches &&
         operationMatches &&
         zoneMatches &&
         typeMatches &&
@@ -175,6 +204,19 @@ goBack(): void {
 
   }
 
+  clearSearch(): void {
+
+    this.searchText = '';
+
+    void this.router.navigate([], {
+      relativeTo: this.route,
+      queryParams: { q: null },
+      queryParamsHandling: 'merge',
+      replaceUrl: true
+    });
+
+  }
+
   /* =====================================================
      LIMPIAR
   ===================================================== */
@@ -183,9 +225,16 @@ goBack(): void {
 
     this.zoneFilter = 'todas';
     this.typeFilter = 'todos';
-    this.maxPrice = 0;
+    this.priceRange = 'todos';
+    this.operationFilter = 'todas';
+    this.searchText = '';
+    this.visibleCount = this.pageSize;
 
-    this.setOperation('todas');
+    void this.router.navigate([], {
+      relativeTo: this.route,
+      queryParams: {},
+      replaceUrl: true
+    });
 
   }
 

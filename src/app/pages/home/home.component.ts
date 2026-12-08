@@ -230,6 +230,33 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
 
   budget = '';
 
+  readonly searchZones: string[] = [
+    ...new Set(PROPERTIES.map(p => p.zone ?? p.location ?? 'Puebla'))
+  ].sort();
+
+  readonly searchTypes: string[] = [
+    ...new Set(PROPERTIES.map(p => String(p.type ?? '')).filter(Boolean))
+  ].sort();
+
+  private searchParamsCache: Record<string, string | null> = {};
+  private searchParamsKey = '';
+
+  /** Filtros que el botón Buscar envía al catálogo. */
+  get searchParams(): Record<string, string | null> {
+    const params = {
+      operacion: this.operation === 'Renta' ? 'renta' : 'venta',
+      zona: this.zone || null,
+      tipo: this.propertyType || null,
+      presupuesto: this.budget || null
+    };
+    const key = JSON.stringify(params);
+    if (key !== this.searchParamsKey) {
+      this.searchParamsKey = key;
+      this.searchParamsCache = params;
+    }
+    return this.searchParamsCache;
+  }
+
 
   /* =======================================================
      PROPIEDADES DESTACADAS
@@ -264,12 +291,16 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
           property =>
             property.featured
         )
+        .sort(
+          (a, b) =>
+            (a.featuredOrder ?? 99) - (b.featuredOrder ?? 99)
+        )
         .map(
                property => ({
 
             property,
 
-                        image: property.image
+            image: property.featuredImage ?? property.image
           })
         );
 

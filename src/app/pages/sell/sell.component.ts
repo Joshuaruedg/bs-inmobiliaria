@@ -1,5 +1,6 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { whatsappLink } from '../../core/whatsapp';
 
 @Component({
   selector: 'app-sell',
@@ -11,9 +12,7 @@ import { RouterLink } from '@angular/router';
 export class SellComponent {
 
   readonly whatsapp =
-    `https://wa.me/522221673601?text=${encodeURIComponent(
-      'Hola, quiero vender mi propiedad con BS Inmobiliaria.'
-    )}`;
+    whatsappLink({ interes: 'Vender mi propiedad' });
 
   readonly pillars = [
     {

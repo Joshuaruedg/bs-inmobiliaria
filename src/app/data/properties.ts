@@ -65,7 +65,7 @@ export const PROPERTIES: Property[] = [
       'Área de juegos',
       'Áreas comunes'
     ],
-    featured: true,
+    featured: false,
     story: {
       eyebrow: 'La residencia',
       title: 'Amplitud, diseño y espacios para disfrutar',
@@ -181,7 +181,7 @@ export const PROPERTIES: Property[] = [
       'Precio desde $2,480,000 MXN',
       'Casa terminada desde $2,580,000 MXN'
     ],
-    featured: true,
+    featured: false,
     priceLabel: 'Precio desde',
     story: {
       eyebrow: 'La residencia',
@@ -1146,7 +1146,9 @@ export const PROPERTIES: Property[] = [
       'Roof garden con vista a los volcanes',
       'Cuarto de servicio con baño completo'
     ],
-    featured: false,
+    featured: true,
+    featuredImage: 'images/propiedades/residencia-preventa-parque-tlaxcala/portada-destacada.jpg',
+    featuredOrder: 1,
     story: {
       eyebrow: 'La residencia',
       title: 'Amplitud y vistas desde la venta',
@@ -1886,7 +1888,8 @@ export const PROPERTIES: Property[] = [
       '3 lugares de estacionamiento y bodega',
       'Alberca techada, gimnasio y cine'
     ],
-    featured: false,
+    featured: true,
+    featuredImage: 'images/propiedades/penthouse-amueblado-sonata/06-vista-volcanes.jpg',
     story: {
       eyebrow: 'El penthouse',
       title: 'Vivir en lo alto de Lomas de Angelópolis',

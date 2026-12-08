@@ -185,20 +185,36 @@
       </a>
 
 
-      <a
-        routerLink="/propiedades"
+      <button
+        type="button"
         class="search-link"
-        aria-label="Buscar propiedades"
+        aria-label="Buscar en el sitio"
+        (click)="openSearch()"
       >
 
-        <span
-          class="search-icon"
-          aria-hidden="true"
-        ></span>
+        <svg class="search-svg" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" focusable="false">
+          <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+          <line x1="15.4" y1="15.4" x2="20.5" y2="20.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
 
-      </a>
+      </button>
 
     </nav>
+
+
+    <!-- BUSCAR (TABLET Y CELULAR) -->
+
+    <button
+      type="button"
+      class="mobile-search"
+      aria-label="Buscar en el sitio"
+      (click)="openSearch()"
+    >
+      <svg class="search-svg" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" focusable="false">
+          <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+          <line x1="15.4" y1="15.4" x2="20.5" y2="20.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+    </button>
 
 
     <!-- MENÚ -->
@@ -413,7 +429,7 @@
         </a>
 
         <a
-          href="https://wa.me/522221673601"
+          [href]="whatsapp"
           target="_blank"
           rel="noopener"
           class="panel-button"
@@ -451,3 +467,11 @@
   </div>
 
 </aside>
+
+
+<!-- BUSCADOR DEL SITIO -->
+
+<app-site-search
+  [open]="searchOpen"
+  (closed)="searchOpen = false"
+></app-site-search>

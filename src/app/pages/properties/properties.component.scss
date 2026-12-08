@@ -1410,3 +1410,36 @@
 .catalog-more span{color:#858d91;font-family:'Montserrat',Arial,sans-serif;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase}
 .catalog-more button{padding:16px 34px;border:1px solid #062f55;background:transparent;color:#062f55;font-family:'Montserrat',Arial,sans-serif;font-size:.62rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:background .3s ease,color .3s ease}
 .catalog-more button:hover{background:#062f55;color:#fff}
+
+/* Búsqueda desde la lupa */
+.search-chip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 22px;
+  padding: 14px 18px;
+  border-left: 2px solid var(--bs-gold);
+  background: #f4f7f7;
+  color: var(--bs-navy);
+  font-size: .86rem;
+}
+
+.search-chip strong {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.search-chip button {
+  border: 0;
+  background: transparent;
+  color: var(--bs-cyan);
+  font-family: var(--font-body);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}

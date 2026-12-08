@@ -1,0 +1,109 @@
+@if (open) {
+  <div class="search-overlay" role="dialog" aria-modal="true" aria-label="Buscar en el sitio">
+
+    <div class="search-backdrop" (click)="close()"></div>
+
+    <div class="search-panel">
+
+      <div class="search-inner">
+
+        <form class="search-form" (ngSubmit)="submit()">
+          <span class="search-glass" aria-hidden="true"></span>
+          <input
+            #searchInput
+            type="search"
+            name="q"
+            autocomplete="off"
+            placeholder="Busca por zona, tipo o desarrollo…"
+            aria-label="Buscar propiedades y páginas"
+            [ngModel]="query"
+            (ngModelChange)="onQueryChange($event)"
+          >
+          <button type="button" class="search-close" aria-label="Cerrar búsqueda" (click)="close()">
+            <span aria-hidden="true"></span>
+          </button>
+        </form>
+
+        @if (!hasQuery) {
+          <div class="search-suggestions">
+            <small>Búsquedas sugeridas</small>
+            <div>
+              @for (item of suggestions; track item) {
+                <button type="button" (click)="useSuggestion(item)">{{ item }}</button>
+              }
+            </div>
+          </div>
+        } @else {
+
+          <div class="search-results">
+
+            @if (propertyResults.length > 0) {
+              <section>
+                <header>
+                  <small>Propiedades</small>
+                  <span>{{ propertyResults.length }} {{ propertyResults.length === 1 ? 'resultado' : 'resultados' }}</span>
+                </header>
+
+                <ul class="result-properties">
+                  @for (property of propertyResults.slice(0, maxResults); track property.slug) {
+                    <li>
+                      <a [routerLink]="['/propiedades', property.slug]" (click)="close()">
+                        <img [src]="property.image" alt="" loading="lazy">
+                        <div>
+                          <strong>{{ property.title }}</strong>
+                          <span>{{ property.type }} · {{ property.zone }}</span>
+                          <em>
+                            {{ property.price | currency:'MXN':'symbol-narrow':'1.0-0' }}
+                            @if (property.operation === 'Renta') { /mes }
+                          </em>
+                        </div>
+                      </a>
+                    </li>
+                  }
+                </ul>
+
+                <a
+                  class="result-all"
+                  routerLink="/propiedades"
+                  [queryParams]="{ q: query.trim() }"
+                  (click)="close()"
+                >
+                  Ver {{ propertyResults.length === 1 ? 'el resultado' : 'los ' + propertyResults.length + ' resultados' }} en el catálogo
+                  <span aria-hidden="true">→</span>
+                </a>
+              </section>
+            }
+
+            @if (pageResults.length > 0) {
+              <section>
+                <header><small>En el sitio</small></header>
+                <ul class="result-pages">
+                  @for (page of pageResults; track page.url) {
+                    <li>
+                      <a [routerLink]="page.url" (click)="close()">
+                        <strong>{{ page.title }}</strong>
+                        <span>{{ page.description }}</span>
+                      </a>
+                    </li>
+                  }
+                </ul>
+              </section>
+            }
+
+            @if (propertyResults.length === 0 && pageResults.length === 0) {
+              <div class="search-empty">
+                <p>No encontramos resultados para <strong>“{{ query.trim() }}”</strong>.</p>
+                <span>Prueba con una zona (Lomas, Cholula), un tipo (casa, terreno) o escríbenos y te ayudamos a encontrarla.</span>
+                <a routerLink="/contacto" (click)="close()">Solicitar asesoría →</a>
+              </div>
+            }
+
+          </div>
+        }
+
+      </div>
+
+    </div>
+
+  </div>
+}
