@@ -2908,3 +2908,11 @@
     top: 30%;
   }
 }
+
+
+/* Foto destacada fija, sin zoom (máxima nitidez) */
+.featured-main img,
+.featured-main:hover img {
+  animation: none !important;
+  transform: none !important;
+}

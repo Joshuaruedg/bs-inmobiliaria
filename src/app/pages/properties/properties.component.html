@@ -206,23 +206,22 @@
 
         <div>
           <span class="results-label">
-            COLECCIÓN
+            BS Inmobiliaria · Puebla
           </span>
 
-          <h2>
-            {{ filteredProperties.length }}
-
-            {{
-            filteredProperties.length === 1
-            ? 'propiedad'
-            : 'propiedades'
-            }}
+          <h2 class="collection-title">
+            <em>Colección</em>
           </h2>
         </div>
 
-        <p>
-          Propiedades disponibles
-        </p>
+        <div class="catalog-sort">
+          <label for="catalog-sort">Ordenar por</label>
+          <select id="catalog-sort" name="catalog-sort" [(ngModel)]="sortOrder">
+            <option value="seleccion">Selección BS</option>
+            <option value="mayor">Mayor precio</option>
+            <option value="menor">Menor precio</option>
+          </select>
+        </div>
 
       </div>
 
@@ -238,6 +237,7 @@
             property; let i = $index) {
             <article
               class="property-card"
+              [style.--card-index]="i"
               >
               <a
                 class="property-image"
@@ -261,6 +261,17 @@
                   : 'EN VENTA'
                   }}
                 </span>
+                @if (isPresale(property)) {
+                  <span class="presale-badge">Preventa</span>
+                }
+                <span class="image-shade" aria-hidden="true"></span>
+                @if (getPhotoCount(property) > 1) {
+                  <span class="photo-count">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-2.5h6L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+                    {{ getPhotoCount(property) }}
+                  </span>
+                }
+                <span class="image-cta" aria-hidden="true">Ver propiedad</span>
               </a>
               <div class="property-body">
                 <div class="property-location">
@@ -283,15 +294,24 @@
                     {{ getBathrooms(property) }} baños
                   </span>
                   <span>
+                    {{ getParking(property) }} autos
+                  </span>
+                  <span>
                     {{ getConstruction(property) }} m²
                   </span>
                 </div>
                 <div class="property-footer">
                   <div class="property-price">
+                    @if (property.priceLabel) {
+                      <span class="price-label">
+                        {{ property.priceLabel === 'Precio de preventa' ? 'Preventa' : 'Desde' }}
+                      </span>
+                    }
                     {{
                     getPrice(property)
                     | currency:'MXN':'symbol-narrow':'1.0-0'
                     }}
+                    <small class="currency-code">MXN</small>
                     @if (getOperation(property) === 'renta') {
                       <small
                         >

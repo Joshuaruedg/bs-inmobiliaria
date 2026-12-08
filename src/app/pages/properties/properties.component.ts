@@ -25,6 +25,7 @@ export class PropertiesComponent implements OnInit {
 
   operationFilter: OperationFilter = 'todas';
   zoneFilter = 'todas';
+  sortOrder: 'seleccion' | 'mayor' | 'menor' = 'seleccion';
   typeFilter = 'todos';
   maxPrice = 0;
 
@@ -109,7 +110,7 @@ goBack(): void {
 
   get filteredProperties(): Property[] {
 
-    return this.properties.filter(property => {
+    const result = this.properties.filter(property => {
 
       const operationMatches =
         this.operationFilter === 'todas' ||
@@ -135,6 +136,16 @@ goBack(): void {
       );
 
     });
+
+    if (this.sortOrder === 'mayor') {
+      return [...result].sort((a, b) => this.getPrice(b) - this.getPrice(a));
+    }
+
+    if (this.sortOrder === 'menor') {
+      return [...result].sort((a, b) => this.getPrice(a) - this.getPrice(b));
+    }
+
+    return result;
 
   }
 
@@ -273,6 +284,17 @@ goBack(): void {
 
     return property.landSize ?? '-';
 
+  }
+
+  isPresale(property: Property): boolean {
+    return (
+      (property.priceLabel ?? '').toLowerCase().includes('preventa') ||
+      property.slug.includes('preventa')
+    );
+  }
+
+  getPhotoCount(property: Property): number {
+    return property.gallery?.length ?? 0;
   }
 
   getConstruction(

@@ -1211,3 +1211,197 @@
   }
 
 }
+
+/* =========================================================
+   COLECCIÓN · TÍTULO PREMIUM
+========================================================= */
+
+.catalog-results-header .results-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.catalog-results-header .results-label::before {
+  content: '';
+  width: 34px;
+  height: 1px;
+  background: currentColor;
+}
+
+.catalog-results-header h2.collection-title {
+  margin-top: 10px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.6rem, 4.2vw, 3.6rem);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 0.95;
+}
+
+.catalog-results-header h2.collection-title em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+
+.price-label {
+  display: inline-block;
+  margin-right: 6px;
+  vertical-align: 0.35em;
+  color: #079cb4;
+  font-size: 0.52rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .catalog-results-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
+/* =========================================================
+   CATÁLOGO · DETALLES PREMIUM
+========================================================= */
+
+.catalog-sort {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.catalog-sort label {
+  color: #858d91;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.catalog-sort select {
+  min-width: 170px;
+  padding: 10px 34px 10px 14px;
+  border: 1px solid rgba(6, 47, 85, 0.18);
+  background-color: #ffffff;
+  color: #062f55;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 0.66rem;
+  cursor: pointer;
+}
+
+.property-card {
+  animation: catalogCardIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(min(var(--card-index, 0), 8) * 70ms);
+}
+
+@keyframes catalogCardIn {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+
+.image-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(3, 25, 46, 0) 45%, rgba(3, 25, 46, 0.55) 100%);
+  opacity: 0.55;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+}
+
+.property-card:hover .image-shade {
+  opacity: 1;
+}
+
+.presale-badge {
+  position: absolute;
+  z-index: 3;
+  top: 16px;
+  right: 16px;
+  padding: 7px 12px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #079cb4;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 0.48rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.photo-count {
+  position: absolute;
+  z-index: 3;
+  right: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  background: rgba(3, 25, 46, 0.55);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 0.56rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.photo-count svg {
+  width: 13px;
+  height: 13px;
+}
+
+.image-cta {
+  position: absolute;
+  z-index: 3;
+  left: 16px;
+  bottom: 14px;
+  color: #ffffff;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.property-card:hover .image-cta {
+  opacity: 1;
+  transform: none;
+}
+
+.property-price {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.property-price .currency-code {
+  margin-left: 4px;
+  color: #81898e;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 0.5rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+@media (hover: none) {
+  .image-cta { display: none; }
+  .image-shade { opacity: 0.4; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .property-card { animation: none; }
+}
+
+@media (max-width: 640px) {
+  .catalog-sort { width: 100%; justify-content: space-between; }
+  .catalog-sort select { flex: 1; }
+}

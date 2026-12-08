@@ -70,291 +70,85 @@
      SERVICIOS
 ====================================================== -->
 
-<section class="services-section">
-
+<section class="services-atelier">
   <div class="services-container">
 
-    <div class="section-heading">
-
+    <div class="atelier-heading">
       <div>
-
-        <span class="eyebrow">
-          NUESTRO ACOMPAÑAMIENTO
-        </span>
-
-        <h2>
-          Cada operación merece
-          una estrategia distinta.
-        </h2>
-
+        <span class="eyebrow light">NUESTRO ACOMPAÑAMIENTO</span>
+        <h2>Cada operación merece <em>una estrategia distinta.</em></h2>
       </div>
-
-
       <p>
-        Nuestro trabajo combina conocimiento local, presentación,
-        seguimiento y acompañamiento para que cada paso tenga
-        una intención clara.
+        Conocimiento local, presentación, seguimiento y acompañamiento
+        para que cada paso tenga una intención clara.
       </p>
+    </div>
+
+    <div class="atelier-grid">
+
+      <ol class="atelier-list">
+        @for (service of services; track service.number; let i = $index) {
+          <li
+            class="atelier-item"
+            [class.is-active]="active === i"
+            (mouseenter)="setActive(i)"
+          >
+            <button
+              type="button"
+              class="atelier-row"
+              [attr.aria-expanded]="active === i"
+              (click)="setActive(i)"
+            >
+              <span class="atelier-num">{{ service.number }}</span>
+              <span class="atelier-title">{{ service.title }}</span>
+              <span class="atelier-kicker">{{ service.kicker }}</span>
+            </button>
+
+            <div class="atelier-detail">
+              <div class="atelier-detail-inner">
+                <img class="atelier-detail-img" [src]="service.image" [alt]="service.title" loading="lazy" decoding="async">
+                <p>{{ service.text }}</p>
+                <div class="atelier-actions">
+                  <a class="atelier-cta" [href]="whatsappFor(service)" target="_blank" rel="noopener">
+                    Solicitar asesoría <span aria-hidden="true">→</span>
+                  </a>
+                  @if (service.link) {
+                    <a class="atelier-link" [routerLink]="service.link.url">{{ service.link.label }}</a>
+                  }
+                </div>
+              </div>
+            </div>
+          </li>
+        }
+      </ol>
+
+      <aside class="atelier-visual" aria-hidden="true">
+        <div class="atelier-frame">
+          @for (service of services; track service.number; let i = $index) {
+            <img
+              [src]="service.image"
+              alt=""
+              [class.is-visible]="active === i"
+              loading="lazy"
+              decoding="async"
+            >
+          }
+          <div class="atelier-caption">
+            <span>{{ services[active].number }} / 07</span>
+            <strong>{{ services[active].kicker }}</strong>
+          </div>
+        </div>
+      </aside>
 
     </div>
 
-
-    <div class="services-grid">
-
-
-      <!-- SERVICIO 01 -->
-
-      <article class="service-item">
-
-        <span class="service-number">
-          01
-        </span>
-
-        <div class="service-copy">
-
-          <span class="service-kicker">
-            COMPRAR
-          </span>
-
-          <h3>
-            Compra de propiedades
-          </h3>
-
-          <p>
-            Buscamos, filtramos y analizamos opciones que se ajusten
-            a tu presupuesto, zona, estilo de vida y objetivos.
-          </p>
-
-        </div>
-
-        <span
-          class="service-mark"
-          aria-hidden="true"
-        >
-          +
-        </span>
-
-      </article>
-
-
-      <!-- SERVICIO 02 -->
-
-      <article class="service-item">
-
-        <span class="service-number">
-          02
-        </span>
-
-        <div class="service-copy">
-
-          <span class="service-kicker">
-            VENDER
-          </span>
-
-          <h3>
-            Venta y promoción
-          </h3>
-
-          <p>
-            Presentamos tu propiedad con contenido profesional,
-            estrategia comercial y seguimiento puntual a prospectos.
-          </p>
-
-          <a routerLink="/vende-con-nosotros" class="service-link">
-            Cómo vender con nosotros
-            <span aria-hidden="true">→</span>
-          </a>
-
-        </div>
-
-        <span
-          class="service-mark"
-          aria-hidden="true"
-        >
-          +
-        </span>
-
-      </article>
-
-
-      <!-- SERVICIO 03 -->
-
-      <article class="service-item">
-
-        <span class="service-number">
-          03
-        </span>
-
-        <div class="service-copy">
-
-          <span class="service-kicker">
-            ACOMPAÑAMIENTO
-          </span>
-
-          <h3>
-            Asesoría documental
-          </h3>
-
-          <p>
-            Te ayudamos a revisar el proceso, identificar requisitos
-            y avanzar con mayor claridad y seguridad.
-          </p>
-
-        </div>
-
-        <span
-          class="service-mark"
-          aria-hidden="true"
-        >
-          +
-        </span>
-
-      </article>
-
-
-      <!-- SERVICIO 04 -->
-
-      <article class="service-item">
-
-        <span class="service-number">
-          04
-        </span>
-
-        <div class="service-copy">
-
-          <span class="service-kicker">
-            INVERSIÓN
-          </span>
-
-          <h3>
-            Inversión inmobiliaria
-          </h3>
-
-          <p>
-            Evaluamos oportunidades por ubicación, precio, demanda,
-            entorno y potencial de crecimiento.
-          </p>
-
-        </div>
-
-        <span
-          class="service-mark"
-          aria-hidden="true"
-        >
-          +
-        </span>
-
-      </article>
-
-      <!-- SERVICIO 05 -->
-
-      <article class="service-item">
-
-        <span class="service-number">
-          05
-        </span>
-
-        <div class="service-copy">
-
-          <span class="service-kicker">
-            RENTAR
-          </span>
-
-          <h3>
-            Renta de propiedades
-          </h3>
-
-          <p>
-            Promovemos tu propiedad en renta, filtramos a los interesados
-            y te acompañamos con el contrato y la entrega del inmueble.
-          </p>
-
-        </div>
-
-        <span
-          class="service-mark"
-          aria-hidden="true"
-        >
-          +
-        </span>
-
-      </article>
-
-
-      <!-- SERVICIO 06 -->
-
-      <article class="service-item">
-
-        <span class="service-number">
-          06
-        </span>
-
-        <div class="service-copy">
-
-          <span class="service-kicker">
-            CONSTRUCCIÓN
-          </span>
-
-          <h3>
-            Construcción y desarrollo residencial
-          </h3>
-
-          <p>
-            Acompañamos proyectos residenciales desde el terreno y la
-            planeación hasta la obra terminada, lista para habitar o vender.
-          </p>
-
-        </div>
-
-        <span
-          class="service-mark"
-          aria-hidden="true"
-        >
-          +
-        </span>
-
-      </article>
-
-
-      <!-- SERVICIO 07 -->
-
-      <article class="service-item">
-
-        <span class="service-number">
-          07
-        </span>
-
-        <div class="service-copy">
-
-          <span class="service-kicker">
-            DESARROLLOS
-          </span>
-
-          <h3>
-            Comercialización de desarrollos inmobiliarios
-          </h3>
-
-          <p>
-            Diseñamos la estrategia de venta de desarrollos y preventas:
-            precios, presentación, promoción y atención a compradores.
-          </p>
-
-        </div>
-
-        <span
-          class="service-mark"
-          aria-hidden="true"
-        >
-          +
-        </span>
-
-      </article>
-
-
+    <div class="atelier-credentials">
+      <div><span>Certificación</span><strong>EC0110 · CONOCER</strong></div>
+      <div><span>Zonas</span><strong>Lomas de Angelópolis · Cholula · Atlixcáyotl</strong></div>
+      <div><span>Atención</span><strong>Lun a vie 9:00–18:00 · Sáb 9:00–16:00</strong></div>
     </div>
 
   </div>
-
 </section>
 
 

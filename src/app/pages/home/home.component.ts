@@ -338,6 +338,8 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
   readonly destinations = [
 
     {
+      anchor: 'lomas-de-angelopolis',
+
       name:
         'Lomas de Angelópolis',
 
@@ -349,6 +351,8 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
     },
 
     {
+      anchor: 'cholula',
+
       name:
         'Cholula',
 
@@ -360,6 +364,8 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
     },
 
     {
+      anchor: 'cuautlancingo',
+
       name:
         'Cuautlancingo',
 

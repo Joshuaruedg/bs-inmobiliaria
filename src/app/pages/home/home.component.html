@@ -473,7 +473,8 @@ DESTINOS
 
     @for (destination of destinations; track destination) {
       <a
-        routerLink="/propiedades"
+        routerLink="/descubrir/zonas-destacadas"
+        [fragment]="destination.anchor"
         class="destination-card"
         >
         <img

@@ -169,6 +169,7 @@
           </div>
 
 
+          @if (property.landSize > 0) {
           <div>
 
             <strong>
@@ -180,6 +181,7 @@
             </span>
 
           </div>
+          }
 
 
           <div>
@@ -189,7 +191,7 @@
             </strong>
 
             <span>
-              Construcción
+              {{ property.type === 'Departamento' ? 'Superficie' : 'Construcción' }}
             </span>
 
           </div>
