@@ -132,7 +132,7 @@ export const PROPERTIES: Property[] = [
   {
     id: 2,
     slug: 'casas-preventa-xilotzingo',
-    title: 'Casas en preventa en Xilotzingo',
+    title: 'Casas en venta en Xilotzingo',
     location: 'Xilotzingo, Puebla',
     zone: 'Xilotzingo',
     price: 2480000,
@@ -165,7 +165,7 @@ export const PROPERTIES: Property[] = [
       'images/propiedades/casas-preventa-xilotzingo/17-area-comun.jpg',
       'images/propiedades/casas-preventa-xilotzingo/18-sala-vista-2.jpg'
     ],
-    description: 'Casas en preventa en Xilotzingo, Puebla, con espacios funcionales, excelente iluminación natural y una distribución diseñada para aprovechar cada área del hogar. Cuentan con cocina integral equipada, patio trasero privado y tres recámaras.',
+    description: 'Casas en venta en Xilotzingo, Puebla, con espacios funcionales, excelente iluminación natural y una distribución diseñada para aprovechar cada área del hogar. Cuentan con cocina integral equipada, patio trasero privado y tres recámaras.',
     features: [
       'Sala',
       'Comedor',
@@ -178,7 +178,7 @@ export const PROPERTIES: Property[] = [
       'Iluminación natural',
       'Terreno desde 78 m²',
       'Construcción desde 109 m²',
-      'Precio de preventa desde $2,480,000 MXN',
+      'Precio desde $2,480,000 MXN',
       'Casa terminada desde $2,580,000 MXN'
     ],
     featured: true,
@@ -187,7 +187,7 @@ export const PROPERTIES: Property[] = [
       eyebrow: 'La residencia',
       title: 'Un hogar funcional, contemporáneo y lleno de luz',
       paragraphs: [
-        'Casas en preventa en Xilotzingo, Puebla, diseñadas para aprovechar cada espacio con una distribución funcional, acabados contemporáneos y excelente iluminación natural.',
+        'Casas en venta en Xilotzingo, Puebla, diseñadas para aprovechar cada espacio con una distribución funcional, acabados contemporáneos y excelente iluminación natural.',
         'Cada residencia cuenta con sala, comedor, cocina integral equipada, patio trasero privado y tres recámaras. La recámara principal integra vestidor y baño completo privado, creando un espacio cómodo y con mayor privacidad.'
       ]
     },
@@ -232,7 +232,7 @@ export const PROPERTIES: Property[] = [
           number: '04',
           title: 'Opciones de compra',
           items: [
-            'Preventa desde $2,480,000 MXN',
+            'Desde $2,480,000 MXN',
             'Casa terminada desde $2,580,000 MXN'
           ],
           amenities: true
@@ -1098,11 +1098,10 @@ export const PROPERTIES: Property[] = [
   {
     id: 11,
     slug: 'residencia-preventa-parque-tlaxcala',
-    title: 'Residencia en preventa con roof garden en Parque Tlaxcala',
+    title: 'Residencia en venta con roof garden en Parque Tlaxcala',
     location: 'Parque Tlaxcala, Lomas de Angelópolis, Puebla',
     zone: 'Lomas de Angelópolis',
     price: 6150000,
-    priceLabel: 'Precio de preventa',
     operation: 'Venta',
     type: 'Casa',
     bedrooms: 4,
@@ -1134,7 +1133,7 @@ export const PROPERTIES: Property[] = [
       'images/propiedades/residencia-preventa-parque-tlaxcala/19-bano-sala-tv.jpg',
       'images/propiedades/residencia-preventa-parque-tlaxcala/20-roof-garden.jpg'
     ],
-    description: 'Residencia en preventa en Parque Tlaxcala con sala a doble altura, cocina con isla y cubiertas de mármol negro, recámara en planta baja, recámara principal con vestidor con isla y roof garden con vista a los volcanes.',
+    description: 'Residencia en venta en Parque Tlaxcala con sala a doble altura, cocina con isla y cubiertas de mármol negro, recámara en planta baja, recámara principal con vestidor con isla y roof garden con vista a los volcanes.',
     features: [
       'Estacionamiento techado para 2 autos',
       'Sala con doble altura',
@@ -1150,9 +1149,9 @@ export const PROPERTIES: Property[] = [
     featured: false,
     story: {
       eyebrow: 'La residencia',
-      title: 'Amplitud y vistas desde la preventa',
+      title: 'Amplitud y vistas desde la venta',
       paragraphs: [
-        'Residencia en preventa en Parque Tlaxcala, Lomas de Angelópolis, con 315 m² de construcción sobre un terreno de 173 m².',
+        'Residencia en venta en Parque Tlaxcala, Lomas de Angelópolis, con 315 m² de construcción sobre un terreno de 173 m².',
         'La planta baja combina sala con doble altura, comedor con vista al jardín y cocina moderna con isla, cubiertas de mármol negro y torre de hornos, además de una recámara con clóset y baño completo.',
         'En el primer nivel, la recámara principal tiene vestidor con isla y doble lavamanos, y dos recámaras cuentan con walking closet y baño completo; el segundo nivel suma sala de TV, cuarto de servicio y roof garden con vista a los volcanes.'
       ]
@@ -1308,7 +1307,7 @@ export const PROPERTIES: Property[] = [
   {
     id: 13,
     slug: 'casas-preventa-lomas-iii',
-    title: 'Casas en preventa y entrega inmediata en Lomas de Angelópolis III',
+    title: 'Casas en venta en Lomas de Angelópolis III',
     location: 'Lomas de Angelópolis III, Puebla',
     zone: 'Lomas de Angelópolis',
     price: 3230000,
@@ -1343,9 +1342,9 @@ export const PROPERTIES: Property[] = [
       'images/propiedades/casas-preventa-lomas-iii/18-roof-garden-pergola.jpg',
       'images/propiedades/casas-preventa-lomas-iii/19-roof-garden-vista.jpg'
     ],
-    description: 'Residencias de tres niveles en Lomas de Angelópolis III, en preventa y entrega inmediata, con distribución personalizable, jardín privado desde 30 m² y roof garden. Precio final según modelo, terreno y equipamiento.',
+    description: 'Residencias de tres niveles en Lomas de Angelópolis III, en venta y con entrega inmediata, con distribución personalizable, jardín privado desde 30 m² y roof garden. Precio final según modelo, terreno y equipamiento.',
     features: [
-      'Preventa y entrega inmediata',
+      'Unidades con entrega inmediata',
       'Terreno de 105 m²',
       'Construcción desde 140 m²',
       '3 niveles',
@@ -1361,7 +1360,7 @@ export const PROPERTIES: Property[] = [
       eyebrow: 'El desarrollo',
       title: 'Una casa que se adapta a tu familia',
       paragraphs: [
-        'Residencias de tres niveles en Lomas de Angelópolis III, en preventa y con unidades de entrega inmediata; la entrega programada es para enero o marzo de 2027, según disponibilidad.',
+        'Residencias de tres niveles en Lomas de Angelópolis III, en venta y con unidades de entrega inmediata; la entrega programada es para enero o marzo de 2027, según disponibilidad.',
         'Cada casa tiene terreno de 105 m², construcción desde 140 m² y jardín privado desde 30 m², con distribución personalizable según el modelo y el avance de obra.',
         'Se puede elegir entre acabados Ceniza o Génova e integrar pérgolas, barandal de cristal, baño en planta baja, sistema de casa inteligente o paneles solares. El precio final depende del terreno, el modelo, la distribución y el equipamiento.'
       ]
@@ -1947,6 +1946,6324 @@ export const PROPERTIES: Property[] = [
             'Área infantil',
             'Terrazas',
             'Cine'
+          ],
+          amenities: true
+        }
+      ]
+    }
+  },
+  {
+    id: 19,
+    slug: 'casa-en-preventa-lomas-de-angelopolis-iii-rp4472',
+    title: 'Casa en venta Lomas de Angelópolis III',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 12950000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 6,
+    bathrooms: 7,
+    parking: 3,
+    landSize: 246,
+    constructionSize: 475,
+    image: 'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/principal.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/01.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/02.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/03.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/04.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/05.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/06.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/07.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/08.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/09.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/10.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/11.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/12.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/13.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/14.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/15.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/16.jpg',
+      'images/propiedades/casa-en-preventa-lomas-de-angelopolis-iii-rp4472/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 475 m² de construcción y terreno de 246 m².',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Facilidad para estacionarse',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina',
+      'Cocina integral',
+      'Cuarto de servicio',
+      'Dos plantas',
+      'Estudio',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Seguridad 24 horas',
+      'Cine',
+      'Gimnasio',
+      'Salón de usos múltiples',
+      'Estacionamiento techado',
+      'Recámara en planta baja',
+      'Área de juegos infantiles'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en venta Lomas de Angelópolis III',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 475 m² de construcción y terreno de 246 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Garage para 3 autos',
+            'Pasillo de servicio',
+            'Oficina con entrada independiente o recámara con baño completo',
+            'Cocina con isla',
+            'Cuarto de despensa',
+            'Cuarto de servicio con baño completo',
+            'Jardín con 50 m2',
+            'Sala a doble altura',
+            'Comedor con terraza',
+            'Cubo de escalera triple altura'
+          ]
+        },
+        {
+          number: '02',
+          title: '1er nivel',
+          items: [
+            'Sala TV',
+            'Habitación principal 32 m2 área de cama, vestidor amplio, baño con con doble regadera, tina, jardín interior en baño',
+            '2 recámaras secundarias con baño completo cada una y walking closet en ambas recámaras'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Roof garden',
+          items: [
+            'Sala de juegos o gimnasio con tarja',
+            'Medio baño',
+            'Pergolado en terraza',
+            'Área para asador con tarja',
+            '2 recámaras con closet y baño independiente cada una',
+            'Cuarto de lavado',
+            'Área de tendido',
+            'Bodega o cuarto de planchado'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 20,
+    slug: 'casa-en-venta-lomas-de-angelopolis-cascatta-se7749',
+    title: 'Casa en venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 3950000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 3.5,
+    parking: 2,
+    landSize: 145,
+    constructionSize: 207,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-se7749/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 207 m² de construcción y terreno de 145 m².',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Jardín',
+      'Roof garden',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 207 m² de construcción y terreno de 145 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Frente a área verde',
+            'Cisterna de 10,000 litros',
+            'Sistema de hidroneumático'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            'Medio Baño de vistas',
+            'Sala',
+            'Comedor con hermosa vista al jardín',
+            'Cocina con alacena',
+            'Bodeguita',
+            'Jardín trasero',
+            'Dos lugares de estacionamiento'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo Nivel',
+          items: [
+            'Recámara principal con vestidor, baño y balcón',
+            'Dos recámaras con closet y baño compartido (balcón con vista al jardín)'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Roof Garden',
+          items: [
+            'Cuarto de lavado',
+            'Área de tendido',
+            'Baño completo',
+            'Terraza'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 21,
+    slug: 'casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716',
+    title: 'Casa en venta Parque Lima Lomas de Angelópolis',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 4150000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 4,
+    parking: 2,
+    landSize: 145,
+    constructionSize: 284,
+    image: 'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/principal.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/01.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/02.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/03.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/04.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/05.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/06.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/07.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/08.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/09.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/10.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/11.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/12.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/13.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/14.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/15.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/16.jpg',
+      'images/propiedades/casa-en-venta-parque-lima-lomas-de-angelopolis-sr0716/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 284 m² de construcción y terreno de 145 m².',
+    features: [
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina',
+      'Cocina integral',
+      'Dos plantas',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Seguridad 24 horas',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en venta Parque Lima Lomas de Angelópolis',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 284 m² de construcción y terreno de 145 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Bonita vista al parque de las mariposas'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            'Cocina integral cerrada con acabado en granito, doble despensa y entrada independiente por la cochera',
+            'Sala comedor',
+            'Dos lugares de estacionamiento',
+            'Baño de visitas',
+            'Jardín trasero',
+            'Área de lavado'
+          ]
+        },
+        {
+          number: '03',
+          title: '1er nivel',
+          items: [
+            'Tres recámaras todas con baño y closet, la principal con vestidor y balcón',
+            'Clóset de blancos'
+          ]
+        },
+        {
+          number: '04',
+          title: '2do nivel',
+          items: [
+            'Roof garden con sala de tv',
+            'Medio baño',
+            'Terraza'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 22,
+    slug: 'casa-en-venta-lomas-de-angelopolis-cascatta-tf0430',
+    title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 6350000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 4.5,
+    parking: 2,
+    landSize: 181,
+    constructionSize: 350,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-tf0430/17.jpg'
+    ],
+    description: 'La casa cuenta con mosquiteros y cortinas automatizadas',
+    features: [
+      'Estacionamiento techado',
+      'Facilidad para estacionarse',
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Cuarto de servicio',
+      'Dos plantas',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'La casa cuenta con mosquiteros y cortinas automatizadas'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Cochera techada para dos autos',
+            'Baño de visitas',
+            'Cava y bodega',
+            'Sala',
+            'Comedor',
+            'Cocina con isla',
+            'Alacena',
+            'Jardín posterior'
+          ]
+        },
+        {
+          number: '02',
+          title: '1er nivel',
+          items: [
+            'Recamara principal con vestidor y baño completo con tina',
+            'Dos recamaras secundarias con closet y baño completo cada una',
+            'Sala de TV'
+          ]
+        },
+        {
+          number: '03',
+          title: '2doo nivel',
+          items: [
+            'Family room',
+            'Recamara secundaria con closet y baño completo',
+            'Área de lavado',
+            'Cuarto de servicio con baño',
+            'Terraza con pérgola'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 23,
+    slug: 'terreno-en-venta-haras-campestre-tr9999',
+    title: 'Terreno en Venta Harás Campestre',
+    location: 'Campestre Haras, Amozoc, Puebla',
+    zone: 'Amozoc',
+    price: 1500000,
+    operation: 'Venta',
+    type: 'Terreno',
+    bedrooms: 0,
+    bathrooms: 0,
+    parking: 0,
+    landSize: 396.4,
+    constructionSize: 0,
+    image: 'images/propiedades/terreno-en-venta-haras-campestre-tr9999/principal.jpg',
+    gallery: [
+      'images/propiedades/terreno-en-venta-haras-campestre-tr9999/principal.jpg',
+      'images/propiedades/terreno-en-venta-haras-campestre-tr9999/01.jpg',
+      'images/propiedades/terreno-en-venta-haras-campestre-tr9999/02.jpg',
+      'images/propiedades/terreno-en-venta-haras-campestre-tr9999/03.jpg',
+      'images/propiedades/terreno-en-venta-haras-campestre-tr9999/04.jpg',
+      'images/propiedades/terreno-en-venta-haras-campestre-tr9999/05.jpg',
+      'images/propiedades/terreno-en-venta-haras-campestre-tr9999/06.jpg'
+    ],
+    description: 'El terreno se encuentra en los primeros clúster a la entrada de Harás Campestre, cercano a tiendas de conveniencia, vigilancia 24/7.',
+    features: [
+      'Fraccionamiento privado',
+      'Seguridad 24 horas'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El terreno',
+      title: 'Terreno en Venta Harás Campestre',
+      paragraphs: [
+        'El terreno se encuentra en los primeros clúster a la entrada de Harás Campestre, cercano a tiendas de conveniencia, vigilancia 24/7.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Harás Campestre'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 24,
+    slug: 'casa-en-venta-cholula-ts5421',
+    title: 'Casa en Venta Cholula',
+    location: 'Cholula, San Pedro Cholula, Puebla',
+    zone: 'Cholula',
+    price: 3200000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 2.5,
+    parking: 2,
+    landSize: 97.5,
+    constructionSize: 171,
+    image: 'images/propiedades/casa-en-venta-cholula-ts5421/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-cholula-ts5421/principal.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/01.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/02.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/03.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/04.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/05.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/06.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/07.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/08.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/09.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/10.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/11.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/12.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/13.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/14.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/15.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/16.jpg',
+      'images/propiedades/casa-en-venta-cholula-ts5421/17.jpg'
+    ],
+    description: '¡Excelente iluminación y bonita vista!',
+    features: [
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Cholula',
+      paragraphs: [
+        '¡Excelente iluminación y bonita vista!'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Residencial Dávica Cholula',
+            'Conjunto cerrado 10 Casas',
+            'Vigilancia 24 horas',
+            'Área verde',
+            'Entrega inmediata'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            'Dos lugares de estacionamiento',
+            'Entrada doble altura',
+            'Baño visitas',
+            'Sala comedor con vista al jardín',
+            'Cocina con barra desayunadora',
+            'Área de lavado',
+            'Jardín trasero'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Primer nivel',
+          items: [
+            'Sala de TV',
+            'Dos recámaras secundarias con clóset, baño completo compartido'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Segundo nivel',
+          items: [
+            'Recámara principal con balcón, clóset y baño completo',
+            'Roof garden con terraza'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 25,
+    slug: 'consultorio-en-venta-torres-medicas-angelopolis-tt8515',
+    title: 'Consultorio en Venta Torres Médicas Angelópolis',
+    location: 'Ciudad Judicial, San Andrés Cholula, Puebla',
+    zone: 'Cholula',
+    price: 2268000,
+    operation: 'Venta',
+    type: 'Local comercial',
+    bedrooms: 0,
+    bathrooms: 0.5,
+    parking: 0,
+    landSize: 0,
+    constructionSize: 33,
+    image: 'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/principal.jpg',
+    gallery: [
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/principal.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/01.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/02.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/03.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/04.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/05.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/06.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/07.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/08.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/09.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/10.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/11.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/12.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/13.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/14.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/15.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/16.jpg',
+      'images/propiedades/consultorio-en-venta-torres-medicas-angelopolis-tt8515/17.jpg'
+    ],
+    description: '¡Impulsa tu práctica médica en una de las zonas más exclusivas de Puebla!',
+    features: [
+      'Accesible para adultos mayores',
+      'Accesible para personas con discapacidad',
+      'Aire acondicionado',
+      'Seguridad 24 horas'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La propiedad',
+      title: 'Consultorio en Venta Torres Médicas Angelópolis',
+      paragraphs: [
+        '¡Impulsa tu práctica médica en una de las zonas más exclusivas de Puebla!',
+        'Perfecto para médicos, especialistas y profesionales de la salud que buscan comodidad, conectividad y un entorno seguro.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Este consultorio te ofrece',
+          items: [
+            'Uso de suelo comercial',
+            'Seguridad privada, sistema contra incendios y alarma',
+            'Aire acondicionado, elevadores y puertas eléctricas',
+            'Ubicación estratégica cerca de Angelópolis y el CCU BUAP',
+            'Fácil acceso por Periférico y Vía Atlixcáyotl',
+            'Espacio funcional y moderno'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 26,
+    slug: 'departamento-en-venta-zona-ciudad-judicial-tt9850',
+    title: 'Departamento en Venta Zona Ciudad Judicial',
+    location: 'Ciudad Judicial, San Andrés Cholula, Puebla',
+    zone: 'Cholula',
+    price: 3335000,
+    priceLabel: 'Precio desde',
+    operation: 'Venta',
+    type: 'Departamento',
+    bedrooms: 3,
+    bathrooms: 2,
+    parking: 2,
+    landSize: 0,
+    constructionSize: 120,
+    image: 'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/principal.jpg',
+    gallery: [
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/principal.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/01.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/02.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/03.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/04.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/05.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/06.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/07.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/08.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/09.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/10.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/11.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/12.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/13.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/14.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/15.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/16.jpg',
+      'images/propiedades/departamento-en-venta-zona-ciudad-judicial-tt9850/17.jpg'
+    ],
+    description: 'Excelente ubicación, cerca de Blvd Atlixco, Periférico y Ciudad judicial, zona Ibero y Anáhuac',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Facilidad para estacionarse',
+      'Roof garden',
+      'Terraza',
+      'Accesible para adultos mayores',
+      'Accesible para personas con discapacidad',
+      'Cocina equipada',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas',
+      'Alberca',
+      'Área de juegos infantiles',
+      'Fogatero',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El departamento',
+      title: 'Departamento en Venta Zona Ciudad Judicial',
+      paragraphs: [
+        'Excelente ubicación, cerca de Blvd Atlixco, Periférico y Ciudad judicial, zona Ibero y Anáhuac'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Elevador',
+            '4 depas por piso',
+            'Vigilancia 24 horas',
+            'Solo 36 departamentos'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Departamento',
+          items: [
+            '3 recámaras',
+            '2 baños completos',
+            '2 cajones de estacionamiento',
+            'Recámara principal con baño completo y vestidor',
+            'Recámaras secundarias con closet y baño compartido',
+            'Cocina integral con barra desayunadora',
+            'Sala comedor con balcón, hermosa vista',
+            'Cuarto de lavado'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Amenidades',
+          items: [
+            'Sky Lounge',
+            'Coworking',
+            'Alberca',
+            'Gym',
+            'Kids Garden',
+            'Pet garden',
+            'Lobby',
+            'Asadores',
+            'Jardín'
+          ],
+          amenities: true
+        }
+      ]
+    }
+  },
+  {
+    id: 27,
+    slug: 'casa-en-venta-lomas-de-angelopolis-ii-ty0569',
+    title: 'Casa en Venta Lomas de Angelópolis II',
+    location: 'Lomas de Angelópolis II, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 7150000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 5.5,
+    parking: 2,
+    landSize: 200,
+    constructionSize: 343,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-ty0569/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis II, San Andrés Cholula, con 343 m² de construcción y terreno de 200 m².',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Roof garden',
+      'Terraza',
+      'Cocina equipada',
+      'Estudio',
+      'Fraccionamiento privado',
+      'Recámara en planta baja',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis II',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis II, San Andrés Cholula, con 343 m² de construcción y terreno de 200 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Recámara con baño completo y clóset',
+            'Cocina cerrada con barra de granito',
+            'Sala Comedor con doble altura',
+            'Patio de servicio',
+            'Estudio',
+            '2 lugares de estacionamiento',
+            'Baño de visitas',
+            'Jardín'
+          ]
+        },
+        {
+          number: '02',
+          title: '1er nivel',
+          items: [
+            '2 recámaras secundarias con clóset y baño completo',
+            'Recámara principal con vestidor y baño completo'
+          ]
+        },
+        {
+          number: '03',
+          title: '2do nivel',
+          items: [
+            'Barra con tarja',
+            'Medio baño',
+            '2 terrazas con bonita vista'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 28,
+    slug: 'casa-en-venta-lomas-de-angelopolis-iii-ty6713',
+    title: 'Casa en Venta Lomas de Angelópolis III',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 11300000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 5,
+    parking: 3,
+    landSize: 306,
+    constructionSize: 470,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-ty6713/17.jpg'
+    ],
+    description: 'Casa nueva ubicada en una de las mejores zonas de Lomas de Angelópolis.',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Facilidad para estacionarse',
+      'Garaje',
+      'Jardín',
+      'Terraza',
+      'Cocina integral',
+      'Cuarto de servicio',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Cine',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis III',
+      paragraphs: [
+        'Casa nueva ubicada en una de las mejores zonas de Lomas de Angelópolis.',
+        'Inmejorable vista, excelentes amenidades; casa club con salón de fiestas, elevador, estacionamiento de visitas, gimnasio, terraza, salón de niños y adultos, centro de negocios.',
+        'Planta baja: Recibidor decorativo a doble altura, estudio, baño de visitas, salón de juegos o recámara en planta baja con baño completo, cocina amplia con isla, torre de hornos e instalación para lavavajillas, terraza desayunador en el jardín, sala comedor a doble altura con chimenea, tres lugares de estacionamiento semi techado.',
+        'Primer nivel: Recámara principal con vestidor, baño con tina, doble lavamanos.'
+      ]
+    }
+  },
+  {
+    id: 29,
+    slug: 'terreno-en-venta-parque-veracruz-uk1012',
+    title: 'Terreno en Venta Parque Veracruz',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 1407120,
+    operation: 'Venta',
+    type: 'Terreno',
+    bedrooms: 0,
+    bathrooms: 0,
+    parking: 0,
+    landSize: 127.92,
+    constructionSize: 0,
+    image: 'images/propiedades/terreno-en-venta-parque-veracruz-uk1012/principal.jpg',
+    gallery: [
+      'images/propiedades/terreno-en-venta-parque-veracruz-uk1012/principal.jpg',
+      'images/propiedades/terreno-en-venta-parque-veracruz-uk1012/01.jpg',
+      'images/propiedades/terreno-en-venta-parque-veracruz-uk1012/02.jpg',
+      'images/propiedades/terreno-en-venta-parque-veracruz-uk1012/03.jpg'
+    ],
+    description: 'Terreno en venta en Lomas de Angelópolis III, San Andrés Cholula, con terreno de 127.92 m².',
+    features: [
+      'Área de juegos infantiles',
+      'Gimnasio',
+      'Salón de usos múltiples',
+      'Calefacción'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El terreno',
+      title: 'Terreno en Venta Parque Veracruz',
+      paragraphs: [
+        'Terreno en venta en Lomas de Angelópolis III, San Andrés Cholula, con terreno de 127.92 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Parque Veracruz'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Superficie 127.92 m2',
+            'Precio $11,000 m2',
+            'Precio de venta: $1’407,120.00'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 30,
+    slug: 'terreno-en-venta-gran-reserva-lomas-de-angelopolis-ux3016',
+    title: 'Terreno en Venta Gran Reserva Lomas de Angelópolis',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 3318101,
+    operation: 'Venta',
+    type: 'Terreno',
+    bedrooms: 0,
+    bathrooms: 0,
+    parking: 0,
+    landSize: 258.21,
+    constructionSize: 0,
+    image: 'images/propiedades/terreno-en-venta-gran-reserva-lomas-de-angelopolis-ux3016/principal.jpg',
+    gallery: [
+      'images/propiedades/terreno-en-venta-gran-reserva-lomas-de-angelopolis-ux3016/principal.jpg',
+      'images/propiedades/terreno-en-venta-gran-reserva-lomas-de-angelopolis-ux3016/01.jpg',
+      'images/propiedades/terreno-en-venta-gran-reserva-lomas-de-angelopolis-ux3016/02.jpg',
+      'images/propiedades/terreno-en-venta-gran-reserva-lomas-de-angelopolis-ux3016/03.jpg'
+    ],
+    description: 'Oportunidad única para invertir o construir la casa de tus sueños en Gran Reserva, uno de los desarrollos más exclusivos y con mayor plusvalía de la zona. Este terreno cuenta con una superficie de 258.218 m², ideal para un proyecto residencial con amplios…',
+    features: [
+      'Fraccionamiento privado',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El terreno',
+      title: 'Terreno en Venta Gran Reserva Lomas de Angelópolis',
+      paragraphs: [
+        'Oportunidad única para invertir o construir la casa de tus sueños en Gran Reserva, uno de los desarrollos más exclusivos y con mayor plusvalía de la zona. Este terreno cuenta con una superficie de 258.218 m², ideal para un proyecto residencial con amplios espacios y diseño personalizado.',
+        'Ubicado dentro de un entorno planeado, con acceso controlado, áreas verdes y una excelente conectividad a vialidades principales, escuelas, centros comerciales y servicios. Gran Reserva se distingue por su tranquilidad, seguridad y calidad de vida.',
+        'Ideal para quienes buscan invertir en una zona de alta demanda o desarrollar un patrimonio sólido en un entorno exclusivo.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Características',
+          items: [
+            'Superficie: 258.218 m²',
+            'Precio: $3,318,101'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 31,
+    slug: 'casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358',
+    title: 'Casa en Venta Zona Azul Lomas de Angelópolis',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 5900000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 4,
+    parking: 2,
+    landSize: 172,
+    constructionSize: 302,
+    image: 'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/principal.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/01.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/02.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/03.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/04.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/05.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/06.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/07.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/08.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/09.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/10.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/11.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/12.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/13.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/14.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/15.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/16.jpg',
+      'images/propiedades/casa-en-venta-zona-azul-lomas-de-angelopolis-uz5358/17.jpg'
+    ],
+    description: 'La casa cuenta con doble frente, paneles solares, preparación para auto eléctrico, preparación para aire acondicionado, gas natural',
+    features: [
+      'Facilidad para estacionarse',
+      'Garaje',
+      'Parrilla',
+      'Roof garden',
+      'Cocina integral',
+      'Cuarto de servicio',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Zona Azul Lomas de Angelópolis',
+      paragraphs: [
+        'La casa cuenta con doble frente, paneles solares, preparación para auto eléctrico, preparación para aire acondicionado, gas natural'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Amplia cocina con alacena, isla',
+            'Sala, comedor, con muy buena iluminación',
+            'Recibidor',
+            'Baño de visitas',
+            'Área de lavado techado'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer nivel',
+          items: [
+            'Recámara principal con baño completo, vestidor y balcón',
+            '2 recámaras secundarias con baño completo cada una, clóset amplio y balcón',
+            'Clóset de blancos'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Roof Garden',
+          items: [
+            'Oficina con medio baño y terraza',
+            'Cuarto de servicio con baño completo',
+            'Terraza con tarja y barra'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 32,
+    slug: 'casa-dos-recamaras-en-venta-cholula-vb8213',
+    title: 'Casa Dos recamaras en Venta Cholula',
+    location: 'Atzala, San Andrés Cholula, Puebla',
+    zone: 'Cholula',
+    price: 3090000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 2,
+    bathrooms: 2.5,
+    parking: 2,
+    landSize: 84.5,
+    constructionSize: 145,
+    image: 'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/principal.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/01.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/02.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/03.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/04.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/05.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/06.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/07.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/08.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/09.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/10.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/11.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/12.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/13.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/14.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/15.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/16.jpg',
+      'images/propiedades/casa-dos-recamaras-en-venta-cholula-vb8213/17.jpg'
+    ],
+    description: 'Casa en venta en Atzala, San Andrés Cholula, con 145 m² de construcción y terreno de 84.5 m².',
+    features: [
+      'Estacionamiento techado',
+      'Garaje',
+      'Terraza',
+      'Cocina integral',
+      'Hidroneumático'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa Dos recamaras en Venta Cholula',
+      paragraphs: [
+        'Casa en venta en Atzala, San Andrés Cholula, con 145 m² de construcción y terreno de 84.5 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Atrás de UDLAP'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            'Cochera para 2 autos',
+            'Baño de visitas',
+            'Sala',
+            'Comedor',
+            'Cocina abierta',
+            'Jardín'
+          ]
+        },
+        {
+          number: '03',
+          title: '1er nivel',
+          items: [
+            '2 habitaciones con clóset y baño completo cada una',
+            'Espacio para oficina'
+          ]
+        },
+        {
+          number: '04',
+          title: '2do nivel',
+          items: [
+            'Área de lavado',
+            '2 terrazas posterior y frontal con vista a los volcanes'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 33,
+    slug: 'casa-en-venta-lomas-de-angelopolis-iii-vb8725',
+    title: 'Casa en venta Lomas de Angelópolis III',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 5600000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 5,
+    parking: 2,
+    landSize: 335,
+    constructionSize: 165,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-vb8725/16.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 165 m² de construcción y terreno de 335 m².',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Roof garden',
+      'Terraza',
+      'Cocina equipada',
+      'Cocina integral',
+      'Cuarto de servicio',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en venta Lomas de Angelópolis III',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 165 m² de construcción y terreno de 335 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Lomas de Angelópolis'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            'Sala',
+            'Comedor',
+            'Cocina equipada',
+            'Medio baño',
+            'Bodega',
+            'Jardín',
+            'Triple altura',
+            '2 lugares de estacionamiento'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Primer nivel',
+          items: [
+            'Sala TV',
+            '3 recámaras con baño completo, principal con vestidor',
+            'Terraza'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Segundo nivel',
+          items: [
+            '4ta recámara con baño completo',
+            'Estudio',
+            'Área de lavado',
+            'Medio baño',
+            'Family Room',
+            'Roof Garden'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 34,
+    slug: 'casa-en-preventa-zona-sur-puebla-vc1576',
+    title: 'Casa en Venta Zona Sur Puebla',
+    location: 'Mayorazgo, Puebla',
+    zone: 'Puebla',
+    price: 2635000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 3.5,
+    parking: 2,
+    landSize: 77,
+    constructionSize: 140,
+    image: 'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/principal.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/01.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/02.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/03.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/04.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/05.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/06.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/07.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/08.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/09.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/10.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/11.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/12.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/13.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/14.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/15.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/16.jpg',
+      'images/propiedades/casa-en-preventa-zona-sur-puebla-vc1576/17.jpg'
+    ],
+    description: 'A 4 min del nuevo plantel IPN y plaza centro sur',
+    features: [
+      'Cisterna',
+      'Terraza',
+      'Cocina integral'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Zona Sur Puebla',
+      paragraphs: [
+        'A 4 min del nuevo plantel IPN y plaza centro sur'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Zona Sur'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            'Cochera para 2 autos',
+            'Sala',
+            'Comedor',
+            'Baño de visitas',
+            'Cocina integral'
+          ]
+        },
+        {
+          number: '03',
+          title: '1er nivel',
+          items: [
+            '2 habitaciones con baño completo'
+          ]
+        },
+        {
+          number: '04',
+          title: '2do nivel',
+          items: [
+            '1 habitación con baño completo',
+            'Área de lavado',
+            'Roof Garden'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 35,
+    slug: 'departamento-en-venta-enfrente-de-udlap-vc7820',
+    title: 'Departamento en Venta Enfrente de UDLAP',
+    location: 'San Andrés Cholula Centro, San Andrés Cholula, Puebla',
+    zone: 'Cholula',
+    price: 3200000,
+    operation: 'Venta',
+    type: 'Departamento',
+    bedrooms: 3,
+    bathrooms: 2,
+    parking: 0,
+    landSize: 0,
+    constructionSize: 125,
+    image: 'images/propiedades/departamento-en-venta-enfrente-de-udlap-vc7820/principal.jpg',
+    gallery: [
+      'images/propiedades/departamento-en-venta-enfrente-de-udlap-vc7820/principal.jpg',
+      'images/propiedades/departamento-en-venta-enfrente-de-udlap-vc7820/01.jpg',
+      'images/propiedades/departamento-en-venta-enfrente-de-udlap-vc7820/02.jpg',
+      'images/propiedades/departamento-en-venta-enfrente-de-udlap-vc7820/03.jpg',
+      'images/propiedades/departamento-en-venta-enfrente-de-udlap-vc7820/04.jpg',
+      'images/propiedades/departamento-en-venta-enfrente-de-udlap-vc7820/05.jpg',
+      'images/propiedades/departamento-en-venta-enfrente-de-udlap-vc7820/06.jpg',
+      'images/propiedades/departamento-en-venta-enfrente-de-udlap-vc7820/07.jpg',
+      'images/propiedades/departamento-en-venta-enfrente-de-udlap-vc7820/08.jpg'
+    ],
+    description: 'Departamento en venta en San Andrés Cholula Centro, San Andrés Cholula, con 125 m² de construcción.',
+    features: [
+      'Garaje',
+      'Fraccionamiento privado'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El departamento',
+      title: 'Departamento en Venta Enfrente de UDLAP',
+      paragraphs: [
+        'Departamento en venta en San Andrés Cholula Centro, San Andrés Cholula, con 125 m² de construcción.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'A tan solo unos metros de udlap',
+            'Ideal para inversionistas'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            '3 recámaras',
+            '2 baños completos',
+            'Cuarto de servicio',
+            '1 estacionamiento',
+            'Sala comedor con terraza',
+            'Elevador',
+            'Tercer nivel',
+            'Vigilancia 24 horas',
+            'Superficie 125 m2'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 36,
+    slug: 'casa-en-venta-atras-de-plaza-san-diego-vd2348',
+    title: 'Casa en venta atrás de Plaza San Diego',
+    location: 'San Andrés Cholula Centro, San Andrés Cholula, Puebla',
+    zone: 'Cholula',
+    price: 3400000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 4.5,
+    parking: 2,
+    landSize: 118,
+    constructionSize: 237,
+    image: 'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/principal.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/01.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/02.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/03.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/04.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/05.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/06.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/07.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/08.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/09.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/10.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/11.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/12.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/13.jpg',
+      'images/propiedades/casa-en-venta-atras-de-plaza-san-diego-vd2348/14.jpg'
+    ],
+    description: 'Exclusivo fraccionamiento con barda perimetral, caseta y plumas de acceso, cámaras de circuito cerrado, cerco eléctrico, servicios ocultos, Áreas verdes, casa club, gym.',
+    features: [
+      'Facilidad para estacionarse',
+      'Jardín',
+      'Roof garden',
+      'Cocina equipada',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en venta atrás de Plaza San Diego',
+      paragraphs: [
+        'Exclusivo fraccionamiento con barda perimetral, caseta y plumas de acceso, cámaras de circuito cerrado, cerco eléctrico, servicios ocultos, Áreas verdes, casa club, gym.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Cochera techada para 2 autos',
+            'Medio baño',
+            'Sala y comedor',
+            'Cocina equipada con cubierta de mármol de granito con isla',
+            'Jardín'
+          ]
+        },
+        {
+          number: '02',
+          title: '1er nivel',
+          items: [
+            '3 recamaras cada una con baño completo y closet, la recámara principal cuenta con vestidor'
+          ]
+        },
+        {
+          number: '03',
+          title: '2do nivel',
+          items: [
+            'Family Room con baño completo',
+            'Roof Garden con asador y tarja',
+            'Cuarto de lavado'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 37,
+    slug: 'casa-una-planta-preventa-lomas-de-angelopolis-ve0695',
+    title: 'Casa Una Planta Venta Lomas de Angelópolis',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 2795000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 2,
+    bathrooms: 2,
+    parking: 2,
+    landSize: 136,
+    constructionSize: 115,
+    image: 'images/propiedades/casa-una-planta-preventa-lomas-de-angelopolis-ve0695/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-una-planta-preventa-lomas-de-angelopolis-ve0695/principal.jpg',
+      'images/propiedades/casa-una-planta-preventa-lomas-de-angelopolis-ve0695/01.jpg',
+      'images/propiedades/casa-una-planta-preventa-lomas-de-angelopolis-ve0695/02.jpg',
+      'images/propiedades/casa-una-planta-preventa-lomas-de-angelopolis-ve0695/03.jpg',
+      'images/propiedades/casa-una-planta-preventa-lomas-de-angelopolis-ve0695/04.jpg',
+      'images/propiedades/casa-una-planta-preventa-lomas-de-angelopolis-ve0695/05.jpg'
+    ],
+    description: 'Casa en venta de una sola planta, ideal para personas mayores o estudiantes.',
+    features: [
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Una sola planta',
+      'Área de juegos infantiles',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa Una Planta Venta Lomas de Angelópolis',
+      paragraphs: [
+        'Casa en venta de una sola planta, ideal para personas mayores o estudiantes.',
+        'Muy cerca del nuevo chedraui frente a gran reserva.',
+        'Garantía por escrito 12 meses ante vicios ocultos, 5 años en estructura.',
+        'Amenidades: casa club con salón de fiestas, jardín con juegos infantiles, gym, vigilancia 24/7'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Lomas de Angelópolis parque Aguascalientes,'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Sala comedor',
+            'Cocina integral con cubierta de mármol y alacena',
+            '2 recamaras con baño completo y closet',
+            'Jardín trasero',
+            'Altura interna 2.75 cm Cochera techada para 2 autos',
+            'Cuarto de lavado hidroneumático, Cisterna de 10000 Lts, gas estacionario'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 38,
+    slug: 'departamento-en-venta-bello-horizonte-vi5423',
+    title: 'Departamento en Venta Bello Horizonte',
+    location: 'Bello Horizonte, Puebla',
+    zone: 'Puebla',
+    price: 2690000,
+    operation: 'Venta',
+    type: 'Departamento',
+    bedrooms: 2,
+    bathrooms: 2,
+    parking: 1,
+    landSize: 0,
+    constructionSize: 100,
+    image: 'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/principal.jpg',
+    gallery: [
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/principal.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/01.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/02.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/03.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/04.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/05.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/06.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/07.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/08.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/09.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/10.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/11.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/12.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/13.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/14.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/15.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/16.jpg',
+      'images/propiedades/departamento-en-venta-bello-horizonte-vi5423/17.jpg'
+    ],
+    description: 'Departamento en venta en Bello Horizonte, con 100 m² de construcción.',
+    features: [
+      'Estacionamiento techado',
+      'Cocina integral',
+      'Área de juegos infantiles',
+      'Gimnasio'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El departamento',
+      title: 'Departamento en Venta Bello Horizonte',
+      paragraphs: [
+        'Departamento en venta en Bello Horizonte, con 100 m² de construcción.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Bello Horizonte , muy cerca del SAT'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Superficie 100 m2',
+            'Dos recámaras',
+            'Dos baños completos',
+            'Sala comedor',
+            'Área de lavado con clóset de blancos',
+            'Cocina integral con parrilla, acabos en granito y gabinetes al alto brillo',
+            'Un lugar de estacionamiento (opción eleva autos con costo)',
+            'Bodega de almacenamiento'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Áreas comunes',
+          items: [
+            'Roof garden',
+            'Terraza con asador',
+            'Gym',
+            'Salón de fiestas',
+            'Hermosa vista'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 39,
+    slug: 'departamento-en-venta-mayorazgo-vj5510',
+    title: 'Departamento en Venta Mayorazgo',
+    location: 'Mayorazgo, Puebla',
+    zone: 'Puebla',
+    price: 2420000,
+    operation: 'Venta',
+    type: 'Departamento',
+    bedrooms: 3,
+    bathrooms: 2,
+    parking: 2,
+    landSize: 0,
+    constructionSize: 121,
+    image: 'images/propiedades/departamento-en-venta-mayorazgo-vj5510/principal.jpg',
+    gallery: [
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/principal.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/01.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/02.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/03.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/04.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/05.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/06.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/07.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/08.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/09.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/10.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/11.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/12.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/13.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/14.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/15.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/16.jpg',
+      'images/propiedades/departamento-en-venta-mayorazgo-vj5510/17.jpg'
+    ],
+    description: 'Departamento en venta en Mayorazgo, con 121 m² de construcción.',
+    features: [
+
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El departamento',
+      title: 'Departamento en Venta Mayorazgo',
+      paragraphs: [
+        'Departamento en venta en Mayorazgo, con 121 m² de construcción.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Características',
+          items: [
+            '2 lugares de estacionamiento techado',
+            'Cocina integral con barra',
+            'Sala',
+            'Comedor con balcón',
+            '3 habitaciones con clóset, principal cuenta con baño completo',
+            'Secundarias con balcón cada una',
+            'Baño de visitas que se comparte con recámaras secundarias',
+            'Piso 2',
+            'Área de lavado',
+            'Roof garden común con hermosa vista'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 40,
+    slug: 'casa-en-venta-lomas-de-angelopolis-cascatta-vk5015',
+    title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 8880000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 5,
+    bathrooms: 6.5,
+    parking: 2,
+    landSize: 199,
+    constructionSize: 391,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vk5015/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 391 m² de construcción y terreno de 199 m².',
+    features: [
+      'Cisterna',
+      'Estacionamiento techado',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Aire acondicionado',
+      'Chimenea',
+      'Cocina equipada',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 391 m² de construcción y terreno de 199 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta Baja',
+          items: [
+            'Sala con doble altura',
+            'Comedor',
+            'Cocina equipada con alacena, isla con barra de granito',
+            'Recamara con clóset, baño completo',
+            'Baño para visitas',
+            'Jardín posterior',
+            'Cochera techada para 2 autos'
+          ]
+        },
+        {
+          number: '02',
+          title: '1er nivel',
+          items: [
+            'Recámara principal con amplio vestidor, baño completo y balcón',
+            'Dos recamaras secundarias con baño completo y balcón'
+          ]
+        },
+        {
+          number: '03',
+          title: '2do nivel',
+          items: [
+            'Family room',
+            'Baño de visitas',
+            'Barra de cantina con tarja',
+            'Recámara con baño completo',
+            'Roof garden, mueble de granito con tarja'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 41,
+    slug: 'casa-en-venta-lomas-de-angelopolis-cascatta-vl8769',
+    title: 'Casa en venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 6500000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 5.5,
+    parking: 2,
+    landSize: 180,
+    constructionSize: 340,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vl8769/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 340 m² de construcción y terreno de 180 m².',
+    features: [
+      'Cisterna',
+      'Estacionamiento techado',
+      'Garaje',
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 340 m² de construcción y terreno de 180 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Cascatta'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            'Acceso principal',
+            'Cochera para 2 autos',
+            'Recámara con baño completo y clóset',
+            'Sala comedor amplio',
+            'Cocina integral, isla, alacena, torre de hornos',
+            '1/2 baño de visitas',
+            'Jardín'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Primer nivel',
+          items: [
+            'Sala de tv',
+            'Recamara principal con vestidor y baño completo con tina',
+            '2 recamaras secundarias con clóset y baño completo cada una'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Segundo nivel',
+          items: [
+            'Cuarto de lavado',
+            'Roofgarden y terraza con preparación para asador',
+            'Baño completo'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 42,
+    slug: 'departamento-en-venta-el-barreal-cholula-vl9964',
+    title: 'Departamento en Venta El Barreal Cholula',
+    location: 'El Barreal, San Andrés Cholula, Puebla',
+    zone: 'Cholula',
+    price: 3900000,
+    operation: 'Venta',
+    type: 'Departamento',
+    bedrooms: 3,
+    bathrooms: 2.5,
+    parking: 2,
+    landSize: 0,
+    constructionSize: 207,
+    image: 'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/principal.jpg',
+    gallery: [
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/principal.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/01.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/02.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/03.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/04.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/05.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/06.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/07.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/08.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/09.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/10.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/11.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/12.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/13.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/14.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/15.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/16.jpg',
+      'images/propiedades/departamento-en-venta-el-barreal-cholula-vl9964/17.jpg'
+    ],
+    description: 'Departamento en venta en El Barreal, San Andrés Cholula, con 207 m² de construcción.',
+    features: [
+      'Balcón',
+      'Estacionamiento techado',
+      'Accesible para adultos mayores',
+      'Accesible para personas con discapacidad',
+      'Cocina equipada',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El departamento',
+      title: 'Departamento en Venta El Barreal Cholula',
+      paragraphs: [
+        'Departamento en venta en El Barreal, San Andrés Cholula, con 207 m² de construcción.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'El Barreal, San Andrés Cholula',
+            'Área privativa: 207.173 m2'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Sala',
+            'Comedor',
+            'Baño de visitas',
+            'Cocina integral abierta con estufa, campana, lavavajillas',
+            'Closet de blancos',
+            'Área de lavado',
+            'Recámara principal con balcón, vestidor y baño completo',
+            '2 recámaras secundarias con clóset cada una, comparten baño completo',
+            'Terraza privada con jardineras',
+            '2 lugares de estacionamiento techado'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 43,
+    slug: 'departamentos-en-venta-buap-medicina-vm0037',
+    title: 'Departamentos en venta BUAP Medicina',
+    location: 'Chula Vista, Puebla',
+    zone: 'Puebla',
+    price: 2950000,
+    operation: 'Venta',
+    type: 'Departamento',
+    bedrooms: 2,
+    bathrooms: 2,
+    parking: 1,
+    landSize: 0,
+    constructionSize: 100,
+    image: 'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/principal.jpg',
+    gallery: [
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/principal.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/01.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/02.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/03.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/04.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/05.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/06.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/07.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/08.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/09.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/10.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/11.jpg',
+      'images/propiedades/departamentos-en-venta-buap-medicina-vm0037/12.jpg'
+    ],
+    description: 'Departamento en venta en Chula Vista, con 100 m² de construcción.',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Roof garden',
+      'Terraza',
+      'Accesible para adultos mayores',
+      'Cocina integral'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El departamento',
+      title: 'Departamentos en venta BUAP Medicina',
+      paragraphs: [
+        'Departamento en venta en Chula Vista, con 100 m² de construcción.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Torre con 8 departamentos, 4 niveles',
+            'A unas cuadras de Medicina BUAP',
+            'DISPONIBILIDAD',
+            'VENDIDOS'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            '2 recámaras',
+            '2 baños completos',
+            'Sala',
+            'Comedor',
+            'Cocina abierta con cubierta de granito',
+            'Terraza',
+            'Área de lavado',
+            'Cochera para 1 auto',
+            'Roof garden con hermosa vista, baño, business center, barra y terraza'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 44,
+    slug: 'casa-en-venta-lomas-de-angelopolis-cascatta-vq2147',
+    title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 14900000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 5,
+    bathrooms: 6.5,
+    parking: 3,
+    landSize: 306,
+    constructionSize: 638,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq2147/17.jpg'
+    ],
+    description: 'Casa inteligente con preparación para aire acondicionado',
+    features: [
+      'Roof garden',
+      'Terraza',
+      'Chimenea',
+      'Cocina',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'Casa inteligente con preparación para aire acondicionado'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Lomas de Angelópolis, Cascatta'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Plata baja',
+          items: [
+            'Cochera para 3 autos',
+            'Entrada con doble altura',
+            'Baño de visitas',
+            'Recámara en planta baja con vestidor, baño completo y jardín interior',
+            'Sala',
+            'Comedor',
+            'Cocina abierta con isla de cuarzo',
+            'Torre de hornos',
+            'Alacena',
+            'Jardín amplio'
+          ]
+        },
+        {
+          number: '03',
+          title: '1er nivel',
+          items: [
+            'Recámara principal con terraza, vestidor, baño completo con doble lavamanos, WC y regadera independientes',
+            '2 recámaras secundarias con vestidor y baño completo cada una'
+          ]
+        },
+        {
+          number: '04',
+          title: '2do nivel',
+          items: [
+            'Área social con cava, bar y mueble para TV',
+            'Terraza techada con vista a volcanes',
+            'Baño completo',
+            'Recámara secundaria con baño completo y vestidor',
+            'Área de lavado',
+            'Patio de tendido',
+            'Cuarto de servicio con baño completo',
+            'Clóset de blancos'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 45,
+    slug: 'casa-en-venta-morillotla-cholula-vq4066',
+    title: 'Casa en Venta Morillotla Cholula',
+    location: 'Morillotla, San Andrés Cholula, Puebla',
+    zone: 'Cholula',
+    price: 6980000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 4.5,
+    parking: 2,
+    landSize: 170,
+    constructionSize: 314,
+    image: 'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/principal.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/01.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/02.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/03.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/04.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/05.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/06.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/07.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/08.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/09.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/10.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/11.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/12.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/13.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/14.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/15.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/16.jpg',
+      'images/propiedades/casa-en-venta-morillotla-cholula-vq4066/17.jpg'
+    ],
+    description: 'Amenidades: capilla, áreas verdes con juegos infantiles, casa club tipo cabaña y estacionamiento para visitas',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Jardín',
+      'Roof garden',
+      'Cuarto de servicio',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Morillotla Cholula',
+      paragraphs: [
+        'Amenidades: capilla, áreas verdes con juegos infantiles, casa club tipo cabaña y estacionamiento para visitas'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta Baja',
+          items: [
+            'Cochera para 2 autos semitechado',
+            'Sala',
+            'Comedor',
+            'Cocina equipada con torre de hornos y lavavajillas',
+            'Baño de visitas',
+            'Jardín de 43 m²'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer Nivel',
+          items: [
+            'Recámara principal con balcón, amplio vestidor y baño completo equipado con doble lavamanos, WC y regadera independiente',
+            'Dos recámaras secundarias, cada una con clóset y baño completo, comparten balcón',
+            'Clóset de blancos'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo Nivel',
+          items: [
+            'Sala de televisión con baño completo',
+            'Roof garden con asador',
+            'Área de lavado y área de tendido',
+            'Cuarto de servicio con baño',
+            'Terraza con hermosa vista'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 46,
+    slug: 'casa-en-venta-lomas-de-angelopolis-cascatta-vq5048',
+    title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 6390000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 4.5,
+    parking: 2,
+    landSize: 171,
+    constructionSize: 298,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-vq5048/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 298 m² de construcción y terreno de 171 m².',
+    features: [
+      'Balcón',
+      'Facilidad para estacionarse',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 298 m² de construcción y terreno de 171 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta Baja',
+          items: [
+            'Cochera para 2 autos semitechado',
+            'Sala',
+            'Comedor',
+            'Cocina equipada',
+            'Baño de visitas',
+            'Área de lavado',
+            'Jardín'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer Nivel',
+          items: [
+            'Dos recámaras secundarias, cada una con clóset y baño completo',
+            'Recámara principal con balcón, amplio vestidor y baño completo equipado con doble lavamanos, WC y regadera independiente'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo Nivel',
+          items: [
+            'Sala de televisión con baño completo y terraza, ideal como área social o de entretenimiento'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 47,
+    slug: 'casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169',
+    title: 'Casa en Venta Parque Castellana Lomas de Angelópolis',
+    location: 'Lomas de Angelópolis II, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 4300000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 2.5,
+    parking: 2,
+    landSize: 178,
+    constructionSize: 178,
+    image: 'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/principal.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/01.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/02.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/03.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/04.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/05.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/06.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/07.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/08.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/09.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/10.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/11.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/12.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/13.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/14.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/15.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/16.jpg',
+      'images/propiedades/casa-en-venta-parque-castellana-lomas-de-angelopolis-vq5169/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis II, San Andrés Cholula, con 178 m² de construcción y terreno de 178 m².',
+    features: [
+      'Cisterna',
+      'Jardín',
+      'Roof garden',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Parque Castellana Lomas de Angelópolis',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis II, San Andrés Cholula, con 178 m² de construcción y terreno de 178 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Parque Castellana',
+            'Planta Baja',
+            'Primer nivel',
+            'Segundo nivel'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Estacionamiento para 2 autos',
+            'Sala y comedor independientes',
+            '1/2 baño de visitas',
+            'Cocina con espacio para antecomedor',
+            'Cuarto de despensa',
+            'Jardín y patio trasero',
+            'Área de lavado'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Características',
+          items: [
+            'Dos recámaras secundarias con clóset amplio y baño compartido',
+            'Recámara principal con walking clóset y baño completo doble lavamanos'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Características',
+          items: [
+            'Sala de TV',
+            'Doble terraza con bonita vista'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 48,
+    slug: 'casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553',
+    title: 'Casa en venta Parque Campeche Lomas de Angelópolis',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 6050000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 4.5,
+    parking: 2,
+    landSize: 150,
+    constructionSize: 289,
+    image: 'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/principal.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/01.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/02.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/03.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/04.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/05.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/06.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/07.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/08.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/09.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/10.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/11.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/12.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/13.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/14.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/15.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/16.jpg',
+      'images/propiedades/casa-en-venta-parque-campeche-lomas-de-angelopolis-vy3553/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 289 m² de construcción y terreno de 150 m².',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina equipada',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas',
+      'Alberca',
+      'Área de juegos infantiles',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en venta Parque Campeche Lomas de Angelópolis',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 289 m² de construcción y terreno de 150 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta Baja',
+          items: [
+            'Cochera para 2 autos semitechado',
+            'Bodega/cuarto de máquinas',
+            'Sala',
+            'Comedor',
+            'Cocina equipada con lavavajillas, alacena y torre de hornos',
+            'Baño de visitas',
+            'Jardín'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer Nivel',
+          items: [
+            'Dos recámaras secundarias, cada una con clóset y baño completo',
+            'Recámara principal con balcón, amplio vestidor y baño completo equipado con doble lavamanos, WC y regadera independiente',
+            'Sala de TV'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo Nivel',
+          items: [
+            'Roof garden',
+            'Baño completo',
+            'Área de lavado',
+            'Área de tendido'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 49,
+    slug: 'casa-en-venta-lomas-de-angelopolis-cascatta-wa3289',
+    title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 11500000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 5,
+    bathrooms: 6,
+    parking: 2,
+    landSize: 250,
+    constructionSize: 410,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wa3289/17.jpg'
+    ],
+    description: 'Todos los baños cuentan con hidromasaje, wc inteligente, aire acondicionado, sistema inteligente en toda la casa',
+    features: [
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'Todos los baños cuentan con hidromasaje, wc inteligente, aire acondicionado, sistema inteligente en toda la casa'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Cochera para 2 autos',
+            'Bodega',
+            'Recámara con baño completo',
+            'Sala con doble altura',
+            'Comedor con bar y chimenea',
+            'Baño de visitas',
+            'Jardín interno en triple altura',
+            'Cocina con alacena',
+            'Jardín'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer nivel',
+          items: [
+            'Recámara principal con jardín interno, vestidor, baño con doble regadera, wc inteligente',
+            '2 recámaras secundarias con vestidor, baño completo'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo nivel',
+          items: [
+            'Recámara con vestidor y baño completo',
+            'Family room',
+            'Baño completo',
+            'Área de lavado',
+            'Área de tendido',
+            'Cuarto de servicio',
+            'Roof garden con terraza'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 50,
+    slug: 'casas-nuevas-en-venta-castillotla-wb8625',
+    title: 'Casas Nuevas en Venta Castillotla',
+    location: 'San Isidro Castillotla, Puebla',
+    zone: 'Puebla',
+    price: 2600000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 4,
+    parking: 2,
+    landSize: 103,
+    constructionSize: 169,
+    image: 'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/principal.jpg',
+    gallery: [
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/principal.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/01.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/02.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/03.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/04.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/05.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/06.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/07.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/08.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/09.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/10.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/11.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/12.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/13.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/14.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/15.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/16.jpg',
+      'images/propiedades/casas-nuevas-en-venta-castillotla-wb8625/17.jpg'
+    ],
+    description: 'Casa en venta en San Isidro Castillotla, con 169 m² de construcción y terreno de 103 m².',
+    features: [
+      'Jardín',
+      'Roof garden',
+      'Cocina equipada',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Recámara en planta baja',
+      'Seguridad 24 horas'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casas Nuevas en Venta Castillotla',
+      paragraphs: [
+        'Casa en venta en San Isidro Castillotla, con 169 m² de construcción y terreno de 103 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Cisterna 5000 litros',
+            'Tinaco 750',
+            'Calentados paso de 37 litros',
+            'Tanque estacionario 110 litros',
+            'Servicios ocultos',
+            'Alumbrado solar',
+            'Conjunto cerrado de 18 casas'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            'Cochera para 2 autos',
+            'Sala',
+            'Comedor',
+            'Baño completo',
+            'Cocina amplia',
+            'Recámara con clóset y salida a jardín',
+            'Área de lavado'
+          ]
+        },
+        {
+          number: '03',
+          title: '1er nivel',
+          items: [
+            '2 recámaras con baño completo y clóset cada una'
+          ]
+        },
+        {
+          number: '04',
+          title: '3er nivel',
+          items: [
+            'Terraza',
+            '4ta recámara con baño completo y clóset'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 51,
+    slug: 'casa-nueva-en-venta-cuautlancingo-wf4365',
+    title: 'Casa Nueva en Venta Cuautlancingo',
+    location: 'Cuautlancingo, Cuautlancingo, Puebla',
+    zone: 'Cuautlancingo',
+    price: 3250000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 3,
+    parking: 2,
+    landSize: 122,
+    constructionSize: 172,
+    image: 'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/principal.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/01.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/02.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/03.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/04.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/05.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/06.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/07.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/08.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/09.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/10.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/11.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/12.jpg',
+      'images/propiedades/casa-nueva-en-venta-cuautlancingo-wf4365/13.jpg'
+    ],
+    description: 'Casa club con área social, baños, área verde y alberca',
+    features: [
+      'Estacionamiento de visitas',
+      'Cisterna',
+      'Jardín',
+      'Cocina equipada',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Recámara en planta baja',
+      'Alberca',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa Nueva en Venta Cuautlancingo',
+      paragraphs: [
+        'Casa club con área social, baños, área verde y alberca'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Cochera para 2 autos',
+            'Baño completo',
+            'Estudio con opción a 4ta recámara',
+            'Sala',
+            'Comedor',
+            'Cocina abierta',
+            'Jardín'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta alta',
+          items: [
+            'Recámara principal con walk-in closet y baño completo',
+            'Dos recámaras se secundarias con clóset',
+            'Baño compartido',
+            'Área de lavado'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 52,
+    slug: 'casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637',
+    title: 'Casa en Esquina en Venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 7325000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 4.5,
+    parking: 2,
+    landSize: 177,
+    constructionSize: 322,
+    image: 'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/principal.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/01.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/02.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/03.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/04.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/05.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/06.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/07.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/08.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/09.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/10.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/11.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/12.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/13.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/14.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/15.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/16.jpg',
+      'images/propiedades/casa-en-esquina-en-venta-lomas-de-angelopolis-cascatta-wk9637/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 322 m² de construcción y terreno de 177 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Estacionamiento techado',
+      'Facilidad para estacionarse',
+      'Jardín',
+      'Roof garden',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Esquina en Venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 322 m² de construcción y terreno de 177 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Lomas de Angelópolis, Cascatta I',
+            'Casa en esquina con vista a área verde'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta Baja',
+          items: [
+            'Cochera semitechada para 2 vehículos',
+            'Cisterna con capacidad de 10,000 litros',
+            'Sala a doble altura que brinda mayor amplitud e iluminación natural',
+            'Comedor con excelente integración hacia las áreas sociales',
+            'Medio baño para visitas',
+            'Cocina abierta totalmente equipada con: Isla de granito, torre de hornos, lavavajillas, amplia alacena',
+            'Recámara en planta baja con baño completo y vista al jardín y al área verde'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Primer Nivel',
+          items: [
+            'Recámara principal con: vestidor, Baño completo, doble lavabo, balcón, terraza privada',
+            'Recámara secundaria con: Baño completo, terraza'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Segundo Nivel',
+          items: [
+            'Recámara secundaria con baño completo',
+            'Family Room',
+            'Roof Garden',
+            'Medio baño para área social',
+            'Cuarto de lavado',
+            'Patio de tendido',
+            'Cuarto de servicio con baño completo',
+            'Cuarto de máquinas'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 53,
+    slug: 'departamento-en-renta-lomas-del-pedregal-wp4766',
+    title: 'Departamento en Renta Lomas del pedregal',
+    location: 'Galaxia la Calera, Puebla',
+    zone: 'Puebla',
+    price: 7500,
+    operation: 'Renta',
+    type: 'Departamento',
+    bedrooms: 3,
+    bathrooms: 1,
+    parking: 1,
+    landSize: 0,
+    constructionSize: 85,
+    image: 'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/principal.jpg',
+    gallery: [
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/principal.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/01.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/02.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/03.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/04.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/05.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/06.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/07.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/08.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/09.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/10.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/11.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/12.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/13.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/14.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/15.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/16.jpg',
+      'images/propiedades/departamento-en-renta-lomas-del-pedregal-wp4766/17.jpg'
+    ],
+    description: 'Departamento en renta en Galaxia la Calera, con 85 m² de construcción.',
+    features: [
+      'Balcón',
+      'Clóset',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Alberca',
+      'Área de juegos infantiles'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El departamento',
+      title: 'Departamento en Renta Lomas del pedregal',
+      paragraphs: [
+        'Departamento en renta en Galaxia la Calera, con 85 m² de construcción.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Lomas del pedregal'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            '3 recámaras, una con balcón',
+            '1 baño completo',
+            'Sala comedor',
+            'Cocina con tarja',
+            'Área de lavado',
+            '1 lugar de estacionamiento',
+            'Piso 3',
+            'Vigilancia 24 horas'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Áreas comunes',
+          items: [
+            'Alberca techada con baños y vestidor',
+            'Salón de fiestas',
+            'Jardines con juegos infantiles',
+            'Palapas con asador',
+            'Estacionamiento de visitas'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 54,
+    slug: 'nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790',
+    title: 'Nave Industrial/Bodega en Venta 16 de sept y Periférico',
+    location: 'Arboledas de Loma Bella, Puebla',
+    zone: 'Puebla',
+    price: 9280000,
+    operation: 'Venta',
+    type: 'Bodega',
+    bedrooms: 0,
+    bathrooms: 0,
+    parking: 0,
+    landSize: 762,
+    constructionSize: 0,
+    image: 'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/principal.jpg',
+    gallery: [
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/principal.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/01.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/02.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/03.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/04.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/05.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/06.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/07.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/08.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/09.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/10.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/11.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/12.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/13.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/14.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/15.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/16.jpg',
+      'images/propiedades/nave-industrial-bodega-en-venta-16-de-sept-y-periferico-wp4790/17.jpg'
+    ],
+    description: 'Nave Industrial/Bodega en venta o renta ubicada Col. Arboledas de Loma Bella, Puebla, Pue',
+    features: [
+
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La propiedad',
+      title: 'Nave Industrial/Bodega en Venta 16 de sept y Periférico',
+      paragraphs: [
+        'Nave Industrial/Bodega en venta o renta ubicada Col. Arboledas de Loma Bella, Puebla, Pue'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            '16 de septiembre y periférico',
+            'A) área de producción PB = 524 mt2',
+            'B) área de producción PA = 99 mt2',
+            'C) área de oficinas = 139 mt2',
+            'Total= 762 mt2',
+            'Planta Baja Oficinas',
+            '⁠2 Oficinas',
+            'Planta Alta oficinas'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Recibidor',
+            'Caseta vigilancia',
+            'Sala de atención a clientes y/o proveedores'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Características',
+          items: [
+            'Área de escritorios',
+            '⁠1 Cuarto de archivo',
+            '⁠1 Cocineta',
+            'Cisterna 6 mil L'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Características',
+          items: [
+            'Sala de juntas',
+            'Oficina grande',
+            '6 Oficinas',
+            '2 Medios baños'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 55,
+    slug: 'departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615',
+    title: 'Departamento en Venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 3600000,
+    operation: 'Venta',
+    type: 'Departamento',
+    bedrooms: 2,
+    bathrooms: 2,
+    parking: 2,
+    landSize: 0,
+    constructionSize: 110,
+    image: 'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/principal.jpg',
+    gallery: [
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/principal.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/01.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/02.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/03.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/04.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/05.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/06.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/07.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/08.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/09.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/10.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/11.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/12.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/13.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/14.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/15.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/16.jpg',
+      'images/propiedades/departamento-en-venta-lomas-de-angelopolis-cascatta-wp7615/17.jpg'
+    ],
+    description: 'Departamento en venta en Lomas de Angelópolis, San Andrés Cholula, con 110 m² de construcción.',
+    features: [
+      'Estacionamiento de visitas',
+      'Balcón',
+      'Estacionamiento techado',
+      'Terraza',
+      'Accesible para adultos mayores',
+      'Accesible para personas con discapacidad',
+      'Bodega',
+      'Clóset',
+      'Cocina',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas',
+      'Alberca',
+      'Área de juegos infantiles',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El departamento',
+      title: 'Departamento en Venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'Departamento en venta en Lomas de Angelópolis, San Andrés Cholula, con 110 m² de construcción.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Características',
+          items: [
+            'Sala',
+            'Comedor',
+            'Cocina abierta con barra de granito, espacio de almacenamiento',
+            'Área de lavado',
+            'Recámara principal con walk-in closet, baño completo',
+            'Recámaras secundaria con clóset',
+            'Baño completo',
+            'Terraza de 22 m2 con hermosa vista',
+            'Piso 7'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Amenidades',
+          items: [
+            'Sky view',
+            'Gimnasio',
+            'Alberca recreativa',
+            'Carril de nado',
+            'Ludoteca',
+            'Espacio para crossfit',
+            'Salón para yoga',
+            'Salón social',
+            'Juegos infantiles'
+          ],
+          amenities: true
+        }
+      ]
+    }
+  },
+  {
+    id: 56,
+    slug: 'departamento-en-venta-cholula-a-3-min-udlap-wp7897',
+    title: 'Departamento en Venta Cholula a 3 min UDLAP',
+    location: 'Santiago Xicohtenco, San Andrés Cholula, Puebla',
+    zone: 'Cholula',
+    price: 2400000,
+    operation: 'Venta',
+    type: 'Departamento',
+    bedrooms: 2,
+    bathrooms: 2.5,
+    parking: 1,
+    landSize: 0,
+    constructionSize: 71.11,
+    image: 'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/principal.jpg',
+    gallery: [
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/principal.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/01.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/02.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/03.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/04.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/05.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/06.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/07.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/08.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/09.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/10.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/11.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/12.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/13.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/14.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/15.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/16.jpg',
+      'images/propiedades/departamento-en-venta-cholula-a-3-min-udlap-wp7897/17.jpg'
+    ],
+    description: 'Departamento en venta en Santiago Xicohtenco, San Andrés Cholula, con 71.11 m² de construcción.',
+    features: [
+      'Balcón',
+      'Estacionamiento techado',
+      'Roof garden',
+      'Terraza',
+      'Clóset',
+      'Cocina integral',
+      'Conexión para lavadora',
+      'Elevador',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas',
+      'Fogatero',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El departamento',
+      title: 'Departamento en Venta Cholula a 3 min UDLAP',
+      paragraphs: [
+        'Departamento en venta en Santiago Xicohtenco, San Andrés Cholula, con 71.11 m² de construcción.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'San Andrés, Cholula a unas cuadras de UDLAP'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Sala',
+            'Comedor',
+            'Cocina',
+            'Área de lavado',
+            'Medio baño de visitas',
+            '2 recámaras, cada una con clóset, baño completo y balcón',
+            '1 lugar de estacionamiento techado'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Amenidades',
+          items: [
+            'Elevador',
+            'Roof garden con asador y hermosa vista con fogatero',
+            'Salón de usos múltiples con pizarrones, sillas y mesas',
+            'Gimnasio',
+            'Baños de hombres y mujeres',
+            'Lobby'
+          ],
+          amenities: true
+        }
+      ]
+    }
+  },
+  {
+    id: 57,
+    slug: 'casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580',
+    title: 'Casa de Lujo en Venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 15600000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 5,
+    bathrooms: 6,
+    parking: 3,
+    landSize: 299,
+    constructionSize: 605,
+    image: 'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/principal.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/01.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/02.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/03.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/04.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/05.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/06.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/07.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/08.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/09.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/10.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/11.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/12.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/13.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/14.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/15.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/16.jpg',
+      'images/propiedades/casa-de-lujo-en-venta-lomas-de-angelopolis-cascatta-wp9580/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 605 m² de construcción y terreno de 299 m².',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Facilidad para estacionarse',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Circuito cerrado',
+      'Clóset',
+      'Cocina',
+      'Cocina integral',
+      'Cuarto de servicio',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa de Lujo en Venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 605 m² de construcción y terreno de 299 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Casa equipada, preparación casa inteligente'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            'Cochera para 3 autos techada',
+            'Jardín interior',
+            'Cocina con alacena, isla con barra de granito, torre de hornos',
+            'Sala con vista al jardín lateral',
+            'Comedor',
+            'Baño de visitas',
+            'Cuarto de servicio'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Primer nivel',
+          items: [
+            'Recámara principal con balcón, vestidor, tina, mueble de baño con doble lavamanos, regadera y wc',
+            'Dos recámaras con terraza, vestidor y baño completo',
+            'Clóset de blancos'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Segundo nivel',
+          items: [
+            'Bar y sala de TV',
+            'Espacio multifuncional como gimnasio',
+            'Terraza',
+            'Recámara con clóset y baño completo',
+            'Baño de visitas',
+            'Patio de servicio',
+            'Cuarto de lavado'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 58,
+    slug: 'casa-en-renta-amueblada-en-zavaleta-wr5010',
+    title: 'Casa en Renta Amueblada en Zavaleta',
+    location: 'Zavaleta (Zavaleta), Puebla',
+    zone: 'Puebla',
+    price: 22500,
+    operation: 'Renta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 2.5,
+    parking: 2,
+    landSize: 0,
+    constructionSize: 160,
+    image: 'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/principal.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/01.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/02.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/03.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/04.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/05.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/06.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/07.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/08.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/09.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/10.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/11.jpg',
+      'images/propiedades/casa-en-renta-amueblada-en-zavaleta-wr5010/12.jpg'
+    ],
+    description: 'Casa en renta en Zavaleta (Zavaleta), con 160 m² de construcción.',
+    features: [
+      'Cisterna',
+      'Estacionamiento techado',
+      'Garaje',
+      'Amueblado',
+      'Clóset',
+      'Cocina equipada',
+      'Cocina integral',
+      'Cuarto de servicio',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Renta Amueblada en Zavaleta',
+      paragraphs: [
+        'Casa en renta en Zavaleta (Zavaleta), con 160 m² de construcción.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Cochera techada para 2 autos',
+            'Sala',
+            'Comedor',
+            'Cocina con isla',
+            'Jardín interior',
+            'Baño de visitas con bodega',
+            'Área de lavado (conecta con cuarto de servicio)'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta alta',
+          items: [
+            '2 recámaras secundarias cada una con clóset',
+            'Baño completo',
+            'Clóset de blancos',
+            'Recámara principal con baño completo, jacuzzi y vestidor'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 59,
+    slug: 'casa-en-venta-lomas-de-angelopolis-cascatta-wr5417',
+    title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 7500000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 5,
+    bathrooms: 6,
+    parking: 2,
+    landSize: 180,
+    constructionSize: 338,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-wr5417/15.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 338 m² de construcción y terreno de 180 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Facilidad para estacionarse',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Cuarto de servicio',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Recámara en planta baja',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 338 m² de construcción y terreno de 180 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Características',
+          items: [
+            'Cochera para dos autos',
+            'Sala',
+            'Comedor con vista al jardín',
+            'Cocina con isla equipada con granito, torre de hornos, lavavajillas y alacena',
+            'Recámara con clóset y baño completo',
+            'Baño de visitas'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer nivel',
+          items: [
+            'Recámara principal con balcón, vestidor con luz indirecta',
+            'Dos recámaras secundarias cada una con clóset y baño completo',
+            'Sala de TV'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo nivel',
+          items: [
+            'Family Room',
+            'Bar con tarja',
+            'Baño de visitas',
+            'Recámara con clóset y baño completo',
+            'Área de lavado con cuarto de servicio',
+            'Terraza techada con barra y tarja'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 60,
+    slug: 'casa-en-venta-sur-ciudad-puebla-wu6548',
+    title: 'Casa en Venta Sur Ciudad Puebla',
+    location: 'Los Héroes de Puebla, Puebla',
+    zone: 'Puebla',
+    price: 1890000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 2.5,
+    parking: 1,
+    landSize: 80,
+    constructionSize: 120,
+    image: 'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/principal.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/01.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/02.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/03.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/04.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/05.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/06.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/07.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/08.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/09.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/10.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/11.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/12.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/13.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/14.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/15.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/16.jpg',
+      'images/propiedades/casa-en-venta-sur-ciudad-puebla-wu6548/17.jpg'
+    ],
+    description: 'Casa en venta en Los Héroes de Puebla, con 120 m² de construcción y terreno de 80 m².',
+    features: [
+      'Estacionamiento techado',
+      'Clóset',
+      'Cocina integral'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Sur Ciudad Puebla',
+      paragraphs: [
+        'Casa en venta en Los Héroes de Puebla, con 120 m² de construcción y terreno de 80 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Casa nueva Lares de San Alfonso',
+            'Cisterna 10 000 lts',
+            'Muros independientes'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            '1 estacionamiento',
+            'Baño de visitas',
+            'Sala',
+            'Jardín interno',
+            'Comedor',
+            'Cocina integral',
+            'Patio trasero y Área de lavado'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Planta alta',
+          items: [
+            'Recámara principal con baño y clóset',
+            '2 recámaras secundarias, comparten baño'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 61,
+    slug: 'casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852',
+    title: 'Casa en Venta Lomas de Angelópolis II Zona Distrito Escolar',
+    location: 'Lomas de Angelópolis II, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 5850000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 4,
+    parking: 2,
+    landSize: 132,
+    constructionSize: 287,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-zona-distrito-escolar-wv9852/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis II, San Andrés Cholula, con 287 m² de construcción y terreno de 132 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Balcón',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina',
+      'Cocina equipada',
+      'Cocina integral',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Seguridad 12 horas',
+      'Área de juegos infantiles',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis II Zona Distrito Escolar',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis II, San Andrés Cholula, con 287 m² de construcción y terreno de 132 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Estacionamiento 2 autos',
+            'Sala comedor con vista al jardín',
+            'Cocina integral con isla y despensa',
+            'Baño de visitas',
+            'Bar'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer nivel',
+          items: [
+            'Recámara Principal con vestidor, baño completo y balcón',
+            'Recámaras secundarias con walking clóset',
+            'Baño completo'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo nivel',
+          items: [
+            'Sala de TV',
+            'Recámara con walking clóset y baño completo',
+            'Baño de visitas',
+            'Cuarto de servicio con baño completo',
+            'Área de lavado y tendido',
+            'Terraza con pergolado, barra con asador'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 62,
+    slug: 'casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013',
+    title: 'Casa en Venta a 4 min de Universidad Madero y 7 min de IBERO',
+    location: 'Bosques de Zavaleta, Puebla',
+    zone: 'Puebla',
+    price: 7500000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 3.5,
+    parking: 2,
+    landSize: 250,
+    constructionSize: 412,
+    image: 'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/principal.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/01.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/02.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/03.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/04.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/05.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/06.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/07.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/08.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/09.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/10.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/11.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/12.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/13.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/14.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/15.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/16.jpg',
+      'images/propiedades/casa-en-venta-a-4-min-de-universidad-madero-y-7-min-de-ibero-wy8013/17.jpg'
+    ],
+    description: 'Casa en venta en Bosques de Zavaleta, con 412 m² de construcción y terreno de 250 m².',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Garaje',
+      'Jardín',
+      'Cocina integral',
+      'Conexión para lavadora',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta a 4 min de Universidad Madero y 7 min de IBERO',
+      paragraphs: [
+        'Casa en venta en Bosques de Zavaleta, con 412 m² de construcción y terreno de 250 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Estacionamiento: 2 autos'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            'Cochera techada para 2 autos',
+            'Sala',
+            'Comedor',
+            'Área familiar y estudio',
+            'Cocina con barra y espacio para antecomedor',
+            '½ baño',
+            'Jardín',
+            'Área de lavado con cuarto de servicio'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Planta alta',
+          items: [
+            'Recámara principal con vestidor, tina de hidromasaje y balcón',
+            '2 recamaras secundarias con clóset, una de ellas con baño completo',
+            'Estudio con opción a 4ta recámara',
+            'Baño completo'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Ubicación',
+          items: [
+            '4 min de Universidad Madero',
+            '7 min de IBERO',
+            '10 min de Angelópolis',
+            'Cerca de Camino Real a Cholula y',
+            'Calzada Zavaleta'
+          ]
+        },
+        {
+          number: '05',
+          title: 'Adicionales',
+          items: [
+            'Doble acceso controlado',
+            'Vigilancia 24 horas',
+            'Cercanía a plazas, hospitales, supermercados, bancos, centros deportivos, gimnasios, restaurantes y cine'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 63,
+    slug: 'casa-en-venta-lomas-de-angelopolis-iii-xa4671',
+    title: 'Casa en Venta Lomas de Angelópolis III',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 6600000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 5,
+    parking: 0,
+    landSize: 180,
+    constructionSize: 355,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xa4671/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 355 m² de construcción y terreno de 180 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Balcón',
+      'Estacionamiento techado',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Clóset',
+      'Cocina equipada',
+      'Cocina integral',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis III',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 355 m² de construcción y terreno de 180 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Lomas de Angelópolis'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta Baja',
+          items: [
+            'Cochera para 3 vehículos',
+            'Sala',
+            'Comedor',
+            'Cocina integral con cubierta de granito',
+            'Amplia alacena',
+            'Baño completo',
+            'Habitación ideal para oficina o estudio'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Primer Nivel',
+          items: [
+            'Recámara principal con: Baño completo, doble vestidor, terraza privada',
+            'Dos recámaras secundarias, cada una con: Clóset, baño completo, clóset de blancos'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Segundo Nivel',
+          items: [
+            'Habitación de usos múltiples con baño completo',
+            'Área de servicio con baño completo',
+            'Terraza'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 64,
+    slug: 'casa-en-venta-col-san-ramon-puebla-xb7995',
+    title: 'Casa en Venta Col. San Ramón Puebla',
+    location: 'San Ramón 3a Sección, Puebla',
+    zone: 'Puebla',
+    price: 1550000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 2,
+    bathrooms: 1.5,
+    parking: 1,
+    landSize: 94.7,
+    constructionSize: 93.8,
+    image: 'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/principal.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/01.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/02.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/03.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/04.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/05.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/06.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/07.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/08.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/09.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/10.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/11.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/12.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/13.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/14.jpg',
+      'images/propiedades/casa-en-venta-col-san-ramon-puebla-xb7995/15.jpg'
+    ],
+    description: 'Acabados con piedra y cristal templado.',
+    features: [
+      'Clóset',
+      'Cocina integral',
+      'Dos plantas',
+      'Fraccionamiento privado'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Col. San Ramón Puebla',
+      paragraphs: [
+        'Acabados con piedra y cristal templado.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Casa al sur de Puebla',
+            'Conjunto de solo 20 casas',
+            'Protecciones y mosquiteros en toda la casa',
+            'Acceso con portón eléctrico'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer nivel',
+          items: [
+            'Sala comedor',
+            'Baño de visitas',
+            'Bodega',
+            'Cocina integral',
+            'Área de lavado',
+            'Patio trasero',
+            '1 lugar de estacionamiento'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo nivel',
+          items: [
+            'Dos recámaras con clóset',
+            'Sala de TV',
+            'Baño completo'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 65,
+    slug: 'casa-en-venta-lomas-de-angelopolis-cascatta-xf8575',
+    title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+    location: 'Lomas de Angelópolis, San Andrés Cholula, Puebla',
+    zone: 'Cascatta',
+    price: 8400000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 5,
+    parking: 2,
+    landSize: 0,
+    constructionSize: 411,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-cascatta-xf8575/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 411 m² de construcción.',
+    features: [
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Recámara en planta baja',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis Cascatta',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, San Andrés Cholula, con 411 m² de construcción.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Jardín trasero: 70 m²',
+            'Recámaras: 4',
+            'Baños completos: 5',
+            'Estacionamiento: 2 vehículos grandes',
+            'Planta Baja',
+            'Primer Nivel',
+            'Segundo Nivel / Roof Garden'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Cochera amplia para 2 vehículos grandes',
+            'Recámara con baño completo',
+            'Jardín ornamental interior',
+            'Jardín frontal',
+            'Jardín trasero de 70 m²',
+            'Pasillo lateral con acceso independiente',
+            'Cocina amplia con isla',
+            'Encimera de cuarzo',
+            'Parrilla, campana y hornos',
+            'Alacena independiente',
+            'Triturador de alimentos'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Características',
+          items: [
+            'Recámara principal con amplio vestidor',
+            'Baño con doble lavamanos',
+            'Terraza con vista a los volcanes',
+            'Recámaras secundarias',
+            'Sala de TV',
+            'Clóset de blancos'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Características',
+          items: [
+            'Roof Garden doble',
+            'Uno de los Roof Garden techado',
+            'Espacios exteriores ideales para reuniones y descanso'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 66,
+    slug: 'casa-en-venta-lomas-de-angelopolis-ii-xf8597',
+    title: 'Casa en Venta Lomas de Angelópolis II',
+    location: 'Lomas de Angelópolis II, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 7250000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 3,
+    parking: 3,
+    landSize: 208,
+    constructionSize: 252,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8597/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis II, San Andrés Cholula, con 252 m² de construcción y terreno de 208 m².',
+    features: [
+      'Cisterna',
+      'Garaje',
+      'Cocina integral',
+      'Dos plantas',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Terraza',
+      'Recámara en planta baja',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis II',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis II, San Andrés Cholula, con 252 m² de construcción y terreno de 208 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Recámaras: 3',
+            'Baños completos: 3',
+            'Estacionamiento: 3 vehículos',
+            'Niveles: 2',
+            'Estatus: Venta sin amueblar',
+            'Planta Baja',
+            'Planta Alta'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Cochera con capacidad para 3 vehículos',
+            'Sala amplia a doble altura con excelente iluminación natural',
+            'Cocina abierta e integrada',
+            'Barra de servicio',
+            'Comedor',
+            'Jardín posterior tipo terraza',
+            '1 recámara en planta baja',
+            '1 baño completo para servicio de la recámara y visitas'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Características',
+          items: [
+            'Recámara principal amplia',
+            'Vestidor independiente',
+            'Baño completo',
+            'Recámara secundaria con clóset',
+            'Baño completo privado',
+            'Terraza social para reuniones o descanso',
+            'Cuarto de lavado independiente',
+            'Instalaciones para centro de lavado'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 67,
+    slug: 'casa-en-venta-lomas-de-angelopolis-ii-xf8679',
+    title: 'Casa en Venta Lomas de Angelópolis II',
+    location: 'Lomas de Angelópolis II, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 7950000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 6,
+    parking: 2,
+    landSize: 200,
+    constructionSize: 352,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xf8679/12.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis II, San Andrés Cholula, con 352 m² de construcción y terreno de 200 m².',
+    features: [
+      'Cisterna',
+      'Garaje',
+      'Muelle de carga',
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis II',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis II, San Andrés Cholula, con 352 m² de construcción y terreno de 200 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Recámaras: 4',
+            'Baños completos: 5',
+            'Medios baños: 2',
+            'Estacionamiento: 2 autos',
+            'Jardín: 30 m²',
+            'Planta Baja',
+            'Primer Nivel',
+            'Segundo Nivel / Roof Garden',
+            'Equipamiento y Acabados'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Cochera para 2 autos',
+            'Recámara en planta baja de aproximadamente 20 m²',
+            'Sala',
+            'Comedor',
+            'Cocina abierta de 35 m²',
+            'Barra desayunadora',
+            'Jardín de 30 m²',
+            'Acabados en porcelanato español de 60 x 60',
+            'Cocina con madera en alto brillo e iluminación LED',
+            'Barra e isla de cocina en granito',
+            'Puerta principal de herrería con madera, cristal solar y aluminio'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Características',
+          items: [
+            'Recámara principal de aproximadamente 50 m²',
+            'Recámaras secundarias',
+            'Escaleras de madera de pino entintada',
+            'Baños con acabados en granito',
+            'Lavamanos y bases de baño con acabados de granito'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Características',
+          items: [
+            'Family Room de aproximadamente 50 m²',
+            'Doble Roof Garden',
+            'Primer Roof Garden de aproximadamente 20 m²',
+            'Segundo Roof Garden de aproximadamente 70 m²',
+            'Cuarto de lavado de aproximadamente 30 m²',
+            'Bar'
+          ]
+        },
+        {
+          number: '05',
+          title: 'Características',
+          items: [
+            '4 recámaras en total',
+            '5 baños completos',
+            '2 medios baños',
+            'Cisterna de 10,000 litros',
+            'Sistema hidroneumático',
+            'Gas natural',
+            'Fachada moderna de estilo contemporáneo',
+            'Frente de 10 m',
+            'Fondo de 20 m',
+            'Porcelanato español de 60 x 60 en sala, comedor, hall y cocina',
+            'Acabados de granito en baños y cocina'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 68,
+    slug: 'casa-en-venta-haras-del-bosque-puebla-xg9119',
+    title: 'Casa en Venta Harás del Bosque Puebla',
+    location: 'Álamos Haras, Puebla',
+    zone: 'Puebla',
+    price: 3700000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 4,
+    parking: 2,
+    landSize: 144,
+    constructionSize: 237,
+    image: 'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/principal.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/01.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/02.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/03.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/04.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/05.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/06.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/07.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/08.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/09.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/10.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/11.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/12.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/13.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/14.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/15.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/16.jpg',
+      'images/propiedades/casa-en-venta-haras-del-bosque-puebla-xg9119/17.jpg'
+    ],
+    description: 'Una propiedad con espacios amplios, excelente distribución y un plus que pocas casas ofrecen: una recámara completa en planta baja.',
+    features: [
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Recámara en planta baja',
+      'Seguridad 24 horas'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Harás del Bosque Puebla',
+      paragraphs: [
+        'Una propiedad con espacios amplios, excelente distribución y un plus que pocas casas ofrecen: una recámara completa en planta baja.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Características',
+          items: [
+            '4 recámaras',
+            '1 recámara en planta baja con baño completo',
+            '4 baños completos',
+            'Cocina totalmente equipada',
+            'Jardín privado',
+            'Roof Garden con pérgola'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 69,
+    slug: 'terreno-comercial-en-renta-diagonal-defensores-puebla-xg9146',
+    title: 'Terreno Comercial en Renta Diagonal Defensores Puebla',
+    location: 'Maestro Federal, Puebla',
+    zone: 'Puebla',
+    price: 30000,
+    priceLabel: 'Precio desde',
+    operation: 'Renta',
+    type: 'Terreno',
+    bedrooms: 0,
+    bathrooms: 0,
+    parking: 0,
+    landSize: 318,
+    constructionSize: 0,
+    image: 'images/propiedades/terreno-comercial-en-renta-diagonal-defensores-puebla-xg9146/principal.jpg',
+    gallery: [
+      'images/propiedades/terreno-comercial-en-renta-diagonal-defensores-puebla-xg9146/principal.jpg',
+      'images/propiedades/terreno-comercial-en-renta-diagonal-defensores-puebla-xg9146/01.jpg',
+      'images/propiedades/terreno-comercial-en-renta-diagonal-defensores-puebla-xg9146/02.jpg',
+      'images/propiedades/terreno-comercial-en-renta-diagonal-defensores-puebla-xg9146/03.jpg',
+      'images/propiedades/terreno-comercial-en-renta-diagonal-defensores-puebla-xg9146/04.jpg',
+      'images/propiedades/terreno-comercial-en-renta-diagonal-defensores-puebla-xg9146/05.jpg',
+      'images/propiedades/terreno-comercial-en-renta-diagonal-defensores-puebla-xg9146/06.jpg'
+    ],
+    description: 'Excelente oportunidad para marcas que buscan establecerse en una zona con alta exposición comercial y flujo vehicular constante en Puebla.',
+    features: [
+      'Facilidad para estacionarse'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El terreno',
+      title: 'Terreno Comercial en Renta Diagonal Defensores Puebla',
+      paragraphs: [
+        'Excelente oportunidad para marcas que buscan establecerse en una zona con alta exposición comercial y flujo vehicular constante en Puebla.',
+        'Su ubicación permite una excelente visibilidad para negocios orientados al consumidor y facilita el acceso desde distintos puntos de la zona norte y centro de Puebla.',
+        'El terreno cuenta con una configuración que favorece la exposición hacia vialidades de circulación y ofrece potencial para desarrollar un concepto comercial con área de atención y estacionamiento.',
+        'Una ubicación estratégica para marcas que buscan presencia, visibilidad y conexión con una zona consolidada de Puebla.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'BS Inmobiliaria'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Ideal para',
+          items: [
+            'Tiendas de conveniencia',
+            'Farmacias',
+            'Cafeterías',
+            'Restaurantes y comida rápida',
+            'Pizzerías',
+            'Franquicias de servicios',
+            'Consultorios',
+            'Sucursales comerciales'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 70,
+    slug: 'departamentos-en-preventa-recta-a-cholula-xh0263',
+    title: 'Departamentos en Venta Recta a Cholula',
+    location: 'Bello Horizonte, Puebla',
+    zone: 'Puebla',
+    price: 2065000,
+    operation: 'Venta',
+    type: 'Departamento',
+    bedrooms: 2,
+    bathrooms: 2,
+    parking: 1,
+    landSize: 0,
+    constructionSize: 75,
+    image: 'images/propiedades/departamentos-en-preventa-recta-a-cholula-xh0263/principal.jpg',
+    gallery: [
+      'images/propiedades/departamentos-en-preventa-recta-a-cholula-xh0263/principal.jpg',
+      'images/propiedades/departamentos-en-preventa-recta-a-cholula-xh0263/01.jpg',
+      'images/propiedades/departamentos-en-preventa-recta-a-cholula-xh0263/02.jpg',
+      'images/propiedades/departamentos-en-preventa-recta-a-cholula-xh0263/03.jpg',
+      'images/propiedades/departamentos-en-preventa-recta-a-cholula-xh0263/04.jpg',
+      'images/propiedades/departamentos-en-preventa-recta-a-cholula-xh0263/05.jpg',
+      'images/propiedades/departamentos-en-preventa-recta-a-cholula-xh0263/06.jpg',
+      'images/propiedades/departamentos-en-preventa-recta-a-cholula-xh0263/07.jpg',
+      'images/propiedades/departamentos-en-preventa-recta-a-cholula-xh0263/08.jpg'
+    ],
+    description: 'Un desarrollo residencial con excelente conectividad hacia Cholula, Periférico y Zavaleta, pensado para quienes buscan comodidad, ubicación y una opción atractiva de inversión.',
+    features: [
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Conexión para lavadora',
+      'Fraccionamiento privado',
+      'Portero'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El departamento',
+      title: 'Departamentos en Venta Recta a Cholula',
+      paragraphs: [
+        'Un desarrollo residencial con excelente conectividad hacia Cholula, Periférico y Zavaleta, pensado para quienes buscan comodidad, ubicación y una opción atractiva de inversión.',
+        'Ubicación con fácil acceso a Recta a Cholula, Periférico Ecológico, Camino Real a Cholula, Zavaleta, Blvd. Atlixco y Forjadores.',
+        'A minutos de UDLAP, Explanada, Club Volkswagen, Cruz del Sur y Cholula.',
+        'Ideal para vivir o invertir en una zona con excelente conectividad y crecimiento.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Metrajes desde: 75.45 m²'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Departamentos desde 75.45 m²',
+            '2 recámaras',
+            '2 baños',
+            'Sala',
+            'Comedor',
+            'Cocina integral',
+            'Cuarto de servicio',
+            '1 cajón de estacionamiento por departamento',
+            'Departamentos en planta baja con jardín',
+            'Roof Garden equipado',
+            'Áreas verdes',
+            'Iluminación y ventilación natural',
+            'Acabados residenciales',
+            'Cocina equipada con cubiertas de granito'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 71,
+    slug: 'departamento-amueblado-en-renta-col-la-paz-puebla-xh1164',
+    title: 'Departamento Amueblado en Renta Col. La Paz, Puebla',
+    location: 'La Paz, Puebla',
+    zone: 'Puebla',
+    price: 16000,
+    operation: 'Renta',
+    type: 'Departamento',
+    bedrooms: 2,
+    bathrooms: 2,
+    parking: 1,
+    landSize: 0,
+    constructionSize: 72,
+    image: 'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/principal.jpg',
+    gallery: [
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/principal.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/01.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/02.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/03.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/04.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/05.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/06.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/07.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/08.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/09.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/10.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/11.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/12.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/13.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/14.jpg',
+      'images/propiedades/departamento-amueblado-en-renta-col-la-paz-puebla-xh1164/15.jpg'
+    ],
+    description: 'Departamento en renta en La Paz, con 72 m² de construcción.',
+    features: [
+      'Roof garden',
+      'Terraza',
+      'Fraccionamiento privado'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El departamento',
+      title: 'Departamento Amueblado en Renta Col. La Paz, Puebla',
+      paragraphs: [
+        'Departamento en renta en La Paz, con 72 m² de construcción.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Recámaras: 2',
+            'Baños completos: 2',
+            'Estacionamiento: 1 cajón descubierto',
+            'Nivel: Cuarto nivel',
+            'Ubicación: En esquina',
+            'Distribución',
+            'Equipamiento',
+            'Amenidades y Seguridad',
+            'Condiciones de Arrendamiento'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Sala con ventanales de piso a techo',
+            'Comedor',
+            'Cocina equipada',
+            'Barra de granito',
+            'Estufa',
+            'Recámara principal con clóset y baño completo',
+            'Recámara secundaria con clóset',
+            'Segundo baño completo',
+            'Cuarto de lavado',
+            '1 cajón de estacionamiento descubierto'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Características',
+          items: [
+            'Departamento amueblado',
+            'Persianas y blackout',
+            'Pisos cerámicos',
+            'Iluminación LED',
+            'Canceles de cristal',
+            'Carpintería de melamina',
+            'Calentador de paso'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Características',
+          items: [
+            'Roof Garden',
+            'Terrazas',
+            'Caseta de vigilancia',
+            'Cámaras',
+            'Accesos controlados',
+            'Portón eléctrico',
+            'Malla electrificada'
+          ]
+        },
+        {
+          number: '05',
+          title: 'Características',
+          items: [
+            'Contrato mínimo de 12 meses',
+            '1 mes de depósito',
+            '1 mes de renta adelantada',
+            'Contratación de póliza jurídica',
+            'Firma de pagarés',
+            'No se aceptan mascotas'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 72,
+    slug: 'casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048',
+    title: 'Casa en Venta en esquina Lomas de Angelópolis III',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 5500000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 4,
+    parking: 0,
+    landSize: 163.4,
+    constructionSize: 280,
+    image: 'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/principal.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/01.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/02.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/03.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/04.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/05.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/06.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/07.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/08.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/09.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/10.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/11.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/12.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/13.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/14.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/15.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/16.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xh8048/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 280 m² de construcción y terreno de 163.4 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta en esquina Lomas de Angelópolis III',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 280 m² de construcción y terreno de 163.4 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta Baja',
+          items: [
+            'Cochera para 2 autos',
+            'Recámara en planta baja',
+            'Baño completo',
+            'Sala',
+            'Comedor',
+            'Cocina semi abierta'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta Alta',
+          items: [
+            'Recámara principal con vestidor y baño completo',
+            '2 recámaras secundarias con baño privado',
+            'Área familiar / Sala de TV'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Planta Roof',
+          items: [
+            'Doble Roof Garden',
+            'Área de lavado y tendido',
+            'Bodega / Clóset de blancos'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 73,
+    slug: 'terreno-en-venta-cuautlancingo-xh9344',
+    title: 'Terreno en Venta Cuautlancingo',
+    location: 'Cuautlancingo, Cuautlancingo, Puebla',
+    zone: 'Cuautlancingo',
+    price: 779000,
+    operation: 'Venta',
+    type: 'Terreno',
+    bedrooms: 0,
+    bathrooms: 0,
+    parking: 0,
+    landSize: 205,
+    constructionSize: 0,
+    image: 'images/propiedades/terreno-en-venta-cuautlancingo-xh9344/principal.jpg',
+    gallery: [
+      'images/propiedades/terreno-en-venta-cuautlancingo-xh9344/principal.jpg',
+      'images/propiedades/terreno-en-venta-cuautlancingo-xh9344/01.jpg',
+      'images/propiedades/terreno-en-venta-cuautlancingo-xh9344/02.jpg'
+    ],
+    description: 'Excelente oportunidad para adquirir un terreno a pie de calle, con acceso directo y sin estar dentro de fraccionamiento.',
+    features: [
+
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'El terreno',
+      title: 'Terreno en Venta Cuautlancingo',
+      paragraphs: [
+        'Excelente oportunidad para adquirir un terreno a pie de calle, con acceso directo y sin estar dentro de fraccionamiento.',
+        'Una opción atractiva para quienes buscan terreno en Cuautlancingo con acceso independiente y sin las restricciones propias de un fraccionamiento.',
+        'Contáctanos para más información y agenda tu visita.'
+      ]
+    }
+  },
+  {
+    id: 74,
+    slug: 'casa-en-venta-al-sur-ciudad-puebla-16-de-sept-xh9531',
+    title: 'Casa en Venta al Sur Ciudad Puebla 16 de Sept',
+    location: 'Héroes de Puebla, Puebla',
+    zone: 'Puebla',
+    price: 2089000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 3,
+    parking: 2,
+    landSize: 78,
+    constructionSize: 92,
+    image: 'images/propiedades/casa-en-venta-al-sur-ciudad-puebla-16-de-sept-xh9531/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-al-sur-ciudad-puebla-16-de-sept-xh9531/principal.jpg',
+      'images/propiedades/casa-en-venta-al-sur-ciudad-puebla-16-de-sept-xh9531/01.jpg',
+      'images/propiedades/casa-en-venta-al-sur-ciudad-puebla-16-de-sept-xh9531/02.jpg',
+      'images/propiedades/casa-en-venta-al-sur-ciudad-puebla-16-de-sept-xh9531/03.jpg',
+      'images/propiedades/casa-en-venta-al-sur-ciudad-puebla-16-de-sept-xh9531/04.jpg',
+      'images/propiedades/casa-en-venta-al-sur-ciudad-puebla-16-de-sept-xh9531/05.jpg',
+      'images/propiedades/casa-en-venta-al-sur-ciudad-puebla-16-de-sept-xh9531/06.jpg',
+      'images/propiedades/casa-en-venta-al-sur-ciudad-puebla-16-de-sept-xh9531/07.jpg',
+      'images/propiedades/casa-en-venta-al-sur-ciudad-puebla-16-de-sept-xh9531/08.jpg'
+    ],
+    description: 'Casa en venta en Héroes de Puebla, con 92 m² de construcción y terreno de 78 m².',
+    features: [
+
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta al Sur Ciudad Puebla 16 de Sept',
+      paragraphs: [
+        'Casa en venta en Héroes de Puebla, con 92 m² de construcción y terreno de 78 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Planta Baja',
+            'Primer Nivel'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Cochera para 2 autos',
+            'Sala',
+            'Comedor',
+            'Estudio con opción a recámara',
+            'Baño completo',
+            'Área de lavado'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Características',
+          items: [
+            'Recámara principal con balcón y baño completo',
+            'Recámara secundaria con clóset y baño completo'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 75,
+    slug: 'casa-en-venta-lomas-de-angelopolis-iii-xi2415',
+    title: 'Casa en Venta Lomas de Angelópolis III',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 4850000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 5,
+    parking: 2,
+    landSize: 170,
+    constructionSize: 280,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xi2415/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 280 m² de construcción y terreno de 170 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Balcón',
+      'Cisterna',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Clóset',
+      'Cocina',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis III',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis III, San Andrés Cholula, con 280 m² de construcción y terreno de 170 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta Baja',
+          items: [
+            'Cochera techada para 2 autos',
+            'Sala',
+            'Comedor',
+            'Cocina abierta con isla y barra de granito',
+            'Baño completo',
+            'Bodega',
+            'Jardín',
+            'Área de lavado'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer Nivel',
+          items: [
+            'Recámara principal con vestidor, baño completo privado y balcón',
+            '2 recámaras secundarias con clóset y baño completo cada una',
+            'Sala de TV'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Roof Garden',
+          items: [
+            'Family Room',
+            'Baño completo',
+            'Terraza con asador y vista a volcanes'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 76,
+    slug: 'casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073',
+    title: 'Casa en Venta en esquina Lomas de Angelópolis III',
+    location: 'Lomas de Angelópolis, Ocoyucan, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 6850000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 5,
+    parking: 2,
+    landSize: 204,
+    constructionSize: 332,
+    image: 'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/principal.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/01.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/02.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/03.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/04.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/05.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/06.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/07.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/08.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/09.jpg',
+      'images/propiedades/casa-en-venta-en-esquina-lomas-de-angelopolis-iii-xi4073/10.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 332 m² de construcción y terreno de 204 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Estacionamiento techado',
+      'Facilidad para estacionarse',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina equipada',
+      'Cocina integral',
+      'Dormitorio principal',
+      'Estudio',
+      'Fraccionamiento privado',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta en esquina Lomas de Angelópolis III',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 332 m² de construcción y terreno de 204 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta Baja',
+          items: [
+            'Cochera para 2 autos',
+            'Sala',
+            'Comedor',
+            'Estudio, opción a 4ta recámara',
+            'Baño completo',
+            'Cocina abierta con barra de granito',
+            'Despensa',
+            'Jardín'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer Nivel',
+          items: [
+            'Recámara principal con vestidor y balcón',
+            '2 recámaras secundarias'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Roof Garden',
+          items: [
+            'Sala de TV',
+            'Área de lavado y tendido',
+            'Cuarto de servicio con baño completo',
+            'Terraza con barra'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 77,
+    slug: 'casa-en-venta-lomas-de-angelopolis-ii-xj0835',
+    title: 'Casa en Venta Lomas de Angelópolis II',
+    location: 'Lomas de Angelópolis II, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 4590000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 3,
+    parking: 2,
+    landSize: 169,
+    constructionSize: 223,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-ii-xj0835/17.jpg'
+    ],
+    description: 'Lomas de Angelópolis II, San Andrés Cholula, Puebla',
+    features: [
+      'Estacionamiento de visitas',
+      'Garaje',
+      'Patio',
+      'Cocina equipada',
+      'Cocina integral',
+      'Conexión para lavadora',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis II',
+      paragraphs: [
+        'Lomas de Angelópolis II, San Andrés Cholula, Puebla',
+        'Excelente oportunidad en Lomas de Angelópolis II, a aproximadamente 2 minutos de Sonata.'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Cochera para 2 autos',
+            'Jardin delantero',
+            'Recámara en planta baja o estudio',
+            'Pequeña estancia',
+            'Sala',
+            'Comedor',
+            'Baño completo',
+            'Cocina amplia con barra de granito',
+            'Área de servicio amplia con baño completo',
+            'Patio con acabado de piedra'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer nivel',
+          items: [
+            'Sala de TV amplia',
+            'Recámara principal con espacio para cama King Size, área de clóset y baño completo',
+            '2 recámaras secundarias amplias con clóset',
+            'Baño compartido para recámaras secundarias'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Amenidades',
+          items: [
+            'Casa club',
+            'Cancha de voleibol',
+            'Cancha de fútbol',
+            'Gimnasio equipado',
+            'Palapa con área de asador',
+            'Salón de fiestas / usos múltiples',
+            'Áreas verdes',
+            'Área para mascotas',
+            'Circuito cerrado'
+          ],
+          amenities: true
+        }
+      ]
+    }
+  },
+  {
+    id: 78,
+    slug: 'casa-en-venta-lomas-de-angelopolis-iii-xk1709',
+    title: 'Casa en Venta, Lomas de Angelópolis III',
+    location: 'Lomas de Angelópolis, Ocoyucan, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 5200000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 4.5,
+    parking: 0,
+    landSize: 150,
+    constructionSize: 283,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xk1709/16.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 283 m² de construcción y terreno de 150 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Estacionamiento techado',
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Seguridad 24 horas',
+      'Alberca',
+      'Área de juegos infantiles',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta, Lomas de Angelópolis III',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 283 m² de construcción y terreno de 150 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Cochera para 2 autos',
+            'Entrada con jardín interior',
+            'Baño de visitas',
+            'Sala',
+            'Comedor',
+            'Cocina abierta con barra de granito y torre de hornos',
+            'Bodega',
+            'Jardín posterior'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer nivel',
+          items: [
+            'Recámara principal con vestidor y baño completo',
+            '2 recámaras secundarias, cada una con clóset y baño completo'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Roof garden',
+          items: [
+            '4ta recámara con baño completo',
+            'Área de lavado',
+            'Patio de tendido',
+            'Roof Garden con vista a los volcanes'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 79,
+    slug: 'casas-en-venta-momoxpan-cholula-xk9119',
+    title: 'Casas en Venta Momoxpan, Cholula',
+    location: 'Ampliación Momoxpan, San Pedro Cholula, Puebla',
+    zone: 'Cholula',
+    price: 4150000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 4.5,
+    parking: 2,
+    landSize: 100,
+    constructionSize: 203,
+    image: 'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/principal.jpg',
+    gallery: [
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/principal.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/01.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/02.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/03.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/04.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/05.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/06.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/07.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/08.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/09.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/10.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/11.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/12.jpg',
+      'images/propiedades/casas-en-venta-momoxpan-cholula-xk9119/13.jpg'
+    ],
+    description: 'Casa en venta en Ampliación Momoxpan, San Pedro Cholula, con 203 m² de construcción y terreno de 100 m².',
+    features: [
+      'Cisterna',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina equipada',
+      'Cocina integral',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casas en Venta Momoxpan, Cholula',
+      paragraphs: [
+        'Casa en venta en Ampliación Momoxpan, San Pedro Cholula, con 203 m² de construcción y terreno de 100 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta Baja',
+          items: [
+            'Cochera para 2 autos',
+            'Sala',
+            'Comedor',
+            'Cocina',
+            'Medio baño de visitas',
+            'Jardín'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer Nivel',
+          items: [
+            'Recámara principal con vestidor y baño completo privado',
+            '2 recámaras secundarias con baño completo cada una, una con vestidor y otra con clóset'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo Nivel',
+          items: [
+            'Family Room',
+            'Baño completo',
+            'Roof Garden',
+            'Área de lavado'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 80,
+    slug: 'casa-en-venta-momoxpan-puebla-xk9476',
+    title: 'Casa en Venta Momoxpan, Puebla',
+    location: 'Ampliación Momoxpan, San Pedro Cholula, Puebla',
+    zone: 'Cholula',
+    price: 4450000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 3.5,
+    parking: 2,
+    landSize: 99,
+    constructionSize: 224.5,
+    image: 'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/principal.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/01.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/02.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/03.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/04.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/05.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/06.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/07.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/08.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/09.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/10.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/11.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/12.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/13.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/14.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/15.jpg',
+      'images/propiedades/casa-en-venta-momoxpan-puebla-xk9476/16.jpg'
+    ],
+    description: 'Casa en venta en Ampliación Momoxpan, San Pedro Cholula, con 224.5 m² de construcción y terreno de 99 m².',
+    features: [
+      'Estacionamiento techado',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Fraccionamiento privado'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Momoxpan, Puebla',
+      paragraphs: [
+        'Casa en venta en Ampliación Momoxpan, San Pedro Cholula, con 224.5 m² de construcción y terreno de 99 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Cochera para 2 autos',
+            'Sala',
+            'Comedor',
+            'Cocina',
+            'Medio baño de visitas',
+            'Jardín interior',
+            'Bodega debajo de la escalera'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer nivel',
+          items: [
+            'Recámara principal con vestidor y baño completo privado',
+            '2 recámaras secundarias con baño completo cada una, vestidor y clóset'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo nivel',
+          items: [
+            'Family Zoom',
+            'Roof Garden',
+            'Cuarto de servicio con baño completo',
+            'Cuarto de lavado'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 81,
+    slug: 'casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447',
+    title: 'Casa en Renta Lomas de Angelópolis Parque Tlaxcala',
+    location: 'Lomas de Angelópolis III, San Andrés Cholula, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 33000,
+    operation: 'Renta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 4.5,
+    parking: 2,
+    landSize: 176,
+    constructionSize: 308,
+    image: 'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/principal.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/01.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/02.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/03.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/04.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/05.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/06.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/07.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/08.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/09.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/10.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/11.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/12.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/13.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/14.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/15.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/16.jpg',
+      'images/propiedades/casa-en-renta-lomas-de-angelopolis-parque-tlaxcala-xn5447/17.jpg'
+    ],
+    description: 'Casa en renta en Lomas de Angelópolis III, San Andrés Cholula, con 308 m² de construcción y terreno de 176 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Balcón',
+      'Estacionamiento techado',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Bodega',
+      'Clóset',
+      'Cocina',
+      'Cocina integral',
+      'Cuarto de servicio',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Fogatero',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Renta Lomas de Angelópolis Parque Tlaxcala',
+      paragraphs: [
+        'Casa en renta en Lomas de Angelópolis III, San Andrés Cholula, con 308 m² de construcción y terreno de 176 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Lomas de Angelópolis III',
+            'Planta baja',
+            '1er nivel',
+            '2do nivel'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Características',
+          items: [
+            'Sala comedor',
+            'Cocina integral semi-cerrada',
+            'Medio baño visitas',
+            '2 lugares de estacionamiento',
+            'Jardín',
+            'Área de lavado',
+            'Cuarto de servicio con baño'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Características',
+          items: [
+            'Recámara principal con vestidor, baño completo y balcón',
+            '2 Recámara secundaria con clóset, baño completo y balcón con bonita vista'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Características',
+          items: [
+            'Sala de TV',
+            'Medio baño',
+            'Roof garden'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 82,
+    slug: 'casa-en-venta-lomas-de-angelopolis-iii-xn5501',
+    title: 'Casa en Venta Lomas de Angelópolis III',
+    location: 'Lomas de Angelópolis, Ocoyucan, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 5400000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 5,
+    parking: 2,
+    landSize: 145,
+    constructionSize: 275,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xn5501/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 275 m² de construcción y terreno de 145 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Balcón',
+      'Estacionamiento techado',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Cocina integral',
+      'Cuarto de servicio',
+      'Dormitorio principal',
+      'Estudio',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis III',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 275 m² de construcción y terreno de 145 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta Baja',
+          items: [
+            'Cochera para 2 autos',
+            'Sala',
+            'Comedor',
+            'Estudio',
+            'Baño completo',
+            'Cocina abierta con barra de granito',
+            'Despensa',
+            'Jardín'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer Nivel',
+          items: [
+            'Recámara principal con vestidor y balcón',
+            '2 recámaras secundarias con clóset y baño completo cada una'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Roof Garden',
+          items: [
+            'Sala de TV',
+            'Área de lavado y tendido',
+            'Cuarto de servicio con baño completo',
+            'Terraza con barra',
+            'Baño completo'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 83,
+    slug: 'casa-en-venta-fraccionamiento-arboreto-cholula-xo0077',
+    title: 'Casa en Venta Fraccionamiento Arboreto Cholula',
+    location: 'Barrio de Jesús Tlatempa, San Pedro Cholula, Puebla',
+    zone: 'Cholula',
+    price: 5800000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 3.5,
+    parking: 2,
+    landSize: 121,
+    constructionSize: 278,
+    image: 'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/principal.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/01.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/02.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/03.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/04.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/05.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/06.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/07.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/08.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/09.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/10.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/11.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/12.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/13.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/14.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/15.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/16.jpg',
+      'images/propiedades/casa-en-venta-fraccionamiento-arboreto-cholula-xo0077/17.jpg'
+    ],
+    description: 'Zona poniente de Puebla, cerca de Cholula y la UDLAP',
+    features: [
+      'Estacionamiento de visitas',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Clóset',
+      'Cocina integral',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas',
+      'Área de juegos infantiles',
+      'Cancha de tenis'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Fraccionamiento Arboreto Cholula',
+      paragraphs: [
+        'Zona poniente de Puebla, cerca de Cholula y la UDLAP'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Cochera techada para 2 autos',
+            'Sala',
+            'Comedor con excelente iluminación natural',
+            'Cocina integral equipada con barra de granito',
+            'Alacena',
+            'Medio baño de visitas',
+            'Jardín privado'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer nivel',
+          items: [
+            'Recámara principal con vestidor y baño completo privado',
+            '2 recámaras secundarias con clóset',
+            '2 baños completos'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo nivel',
+          items: [
+            'Sala de TV',
+            '2 terrazas con vista panorámica',
+            'Área de lavado',
+            'Bodega'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Amenidades de fraccionamiento',
+          items: [
+            'Áreas verdes arboladas',
+            'Jardín con juegos infantiles',
+            'Terraza para eventos',
+            'Fraccionamiento con vigilancia las 24 horas y áreas verdes'
+          ],
+          amenities: true
+        }
+      ]
+    }
+  },
+  {
+    id: 84,
+    slug: 'casa-en-venta-lomas-de-angelopolis-iii-xp3123',
+    title: 'Casa en Venta Lomas de Angelópolis III',
+    location: 'Lomas de Angelópolis, Ocoyucan, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 4750000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 4.5,
+    parking: 0,
+    landSize: 129,
+    constructionSize: 239,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp3123/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 239 m² de construcción y terreno de 129 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Estacionamiento techado',
+      'Garaje',
+      'Jardín',
+      'Roof garden',
+      'Terraza',
+      'Bodega',
+      'Clóset',
+      'Cocina integral',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Alberca',
+      'Área de juegos infantiles',
+      'Fogatero',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis III',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 239 m² de construcción y terreno de 129 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Cochera techada para 2 autos',
+            'Sala',
+            'Comedor con excelente iluminación natural',
+            'Cocina integral de concepto abierto',
+            'Medio baño de visitas',
+            'Jardín privado'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer nivel',
+          items: [
+            'Recámara principal con walk-in clóset, área de vestidor, baño completo, lavabos independientes, WC independiente y doble regadera',
+            '2 recámaras secundarias con baño completo cada una'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Segundo nivel',
+          items: [
+            'Family room / sala de TV con opción a cuarta recámara',
+            'Baño completo',
+            'Amplia área de lavado',
+            'Terraza frontal',
+            'Terraza posterior con tarja',
+            'Espacio para asador y reuniones al aire libre'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Amenidades del fraccionamiento',
+          items: [
+            'Alberca',
+            'Gimnasio',
+            'Juegos infantiles',
+            'Acceso controlado',
+            'Seguridad las 24 horas'
+          ],
+          amenities: true
+        }
+      ]
+    }
+  },
+  {
+    id: 85,
+    slug: 'casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805',
+    title: 'Casa en Venta Lomas de Angelópolis Gran Reserva',
+    location: 'Lomas de Angelópolis, Ocoyucan, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 7860000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 4,
+    bathrooms: 5,
+    parking: 2,
+    landSize: 244,
+    constructionSize: 324,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/16.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-gran-reserva-xp3805/17.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 324 m² de construcción y terreno de 244 m².',
+    features: [
+      'Balcón',
+      'Cisterna',
+      'Estacionamiento techado',
+      'Roof garden',
+      'Terraza',
+      'Cocina',
+      'Cocina equipada',
+      'Cocina integral',
+      'Conexión para lavadora',
+      'Fraccionamiento privado',
+      'Hidroneumático',
+      'Recámara en planta baja',
+      'Seguridad 24 horas',
+      'Alberca',
+      'Área de juegos infantiles',
+      'Gimnasio',
+      'Ludoteca',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta Lomas de Angelópolis Gran Reserva',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 324 m² de construcción y terreno de 244 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Detalles',
+          items: [
+            'Lomas de Angelópolis'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Planta baja',
+          items: [
+            'Cochera para 3 autos',
+            'Sala con doble altura',
+            'Comedor',
+            'Cocina con área para desayunador',
+            'Recámara con clóset y baño completo',
+            'Medio baño de visitas',
+            'Área de lavado',
+            'Cuarto de alacena',
+            'Jardín privado'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Primer nivel',
+          items: [
+            '3 recámaras con vestidor y baño completo',
+            'Sala de TV u oficina'
+          ]
+        },
+        {
+          number: '04',
+          title: 'Segundo nivel',
+          items: [
+            'Amplio Roof Garden',
+            'Área de lavado'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    id: 86,
+    slug: 'casa-en-venta-lomas-de-angelopolis-iii-xp4775',
+    title: 'Casa en Venta, Lomas de Angelópolis III',
+    location: 'Lomas de Angelópolis, Ocoyucan, Puebla',
+    zone: 'Lomas de Angelópolis',
+    price: 3700000,
+    operation: 'Venta',
+    type: 'Casa',
+    bedrooms: 3,
+    bathrooms: 2.5,
+    parking: 2,
+    landSize: 124,
+    constructionSize: 161,
+    image: 'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/principal.jpg',
+    gallery: [
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/principal.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/01.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/02.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/03.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/04.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/05.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/06.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/07.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/08.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/09.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/10.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/11.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/12.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/13.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/14.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/15.jpg',
+      'images/propiedades/casa-en-venta-lomas-de-angelopolis-iii-xp4775/16.jpg'
+    ],
+    description: 'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 161 m² de construcción y terreno de 124 m².',
+    features: [
+      'Estacionamiento de visitas',
+      'Garaje',
+      'Jardín',
+      'Cocina equipada',
+      'Cocina integral',
+      'Dormitorio principal',
+      'Fraccionamiento privado',
+      'Seguridad 24 horas',
+      'Alberca',
+      'Área de juegos infantiles',
+      'Gimnasio',
+      'Salón de usos múltiples'
+    ],
+    featured: false,
+    story: {
+      eyebrow: 'La residencia',
+      title: 'Casa en Venta, Lomas de Angelópolis III',
+      paragraphs: [
+        'Casa en venta en Lomas de Angelópolis, Ocoyucan, con 161 m² de construcción y terreno de 124 m².'
+      ]
+    },
+    distribution: {
+      eyebrow: 'Distribución',
+      title: 'Distribución y detalles',
+      levels: [
+        {
+          number: '01',
+          title: 'Planta baja',
+          items: [
+            'Cochera semitechada para 2 autos',
+            'Sala',
+            'Comedor',
+            'Medio baño de visitas',
+            'Jardín privado',
+            'Cuarto de lavado'
+          ]
+        },
+        {
+          number: '02',
+          title: 'Primer nivel',
+          items: [
+            'Recámara principal con vestidor, baño completo y doble lavamanos',
+            'Doa secundarias con clóset cada una, comparten baño'
+          ]
+        },
+        {
+          number: '03',
+          title: 'Amenidades del fraccionamiento',
+          items: [
+            'Alberca',
+            'Casa club',
+            'Área de asadores',
+            'Gimnasio'
           ],
           amenities: true
         }

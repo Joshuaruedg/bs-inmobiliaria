@@ -85,3 +85,8 @@ img { display: block; max-width: 100%; }
   white-space: nowrap;
   border: 0;
 }
+
+/* Números a altura completa en títulos con Cormorant (evita que "1" se vea como "ı") */
+h1, h2, h3, h4 {
+  font-variant-numeric: lining-nums;
+}

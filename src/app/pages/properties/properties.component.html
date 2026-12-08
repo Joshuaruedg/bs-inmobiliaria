@@ -233,8 +233,8 @@
           class="properties-grid"
           >
           @for (
-            property of filteredProperties; track
-            property; let i = $index) {
+            property of filteredProperties.slice(0, visibleCount); track
+            property.slug; let i = $index) {
             <article
               class="property-card"
               [style.--card-index]="i"
@@ -261,9 +261,7 @@
                   : 'EN VENTA'
                   }}
                 </span>
-                @if (isPresale(property)) {
-                  <span class="presale-badge">Preventa</span>
-                }
+                
                 <span class="image-shade" aria-hidden="true"></span>
                 @if (getPhotoCount(property) > 1) {
                   <span class="photo-count">
@@ -287,18 +285,20 @@
                   {{ property.title }}
                 </a>
                 <div class="property-features">
-                  <span>
-                    {{ getBedrooms(property) }} rec.
-                  </span>
-                  <span>
-                    {{ getBathrooms(property) }} baños
-                  </span>
-                  <span>
-                    {{ getParking(property) }} autos
-                  </span>
-                  <span>
-                    {{ getConstruction(property) }} m²
-                  </span>
+                  @if (property.bedrooms > 0) {
+                    <span>{{ property.bedrooms }} rec.</span>
+                  }
+                  @if (property.bathrooms > 0) {
+                    <span>{{ property.bathrooms }} baños</span>
+                  }
+                  @if (property.parking > 0) {
+                    <span>{{ property.parking }} autos</span>
+                  }
+                  @if (property.constructionSize > 0) {
+                    <span>{{ property.constructionSize }} m²</span>
+                  } @else if (property.landSize > 0) {
+                    <span>{{ property.landSize }} m² terreno</span>
+                  }
                 </div>
                 <div class="property-footer">
                   <div class="property-price">
@@ -335,6 +335,16 @@
               </div>
             </article>
           }
+        </div>
+      }
+
+
+      @if (filteredProperties.length > visibleCount) {
+        <div class="catalog-more">
+          <span>Mostrando {{ visibleCount }} de {{ filteredProperties.length }}</span>
+          <button type="button" (click)="showMore()">
+            Ver más propiedades
+          </button>
         </div>
       }
 

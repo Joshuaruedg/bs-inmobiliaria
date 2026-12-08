@@ -130,6 +130,7 @@
 
         <div class="specs">
 
+          @if (property.bedrooms > 0) {
           <div>
 
             <strong>
@@ -141,8 +142,10 @@
             </span>
 
           </div>
+          }
 
 
+          @if (property.bathrooms > 0) {
           <div>
 
             <strong>
@@ -154,8 +157,10 @@
             </span>
 
           </div>
+          }
 
 
+          @if (property.parking > 0) {
           <div>
 
             <strong>
@@ -167,6 +172,7 @@
             </span>
 
           </div>
+          }
 
 
           @if (property.landSize > 0) {
@@ -184,6 +190,7 @@
           }
 
 
+          @if (property.constructionSize > 0) {
           <div>
 
             <strong>
@@ -195,6 +202,7 @@
             </span>
 
           </div>
+          }
 
         </div>
 

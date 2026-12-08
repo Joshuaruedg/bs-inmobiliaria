@@ -26,6 +26,8 @@ export class PropertiesComponent implements OnInit {
   operationFilter: OperationFilter = 'todas';
   zoneFilter = 'todas';
   sortOrder: 'seleccion' | 'mayor' | 'menor' = 'seleccion';
+  readonly pageSize = 12;
+  visibleCount = 12;
   typeFilter = 'todos';
   maxPrice = 0;
 
@@ -284,6 +286,10 @@ goBack(): void {
 
     return property.landSize ?? '-';
 
+  }
+
+  showMore(): void {
+    this.visibleCount += this.pageSize;
   }
 
   isPresale(property: Property): boolean {

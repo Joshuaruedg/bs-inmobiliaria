@@ -28,7 +28,7 @@ export interface Property {
   /** Texto sobre el precio; por defecto "Precio". */
   priceLabel?: string;
   operation: 'Venta' | 'Renta';
-  type: 'Casa' | 'Departamento' | 'Terreno';
+  type: 'Casa' | 'Departamento' | 'Terreno' | 'Local comercial' | 'Bodega';
   bedrooms: number;
   bathrooms: number;
   parking: number;
