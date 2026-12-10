@@ -1,4 +1,4 @@
-# BS Inmobiliaria — bsinmobiliaria.com.mx
+# BS Inmobiliaria - bsinmobiliaria.com.mx
 # Todos los buscadores y asistentes de IA son bienvenidos.
 
 User-agent: *
