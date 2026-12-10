@@ -1,15 +1,12 @@
-import { Component, OnDestroy, inject, ChangeDetectionStrategy } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { CurrencyPipe } from '@angular/common';
-import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 import { PROPERTIES } from '../../data/properties';
 import { Property } from '../../core/models/property.model';
 import { whatsappLink } from '../../core/whatsapp';
-
-const DEFAULT_DESCRIPTION =
-  'BS Inmobiliaria. Propiedades en venta y renta en Puebla, Cholula y Lomas de Angelópolis.';
+import { SITE_URL, SeoService, absoluteUrl } from '../../core/seo';
 
 @Component({
     selector: 'app-property-detail',
@@ -21,13 +18,11 @@ const DEFAULT_DESCRIPTION =
     changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './property-detail.component.scss'
 })
-export class PropertyDetailComponent implements OnDestroy {
+export class PropertyDetailComponent {
 
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
-  private readonly meta = inject(Meta);
-
-  private readonly title = inject(Title);
+  private readonly seo = inject(SeoService);
 
   property: Property = PROPERTIES[0];
   whatsapp = '';
@@ -62,17 +57,88 @@ export class PropertyDetailComponent implements OnDestroy {
         }
       });
 
-    // Título y descripción propios de cada propiedad (pestaña y Google).
-    this.title.setTitle(`${this.property.title} | BS Inmobiliaria`);
-    this.meta.updateTag({
-      name: 'description',
-      content: this.property.description.slice(0, 155)
+    // Título, descripción, vista previa al compartir y datos
+    // estructurados propios de cada propiedad (Google y asistentes de IA).
+    const property = this.property;
+    const path = `/propiedades/${property.slug}`;
+    const operation = property.operation === 'Renta' ? 'en renta' : 'en venta';
+
+    this.seo.update({
+      title: `${property.title} | BS Inmobiliaria`,
+      description: `${price} MXN${property.operation === 'Renta' ? ' al mes' : ''} · ${property.description}`,
+      path,
+      image: property.image,
+      type: 'article',
+      jsonLd: this.listingSchema(property, path, operation)
     });
   }
 
-  ngOnDestroy(): void {
-    // Al salir del detalle se restaura la descripción general del sitio.
-    this.meta.updateTag({ name: 'description', content: DEFAULT_DESCRIPTION });
+  /** Ficha schema.org de la propiedad. */
+  private listingSchema(property: Property, path: string, operation: string): object {
+    const url = `${SITE_URL}${path}`;
+    const images = [...new Set([property.image, ...(property.gallery ?? [])])]
+      .slice(0, 8)
+      .map(image => absoluteUrl(image));
+
+    const residenceType: Record<Property['type'], string> = {
+      'Casa': 'SingleFamilyResidence',
+      'Departamento': 'Apartment',
+      'Terreno': 'Place',
+      'Local comercial': 'Place',
+      'Bodega': 'Place'
+    };
+
+    const place: Record<string, unknown> = {
+      '@type': residenceType[property.type] ?? 'Place',
+      name: property.title,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: property.location,
+        addressLocality: property.zone,
+        addressRegion: 'Puebla',
+        addressCountry: 'MX'
+      }
+    };
+
+    if (property.bedrooms) place['numberOfBedrooms'] = property.bedrooms;
+    if (property.bathrooms) place['numberOfBathroomsTotal'] = property.bathrooms;
+    if (property.constructionSize) {
+      place['floorSize'] = { '@type': 'QuantitativeValue', value: property.constructionSize, unitCode: 'MTK' };
+    }
+
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'RealEstateListing',
+          '@id': `${url}#listing`,
+          url,
+          name: property.title,
+          description: property.description,
+          image: images,
+          about: place,
+          offers: {
+            '@type': 'Offer',
+            price: property.price,
+            priceCurrency: 'MXN',
+            availability: 'https://schema.org/InStock',
+            businessFunction: property.operation === 'Renta'
+              ? 'https://purl.org/goodrelations/v1#LeaseOut'
+              : 'https://purl.org/goodrelations/v1#Sell',
+            seller: { '@id': `${SITE_URL}/#organization` }
+          },
+          keywords: `${property.type} ${operation}, ${property.zone}, Puebla`
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Propiedades', item: `${SITE_URL}/propiedades` },
+            { '@type': 'ListItem', position: 3, name: property.title, item: url }
+          ]
+        }
+      ]
+    };
   }
 
   goToCatalog(): void {

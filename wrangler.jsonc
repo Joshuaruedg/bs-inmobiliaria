@@ -5,6 +5,9 @@
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist/bs-inmobiliaria/browser",
-    "not_found_handling": "single-page-application"
+    "not_found_handling": "single-page-application",
+    // Cada página pre-generada vive en carpeta/index.html y se sirve
+    // sin diagonal final: /propiedades/casa-x (igual que hoy).
+    "html_handling": "drop-trailing-slash"
   }
 }

@@ -5,7 +5,8 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve -o",
-    "build": "ng build",
+    "build": "node scripts/generar-seo.mjs && ng build",
+    "seo": "node scripts/generar-seo.mjs",
     "watch": "ng build --watch --configuration development"
   },
   "dependencies": {
@@ -16,7 +17,9 @@
     "@angular/forms": "^22.3.0",
     "@angular/platform-browser": "^22.3.0",
     "@angular/platform-browser-dynamic": "^22.3.0",
+    "@angular/platform-server": "^22.3.0",
     "@angular/router": "^22.3.0",
+    "@angular/ssr": "^22.3.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.1"

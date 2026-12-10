@@ -1,0 +1,38 @@
+# BS Inmobiliaria — bsinmobiliaria.com.mx
+# Todos los buscadores y asistentes de IA son bienvenidos.
+
+User-agent: *
+Allow: /
+
+# Buscadores e IA (ChatGPT, Claude, Perplexity, Gemini, Bing)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://bsinmobiliaria.com.mx/sitemap.xml

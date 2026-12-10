@@ -18,10 +18,76 @@
   <meta property="og:site_name" content="BS Inmobiliaria">
   <meta property="og:title" content="BS Inmobiliaria | Casas y departamentos en Puebla">
   <meta property="og:description" content="Propiedades en venta y renta en Puebla, Cholula y Lomas de Angelópolis.">
-  <meta property="og:image" content="/images/hero/home-hero-poster.jpg">
+  <meta property="og:image" content="https://bsinmobiliaria.com.mx/images/hero/home-hero-poster.jpg">
+  <meta property="og:url" content="https://bsinmobiliaria.com.mx/">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Ficha del negocio para Google y asistentes de IA (schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "RealEstateAgent",
+        "@id": "https://bsinmobiliaria.com.mx/#organization",
+        "name": "BS Inmobiliaria",
+        "url": "https://bsinmobiliaria.com.mx/",
+        "logo": "https://bsinmobiliaria.com.mx/icon-192.png",
+        "image": "https://bsinmobiliaria.com.mx/images/hero/home-hero-poster.jpg",
+        "description": "Inmobiliaria en Puebla especializada en casas, departamentos, terrenos y locales en venta y renta en Lomas de Angelópolis, Cascatta, San Andrés Cholula y la zona metropolitana de Puebla.",
+        "telephone": "+52 222 167 3601",
+        "email": "contacto@bsinmobiliaria.com.mx",
+        "priceRange": "$$$",
+        "currenciesAccepted": "MXN",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Puebla",
+          "addressRegion": "Puebla",
+          "addressCountry": "MX"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Puebla" },
+          { "@type": "Place", "name": "Lomas de Angelópolis" },
+          { "@type": "City", "name": "San Andrés Cholula" },
+          { "@type": "City", "name": "Cuautlancingo" }
+        ],
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "16:00" }
+        ],
+        "founder": {
+          "@type": "Person",
+          "name": "Xochitl Ramírez Arias",
+          "jobTitle": "Fundadora y asesora inmobiliaria certificada EC0110",
+          "telephone": "+52 222 105 9393",
+          "email": "xochitl@bsinmobiliaria.com.mx"
+        },
+        "employee": {
+          "@type": "Person",
+          "name": "Samantha Ramírez",
+          "jobTitle": "Asesora personalizada",
+          "telephone": "+52 222 167 3601"
+        },
+        "sameAs": [
+          "https://www.instagram.com/bs_inmobiliariapue",
+          "https://www.tiktok.com/@bs_inmobiliaria_",
+          "https://www.facebook.com/share/14oz7diWzpm/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://bsinmobiliaria.com.mx/#website",
+        "url": "https://bsinmobiliaria.com.mx/",
+        "name": "BS Inmobiliaria",
+        "inLanguage": "es-MX",
+        "publisher": { "@id": "https://bsinmobiliaria.com.mx/#organization" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <app-root></app-root>

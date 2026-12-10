@@ -1,23 +1,7 @@
-import { provideZoneChangeDetection } from "@angular/core";
 import { bootstrapApplication } from '@angular/platform-browser';
-import {
-  provideRouter,
-  withComponentInputBinding,
-  withInMemoryScrolling
-} from '@angular/router';
-import { AppComponent } from './app/app.component';
-import { routes } from './app/app.routes';
 
-bootstrapApplication(AppComponent, {
-  providers: [
-    provideZoneChangeDetection(),provideRouter(
-      routes,
-      withComponentInputBinding(),
-      // Al cambiar de página, la vista regresa arriba.
-      withInMemoryScrolling({
-        scrollPositionRestoration: 'top',
-        anchorScrolling: 'enabled'
-      })
-    )
-  ]
-}).catch(err => console.error(err));
+import { AppComponent } from './app/app.component';
+import { appConfig } from './app/app.config';
+
+bootstrapApplication(AppComponent, appConfig)
+  .catch(err => console.error(err));

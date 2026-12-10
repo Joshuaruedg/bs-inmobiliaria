@@ -1151,7 +1151,7 @@ export const PROPERTIES: Property[] = [
     featuredOrder: 1,
     story: {
       eyebrow: 'La residencia',
-      title: 'Amplitud y vistas desde la venta',
+      title: 'Amplitud y vistas en Parque Tlaxcala',
       paragraphs: [
         'Residencia en venta en Parque Tlaxcala, Lomas de Angelópolis, con 315 m² de construcción sobre un terreno de 173 m².',
         'La planta baja combina sala con doble altura, comedor con vista al jardín y cocina moderna con isla, cubiertas de mármol negro y torre de hornos, además de una recámara con clóset y baño completo.',
