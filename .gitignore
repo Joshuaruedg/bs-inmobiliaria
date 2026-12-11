@@ -4,3 +4,6 @@
 /.vscode
 .DS_Store
 npm-debug.log*
+
+# Archivos temporales de wrangler dev (pruebas locales)
+/.wrangler

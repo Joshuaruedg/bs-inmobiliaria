@@ -116,6 +116,14 @@ export const routes: Routes = [
         .then(m => m.SellComponent)
   },
   {
+    path: 'aviso-de-privacidad',
+    title: 'Aviso de privacidad | BS Inmobiliaria',
+    data: { description: 'Aviso de privacidad de BS Inmobiliaria: qué datos recabamos, para qué los usamos, uso de cookies y Google Analytics, y cómo ejercer tus derechos ARCO.' },
+    loadComponent: () =>
+      import('./pages/privacy/privacy.component')
+        .then(m => m.PrivacyComponent)
+  },
+  {
     path: '**',
     title: 'Página no encontrada | BS Inmobiliaria',
     data: { description: 'La página que buscas no existe. Consulta el catálogo de propiedades de BS Inmobiliaria.', noindex: true },

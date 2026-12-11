@@ -47,7 +47,7 @@
                 <ul class="result-properties">
                   @for (property of propertyResults.slice(0, maxResults); track property.slug) {
                     <li>
-                      <a [routerLink]="['/propiedades', property.slug]" (click)="close()">
+                      <a [routerLink]="['/propiedades', property.slug]" (click)="pick('propiedad')">
                         <img [src]="property.image" alt="" loading="lazy">
                         <div>
                           <strong>{{ property.title }}</strong>
@@ -66,7 +66,7 @@
                   class="result-all"
                   routerLink="/propiedades"
                   [queryParams]="{ q: query.trim() }"
-                  (click)="close()"
+                  (click)="pick('catalogo')"
                 >
                   Ver {{ propertyResults.length === 1 ? 'el resultado' : 'los ' + propertyResults.length + ' resultados' }} en el catálogo
                   <span aria-hidden="true">→</span>
@@ -80,7 +80,7 @@
                 <ul class="result-pages">
                   @for (page of pageResults; track page.url) {
                     <li>
-                      <a [routerLink]="page.url" (click)="close()">
+                      <a [routerLink]="page.url" (click)="pick('pagina')">
                         <strong>{{ page.title }}</strong>
                         <span>{{ page.description }}</span>
                       </a>
@@ -94,7 +94,7 @@
               <div class="search-empty">
                 <p>No encontramos resultados para <strong>“{{ query.trim() }}”</strong>.</p>
                 <span>Prueba con una zona (Lomas, Cholula), un tipo (casa, terreno) o escríbenos y te ayudamos a encontrarla.</span>
-                <a routerLink="/contacto" (click)="close()">Solicitar asesoría →</a>
+                <a routerLink="/contacto" (click)="pick('sin_resultados')">Solicitar asesoría →</a>
               </div>
             }
 

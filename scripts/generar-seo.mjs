@@ -68,6 +68,7 @@ const pages = [
   { path: '/descubrir/vivir-en-puebla', priority: '0.5', changefreq: 'monthly' },
   { path: '/descubrir/guia-compradores', priority: '0.5', changefreq: 'monthly' },
   { path: '/descubrir/inversion-inmobiliaria', priority: '0.5', changefreq: 'monthly' },
+  { path: '/aviso-de-privacidad', priority: '0.2', changefreq: 'yearly' },
   ...properties.map(p => ({ path: `/propiedades/${p.slug}`, priority: '0.8', changefreq: 'weekly' }))
 ];
 

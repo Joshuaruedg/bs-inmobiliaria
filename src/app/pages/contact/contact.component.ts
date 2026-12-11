@@ -2,6 +2,7 @@ import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
+import { track } from '../../core/analytics';
 import { whatsappLink } from '../../core/whatsapp';
 
 @Component({
@@ -79,6 +80,12 @@ export class ContactComponent {
   readonly whatsappDirect = whatsappLink();
 
   sendWhatsApp(): void {
+
+    track('whatsapp_click', {
+      ubicacion: 'formulario_contacto',
+      pagina: '/contacto',
+      interes: this.interest
+    });
 
     const url = whatsappLink({
       nombre: this.name,

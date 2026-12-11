@@ -193,6 +193,7 @@ BUSCADOR
         routerLink="/propiedades"
         [queryParams]="searchParams"
         class="search-submit"
+        (click)="trackHomeSearch()"
         >
         Buscar
       </a>

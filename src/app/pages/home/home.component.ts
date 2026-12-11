@@ -17,6 +17,7 @@ import { RouterLink } from '@angular/router';
 
 import { Property } from '../../core/models/property.model';
 import { PROPERTIES } from '../../data/properties';
+import { track } from '../../core/analytics';
 
 
 /* =========================================================
@@ -240,6 +241,15 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
 
   private searchParamsCache: Record<string, string | null> = {};
   private searchParamsKey = '';
+
+  trackHomeSearch(): void {
+    track('busqueda_portada', {
+      operacion: this.operation,
+      zona: this.zone || 'todas',
+      tipo: this.propertyType || 'todos',
+      presupuesto: this.budget || 'cualquiera'
+    });
+  }
 
   /** Filtros que el botón Buscar envía al catálogo. */
   get searchParams(): Record<string, string | null> {

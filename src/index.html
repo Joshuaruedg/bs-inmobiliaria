@@ -21,6 +21,23 @@
   <meta property="og:image" content="https://bsinmobiliaria.com.mx/images/hero/home-hero-poster.jpg">
   <meta property="og:url" content="https://bsinmobiliaria.com.mx/">
   <meta name="twitter:card" content="summary_large_image">
+  <!-- Google Analytics 4 (solo en bsinmobiliaria.com.mx; en local usar ?ga_test=1) -->
+  <script>
+    (function () {
+      var ID = 'G-1YL3KV9GV8';
+      var prod = /(^|\.)bsinmobiliaria\.com\.mx$/.test(location.hostname);
+      var test = /[?&]ga_test=1/.test(location.search);
+      if (!prod && !test) return;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', ID, test ? { debug_mode: true } : {});
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+      document.head.appendChild(s);
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">

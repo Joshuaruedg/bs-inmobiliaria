@@ -18,6 +18,7 @@ import { Router, RouterLink } from '@angular/router';
 import { PROPERTIES } from '../../data/properties';
 import { Property } from '../../core/models/property.model';
 import { SitePage, searchPages, searchProperties } from '../../core/search';
+import { track } from '../../core/analytics';
 
 @Component({
   selector: 'app-site-search',
@@ -76,9 +77,26 @@ export class SiteSearchComponent implements OnChanges {
     this.searchInput?.nativeElement.focus();
   }
 
+  /** Registra la búsqueda en Analytics y cierra el buscador. */
+  pick(destino: string): void {
+    this.trackSearch(destino);
+    this.close();
+  }
+
+  private trackSearch(destino: string): void {
+    const term = this.query.trim();
+    if (!term) return;
+    track('search', {
+      search_term: term,
+      resultados: this.propertyResults.length,
+      destino
+    });
+  }
+
   submit(): void {
     const term = this.query.trim();
     if (!term) return;
+    this.trackSearch('enter');
 
     if (this.propertyResults.length === 0 && this.pageResults.length > 0) {
       const page = this.pageResults[0];

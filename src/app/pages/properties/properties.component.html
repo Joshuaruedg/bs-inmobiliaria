@@ -136,6 +136,7 @@
 
           <select
             [(ngModel)]="zoneFilter"
+            (ngModelChange)="trackFilter('zona', $event)"
             >
             <option value="todas">
               Todas las zonas
@@ -161,6 +162,7 @@
 
           <select
             [(ngModel)]="typeFilter"
+            (ngModelChange)="trackFilter('tipo', $event)"
             >
             <option value="todos">
               Todos los tipos
@@ -186,6 +188,7 @@
 
           <select
             [(ngModel)]="priceRange"
+            (ngModelChange)="trackFilter('presupuesto', $event)"
             >
             @for (option of priceOptions; track option.value) {
               <option

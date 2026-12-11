@@ -6,6 +6,7 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { PROPERTIES } from '../../data/properties';
 import { Property } from '../../core/models/property.model';
 import { propertyMatches } from '../../core/search';
+import { track } from '../../core/analytics';
 
 type OperationFilter = 'todas' | 'venta' | 'renta';
 
@@ -189,6 +190,7 @@ goBack(): void {
   ): void {
 
     this.operationFilter = operation;
+    this.trackFilter('operacion', operation);
 
     void this.router.navigate([], {
       relativeTo: this.route,
@@ -202,6 +204,10 @@ goBack(): void {
       replaceUrl: true
     });
 
+  }
+
+  trackFilter(filtro: string, valor: string): void {
+    track('filtro_catalogo', { filtro, valor });
   }
 
   clearSearch(): void {
